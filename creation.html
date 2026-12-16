@@ -214,6 +214,186 @@
 
   </div>
 
+
+  <div class="intro" id="quiz">
+
+    <h2>🎮 Le défi des 7 jours</h2>
+
+    <p>Voyons ce que tu as découvert dans l'histoire de la création !</p>
+
+    <div id="question">
+
+      <h3>Question 1</h3>
+
+      <p>Qu'est-ce que Dieu a créé le premier jour ?</p>
+
+      <button type="button" onclick="repondre(0)">La lumière</button>
+
+      <button type="button" onclick="repondre(1)">Les animaux</button>
+
+      <button type="button" onclick="repondre(2)">Les étoiles</button>
+
+    </div>
+
+    <p id="resultat" aria-live="polite"></p>
+
+    <button type="button" id="suivant" onclick="questionSuivante()" hidden>Question suivante</button>
+
+    <p id="score" aria-live="polite"></p>
+
+  </div>
+
+  <script>
+
+    const questions = [
+
+      {
+
+        question: "Qu'est-ce que Dieu a créé le premier jour ?",
+
+        choix: ["La lumière", "Les animaux", "Les étoiles"],
+
+        bonne: 0,
+
+        explication: "Dieu dit : Que la lumière soit !"
+
+      },
+
+      {
+
+        question: "Qu'est-ce qui apparaît le troisième jour ?",
+
+        choix: ["Les oiseaux", "La terre ferme et les plantes", "Le soleil"],
+
+        bonne: 1,
+
+        explication: "Dieu rassemble les eaux, fait apparaître la terre et fait pousser les plantes."
+
+      },
+
+      {
+
+        question: "Quels animaux Dieu crée-t-il le cinquième jour ?",
+
+        choix: ["Les poissons et les oiseaux", "Les lions et les chevaux", "Les moutons et les chèvres"],
+
+        bonne: 0,
+
+        explication: "Le cinquième jour, Dieu crée les êtres vivants des eaux et les oiseaux."
+
+      },
+
+      {
+
+        question: "Que fait Dieu le septième jour ?",
+
+        choix: ["Il crée les étoiles", "Il crée les animaux", "Il se repose"],
+
+        bonne: 2,
+
+        explication: "Dieu achève son œuvre et se repose le septième jour."
+
+      }
+
+    ];
+
+    let numero = 0;
+
+    let points = 0;
+
+    let repondu = false;
+
+    function afficherQuestion() {
+
+      const q = questions[numero];
+
+      repondu = false;
+
+      document.getElementById("question").innerHTML =
+
+        "<h3>Question " + (numero + 1) + " sur " + questions.length + "</h3>" +
+
+        "<p>" + q.question + "</p>" +
+
+        q.choix.map((choix, i) =>
+
+          '<button type="button" onclick="repondre(' + i + ')">' +
+
+          choix + "</button>"
+
+        ).join("");
+
+      document.getElementById("resultat").textContent = "";
+
+      document.getElementById("suivant").hidden = true;
+
+    }
+
+    function repondre(index) {
+
+      if (repondu) return;
+
+      repondu = true;
+
+      const q = questions[numero];
+
+      const resultat = document.getElementById("resultat");
+
+      if (index === q.bonne) {
+
+        points++;
+
+        resultat.textContent = "Bravo ! Bonne réponse ! " + q.explication;
+
+      } else {
+
+        resultat.textContent = "Ce n'est pas la bonne réponse. " +
+
+          "La bonne réponse était : " + q.choix[q.bonne] +
+
+          ". " + q.explication;
+
+      }
+
+      document.getElementById("suivant").hidden = false;
+
+    }
+
+    function questionSuivante() {
+
+      numero++;
+
+      if (numero < questions.length) {
+
+        afficherQuestion();
+
+      } else {
+
+        document.getElementById("question").innerHTML =
+
+          "<h3>🎉 Défi terminé !</h3>" +
+
+          "<p>Tu as obtenu " + points + " bonne(s) réponse(s) sur " +
+
+          questions.length + ".</p>" +
+
+          "<p>Merci d'avoir découvert la création avec nous !</p>";
+
+        document.getElementById("resultat").textContent =
+
+          "Chaque découverte est une belle occasion d'apprendre.";
+
+        document.getElementById("suivant").hidden = true;
+
+        document.getElementById("score").textContent =
+
+          "Ton score : " + points + " / " + questions.length;
+
+      }
+
+    }
+
+  </script>
   <a class="back" href="univers.html">← Retour à l'univers biblique</a>
 
 </body>
