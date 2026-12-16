@@ -112,7 +112,37 @@
   cursor: pointer;
 
 }
+.progression {
 
+  width: 85%;
+
+  max-width: 400px;
+
+  height: 14px;
+
+  margin: 15px auto;
+
+  background: #ffffff30;
+
+  border-radius: 20px;
+
+  overflow: hidden;
+
+}
+
+#barre-progression {
+
+  width: 25%;
+
+  height: 100%;
+
+  background: linear-gradient(90deg, #d9ad52, #fff0c2);
+
+  border-radius: 20px;
+
+  transition: width 0.4s ease;
+
+}
 
     .back {
 
@@ -242,6 +272,14 @@
     <h2>🎮 Le défi des 7 jours</h2>
 
     <p>Voyons ce que tu as découvert dans l'histoire de la création !</p>
+    
+<div class="progression">
+
+  <div id="barre-progression"></div>
+
+</div>
+
+<p id="progression-texte" aria-live="polite">Question 1 sur 4</p>
 
     <div id="question">
 
@@ -328,6 +366,14 @@
     function afficherQuestion() {
 
       const q = questions[numero];
+      
+      document.getElementById("barre-progression").style.width =
+
+  ((numero + 1) / questions.length * 100) + "%";
+
+document.getElementById("progression-texte").textContent =
+
+  "Question " + (numero + 1) + " sur " + questions.length;
 
       repondu = false;
 
