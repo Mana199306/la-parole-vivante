@@ -365,10 +365,14 @@
 
         points++;
 
+        resultat.style.color= "#7CFC98";
+        
         resultat.textContent = "Bravo ! Bonne réponse ! " + q.explication;
 
       } else {
 
+        resultat.style.color= "#ff7777";
+        
         resultat.textContent = "Ce n'est pas la bonne réponse. " +
 
           "La bonne réponse était : " + q.choix[q.bonne] +
