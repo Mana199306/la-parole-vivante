@@ -144,6 +144,25 @@
 
 }
 
+@keyframes celebration {
+
+  0% { transform: scale(0.5); opacity: 0; }
+
+  60% { transform: scale(1.2); opacity: 1; }
+
+  100% { transform: scale(1); opacity: 1; }
+
+}
+
+.celebration {
+
+  font-size: 42px;
+
+  animation: celebration 0.8s ease;
+
+}
+
+
     .back {
 
       display: inline-block;
@@ -442,6 +461,8 @@ document.getElementById("progression-texte").textContent =
       } else {
 
         document.getElementById("question").innerHTML =
+
+     '<div class="celebration">✨🎉🌟</div>' +
 
           "<h3>🎉 Défi terminé !</h3>" +
 
