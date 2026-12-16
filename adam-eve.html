@@ -1,0 +1,495 @@
+
+
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Adam et Ève - La Parole Vivante</title>
+
+<style>
+
+body {
+
+  margin: 0;
+
+  font-family: Georgia, serif;
+
+  color: white;
+
+  text-align: center;
+
+  background: linear-gradient(180deg, #071b36, #164b3b, #071b36);
+
+}
+
+header {
+
+  padding: 35px 15px;
+
+}
+
+h1 {
+
+  color: #ffe6a1;
+
+  font-size: 34px;
+
+}
+
+h2 {
+
+  color: #ffe6a1;
+
+}
+
+section {
+
+  max-width: 650px;
+
+  margin: 25px auto;
+
+  padding: 22px;
+
+  line-height: 1.8;
+
+}
+
+.carte {
+
+  background: #ffffff15;
+
+  border: 1px solid #d9ad52;
+
+  border-radius: 18px;
+
+  margin: 20px;
+
+  padding: 20px;
+
+}
+
+.illustration {
+
+  font-size: 55px;
+
+  margin: 15px;
+
+}
+
+button, .retour {
+
+  display: inline-block;
+
+  background: linear-gradient(135deg, #ffe6a1, #d9ad52);
+
+  color: #071a38;
+
+  border: 0;
+
+  border-radius: 14px;
+
+  padding: 14px 20px;
+
+  margin: 8px;
+
+  font-size: 17px;
+
+  font-weight: bold;
+
+  text-decoration: none;
+
+  cursor: pointer;
+
+}
+
+#resultat {
+
+  font-weight: bold;
+
+  min-height: 30px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+  <h1>🌿 Adam et Ève 🌿</h1>
+
+  <p>La merveilleuse histoire du jardin d'Éden</p>
+
+  <p>📖 Genèse, chapitres 2 et 3</p>
+
+</header>
+
+<section>
+
+  <div class="carte">
+
+    <div class="illustration">🌍 🌱 🌳</div>
+
+    <h2>1. Dieu crée Adam</h2>
+
+    <p>
+
+      Dieu forma l'homme avec la poussière de la terre
+
+      et souffla dans ses narines un souffle de vie.
+
+      L'homme devint un être vivant.
+
+    </p>
+
+    <p><strong>À lire : Genèse 2:7</strong></p>
+
+  </div>
+
+  <div class="carte">
+
+    <div class="illustration">🌴 🦋 🐦 🦌</div>
+
+    <h2>2. Le jardin d'Éden</h2>
+
+    <p>
+
+      Dieu planta un jardin en Éden et y plaça Adam.
+
+      De beaux arbres y poussaient, avec des fruits.
+
+      Dieu confia à Adam le soin de cultiver
+
+      et de garder le jardin.
+
+    </p>
+
+    <p><strong>À lire : Genèse 2:8-15</strong></p>
+
+  </div>
+
+  <div class="carte">
+
+    <div class="illustration">🐘 🦁 🐦 🐑</div>
+
+    <h2>3. Les animaux</h2>
+
+    <p>
+
+      Dieu forma les animaux et les oiseaux.
+
+      Il les amena devant Adam afin qu'il leur donne
+
+      un nom.
+
+    </p>
+
+    <p><strong>À lire : Genèse 2:19-20</strong></p>
+
+  </div>
+
+  <div class="carte">
+
+    <div class="illustration">❤️ 👩 🌸</div>
+
+    <h2>4. Dieu crée Ève</h2>
+
+    <p>
+
+      Dieu vit qu'il n'était pas bon qu'Adam soit seul.
+
+      Il fit tomber un profond sommeil sur Adam,
+
+      puis créa une femme à partir de l'une de ses côtes.
+
+      Adam l'appela Ève.
+
+    </p>
+
+    <p><strong>À lire : Genèse 2:18-23 et 3:20</strong></p>
+
+  </div>
+
+  <div class="carte">
+
+    <div class="illustration">🌳 🍎 🐍</div>
+
+    <h2>5. Le choix dans le jardin</h2>
+
+    <p>
+
+      Dieu avait donné une consigne à Adam concernant
+
+      l'arbre de la connaissance du bien et du mal.
+
+      Le serpent parla à Ève. Elle mangea du fruit
+
+      et en donna aussi à Adam.
+
+    </p>
+
+    <p><strong>À lire : Genèse 2:16-17 et 3:1-6</strong></p>
+
+  </div>
+
+  <div class="carte">
+
+    <div class="illustration">🌅 🙏</div>
+
+    <h2>6. Après leur désobéissance</h2>
+
+    <p>
+
+      Adam et Ève désobéirent à Dieu.
+
+      Ils quittèrent le jardin d'Éden.
+
+      Mais Dieu continua à prendre soin d'eux.
+
+    </p>
+
+    <p><strong>À lire : Genèse 3:7-24</strong></p>
+
+  </div>
+
+</section>
+
+<section>
+
+  <div class="carte">
+
+    <h2>✨ Ce que nous retenons</h2>
+
+    <p>
+
+      Dieu est le Créateur de la vie.
+
+      Il nous confie sa création et nous appelle
+
+      à lui faire confiance et à lui obéir.
+
+    </p>
+
+  </div>
+
+</section>
+
+<section>
+
+  <div class="carte">
+
+    <h2>🎯 Petit quiz biblique</h2>
+
+    <p id="question"></p>
+
+    <div id="reponses"></div>
+
+    <p id="resultat" aria-live="polite"></p>
+
+    <p id="score"></p>
+
+    <button id="suivant" onclick="suivante()" hidden>
+
+      Question suivante
+
+    </button>
+
+  </div>
+
+</section>
+
+<section>
+
+  <a class="retour" href="personnages.html">
+
+    Retour aux personnages
+
+  </a>
+
+  <a class="retour" href="univers.html">
+
+    Retour à l'univers
+
+  </a>
+
+</section>
+
+<script>
+
+const questions = [
+
+  {
+
+    q: "Avec quoi Dieu a-t-il formé Adam ?",
+
+    r: ["La poussière de la terre", "Le bois", "L'eau"],
+
+    b: 0,
+
+    e: "Genèse 2:7 nous raconte la création d'Adam."
+
+  },
+
+  {
+
+    q: "Où Dieu a-t-il placé Adam ?",
+
+    r: ["Dans une ville", "Dans le jardin d'Éden", "Sur une montagne"],
+
+    b: 1,
+
+    e: "Dieu plaça Adam dans le jardin d'Éden."
+
+  },
+
+  {
+
+    q: "Qui a donné un nom aux animaux ?",
+
+    r: ["Noé", "Abraham", "Adam"],
+
+    b: 2,
+
+    e: "Adam donna un nom aux animaux."
+
+  },
+
+  {
+
+    q: "Comment s'appelait la première femme ?",
+
+    r: ["Marie", "Ève", "Esther"],
+
+    b: 1,
+
+    e: "Adam appela sa femme Ève."
+
+  }
+
+];
+
+let numero = 0;
+
+let points = 0;
+
+let repondu = false;
+
+function afficherQuestion() {
+
+  repondu = false;
+
+  const q = questions[numero];
+
+  document.getElementById("question").textContent =
+
+    (numero + 1) + ". " + q.q;
+
+  document.getElementById("resultat").textContent = "";
+
+  document.getElementById("suivant").hidden = true;
+
+  const zone = document.getElementById("reponses");
+
+  zone.innerHTML = "";
+
+  q.r.forEach((reponse, i) => {
+
+    const bouton = document.createElement("button");
+
+    bouton.textContent = reponse;
+
+    bouton.onclick = () => verifier(i);
+
+    zone.appendChild(bouton);
+
+  });
+
+}
+
+function verifier(choix) {
+
+  if (repondu) return;
+
+  repondu = true;
+
+  const q = questions[numero];
+
+  const resultat = document.getElementById("resultat");
+
+  if (choix === q.b) {
+
+    points++;
+
+    resultat.textContent = "🌟 Bravo ! Bonne réponse !";
+
+    resultat.style.color = "#aaffaa";
+
+  } else {
+
+    resultat.textContent = "❤️ Ce n'est pas la bonne réponse. " +
+
+      q.e;
+
+    resultat.style.color = "#ffcccc";
+
+  }
+
+  document.getElementById("score").textContent =
+
+    "Bonnes réponses : " + points + " / " + questions.length;
+
+  document.getElementById("suivant").hidden = false;
+
+  document.getElementById("suivant").textContent =
+
+    numero === questions.length - 1
+
+      ? "Voir mon résultat"
+
+      : "Question suivante";
+
+}
+
+function suivante() {
+
+  if (numero < questions.length - 1) {
+
+    numero++;
+
+    afficherQuestion();
+
+  } else {
+
+    document.querySelector(".carte:last-child");
+
+    document.getElementById("question").textContent =
+
+      "🎉 Défi terminé !";
+
+    document.getElementById("reponses").innerHTML = "";
+
+    document.getElementById("resultat").textContent =
+
+      "Tu as obtenu " + points + " bonne(s) réponse(s) sur 4 ! ❤️";
+
+    document.getElementById("suivant").hidden = true;
+
+  }
+
+}
+
+afficherQuestion();
+
+</script>
+
+</body>
+
+</html>
