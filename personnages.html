@@ -168,6 +168,33 @@
   -webkit-tap-highlight-color: transparent;
 
     }
+    
+    a:focus-visible {
+
+  outline: 3px solid #ffe6a1;
+
+  outline-offset: 5px;
+
+  border-radius: 6px;
+
+    }
+    
+    @media (prefers-reduced-motion: reduce) {
+
+  *,
+
+  *::before,
+
+  *::after {
+
+    scroll-behavior: auto !important;
+
+    animation-duration: 0.01ms !important;
+
+    transition-duration: 0.01ms !important;
+
+  }
+
 
     .retour {
 
