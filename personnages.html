@@ -203,12 +203,40 @@
 
     }
 
+.lien-contenu {
+
+  position: absolute;
+
+  left: -9999px;
+
+  background: #ffe6a1;
+
+  color: #071a38;
+
+  padding: 12px;
+
+  z-index: 1000;
+
+}
+
+.lien-contenu:focus {
+
+  left: 10px;
+
+  top: 10px;
+
+}
+
   </style>
 
 </head>
 
 <body>
+  
+  <a class="lien-contenu" href="#contenu-principal">Aller au contenu principal</a>
 
+<main id="contenu-principal">
+  
   <h1>👑 Les personnages de la Bible</h1>
 
   <div class="intro">
@@ -356,6 +384,8 @@
   </div>
 
   <a class="retour" href="univers.html">← Retour à l'univers biblique</a>
+
+</main>
 
 </body>
 
