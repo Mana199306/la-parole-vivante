@@ -1,133 +1,772 @@
 
+
 <!DOCTYPE html>
 
 <html lang="fr">
 
 <head>
 
-  <meta charset="UTF-8">
+<meta charset="UTF-8">
 
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Moïse - La Parole Vivante</title>
+<title>Moïse - La Parole Vivante</title>
 
-  <style>
+<style>
 
-    body {
+* {
 
-      margin: 0;
+  box-sizing: border-box;
 
-      padding: 20px;
+}
 
-      min-height: 100vh;
+body {
 
-      box-sizing: border-box;
+  margin: 0;
 
-      background: linear-gradient(#071a38, #142e52);
+  padding: 20px 12px;
 
-      color: white;
+  font-family: Georgia, serif;
 
-      font-family: Georgia, serif;
+  color: #493719;
 
-      text-align: center;
+  text-align: center;
 
-    }
+  background: linear-gradient(180deg, #fffdf5, #f5e8c8, #fffdf5);
 
-    h1, h2 { color: #ffe6a1; }
+  line-height: 1.7;
 
-    p { font-size: 17px; line-height: 1.7; }
+}
 
-    .contenu {
+h1, h2, h3 {
 
-      max-width: 600px;
+  color: #b8862d;
 
-      margin: 22px auto;
+}
 
-      padding: 20px;
+h1 {
 
-      border: 1px solid #d9bd7a;
+  font-size: 32px;
 
-      border-radius: 18px;
+  margin-bottom: 10px;
 
-      background: #ffffff12;
+}
 
-    }
+.intro {
 
-    a {
+  max-width: 850px;
 
-      color: #ffe6a1;
+  margin: 15px auto 25px;
 
-      text-decoration: none;
+}
 
-      font-size: 18px;
+.portrait {
 
-    }
+  width: min(100%, 340px);
 
-    .retour { display: inline-block; margin: 30px 0; }
+  height: auto;
 
-  </style>
+  border-radius: 20px;
+
+  border: 3px solid #d9ad52;
+
+  box-shadow: 0 5px 18px #8b713c33;
+
+  margin: 15px auto;
+
+}
+
+.carte, .lecons, .questions, .priere {
+
+  max-width: 850px;
+
+  margin: 25px auto;
+
+  padding: 22px;
+
+  background: rgba(255,255,255,0.88);
+
+  border: 1px solid #d9ad52;
+
+  border-radius: 18px;
+
+  box-shadow: 0 4px 12px #8b713c18;
+
+  text-align: left;
+
+}
+
+.carte h2, .lecons h2, .questions h2, .priere h2 {
+
+  text-align: center;
+
+}
+
+ul {
+
+  padding-left: 24px;
+
+}
+
+li {
+
+  margin: 10px 0;
+
+}
+
+.quiz-question {
+
+  margin: 22px 0;
+
+  padding: 15px;
+
+  background: #fffaf0;
+
+  border: 1px solid #ead6a5;
+
+  border-radius: 14px;
+
+}
+
+.quiz-question p {
+
+  font-weight: bold;
+
+}
+
+.quiz-question button {
+
+  display: block;
+
+  width: 100%;
+
+  margin: 8px 0;
+
+  padding: 12px;
+
+  background: #fff;
+
+  color: #493719;
+
+  border: 1px solid #d9ad52;
+
+  border-radius: 10px;
+
+  font-size: 16px;
+
+  font-family: Georgia, serif;
+
+  cursor: pointer;
+
+  text-align: left;
+
+}
+
+.quiz-question button:hover:not(:disabled) {
+
+  background: #fff0c9;
+
+}
+
+.quiz-question button:focus-visible,
+
+.action:focus-visible,
+
+.retour:focus-visible {
+
+  outline: 3px solid #493719;
+
+  outline-offset: 3px;
+
+}
+
+.quiz-question button:disabled {
+
+  cursor: default;
+
+  opacity: 0.85;
+
+}
+
+.feedback {
+
+  font-weight: bold;
+
+  min-height: 25px;
+
+}
+
+#resultat {
+
+  text-align: center;
+
+  font-weight: bold;
+
+  font-size: 19px;
+
+  color: #8b641e;
+
+}
+
+.action, .retour {
+
+  display: inline-block;
+
+  background: linear-gradient(135deg, #ffe6a1, #d9ad52);
+
+  color: #493719;
+
+  border: 0;
+
+  border-radius: 14px;
+
+  padding: 14px 20px;
+
+  margin: 8px;
+
+  font-size: 17px;
+
+  font-weight: bold;
+
+  text-decoration: none;
+
+  cursor: pointer;
+
+  font-family: Georgia, serif;
+
+}
+
+.boutons-retour {
+
+  max-width: 850px;
+
+  margin: 30px auto 15px;
+
+  padding: 15px;
+
+  text-align: center;
+
+}
+
+@media (max-width: 480px) {
+
+  h1 {
+
+    font-size: 27px;
+
+  }
+
+  .carte, .lecons, .questions, .priere {
+
+    padding: 17px;
+
+  }
+
+}
+
+</style>
 
 </head>
 
 <body>
 
-  <h1>⭐ Moïse, le guide du peuple</h1>
+<header>
 
-  <div class="contenu">
+  <h1>Moïse</h1>
 
-    <h2>Un bébé sauvé des eaux</h2>
+  <p class="intro">
 
-    <p>À l'époque où Moïse naquit, le Pharaon avait ordonné que les garçons hébreux nouveau-nés soient tués.</p>
+    Découvrons l'histoire de Moïse, l'homme choisi par Dieu pour libérer
 
-    <p>Sa maman le plaça dans un panier sur le Nil pour le protéger. La fille du Pharaon le trouva et l'éleva comme son fils.</p>
+    son peuple de l'esclavage en Égypte.
+
+  </p>
+
+  <img
+
+    class="portrait"
+
+    src="A6FCBB53-265A-468F-915F-7281CBC3A8DC.jpg"
+
+    alt="Portrait de Moïse"
+
+  >
+
+</header>
+
+<main>
+
+<section class="carte">
+
+  <h2>📖 L'histoire de Moïse</h2>
+
+  <h3>1. La naissance de Moïse</h3>
+
+  <p>
+
+    À cette époque, les Hébreux vivaient en Égypte et étaient réduits
+
+    en esclavage. Pharaon avait ordonné que les garçons hébreux nouveau-nés
+
+    soient jetés dans le Nil.
+
+  </p>
+
+  <p>
+
+    La mère de Moïse le cacha pendant trois mois. Puis elle le plaça
+
+    dans un panier enduit de bitume et le déposa parmi les roseaux
+
+    au bord du fleuve.
+
+  </p>
+
+  <p>
+
+    La fille de Pharaon découvrit le bébé et décida de le recueillir.
+
+    Moïse grandit alors au palais de Pharaon.
+
+  </p>
+
+  <p><strong>Référence biblique : Exode 1:22 et 2:1-10</strong></p>
+
+  <h3>2. Moïse quitte l'Égypte</h3>
+
+  <p>
+
+    Devenu adulte, Moïse vit un Égyptien maltraiter un Hébreu.
+
+    Il intervint et, après avoir tué l'Égyptien, il dut fuir l'Égypte.
+
+  </p>
+
+  <p>
+
+    Il partit au pays de Madian, où il rencontra Séphora, qu'il épousa.
+
+    Il y devint berger.
+
+  </p>
+
+  <p><strong>Référence biblique : Exode 2:11-22</strong></p>
+
+  <h3>3. Dieu appelle Moïse</h3>
+
+  <p>
+
+    Un jour, alors qu'il gardait les troupeaux, Moïse aperçut un buisson
+
+    qui brûlait sans se consumer.
+
+  </p>
+
+  <p>
+
+    Dieu lui parla depuis le buisson et lui demanda de retourner en Égypte
+
+    pour libérer les Israélites de l'esclavage.
+
+  </p>
+
+  <p>
+
+    Moïse avait peur et pensait ne pas être capable de cette mission.
+
+    Mais Dieu lui promit d'être avec lui.
+
+  </p>
+
+  <p><strong>Référence biblique : Exode 3:1-12 et 4:10-17</strong></p>
+
+  <h3>4. Moïse face à Pharaon</h3>
+
+  <p>
+
+    Moïse et son frère Aaron se présentèrent devant Pharaon pour lui
+
+    demander de laisser partir le peuple d'Israël.
+
+  </p>
+
+  <p>
+
+    Pharaon refusa. Dieu envoya alors dix plaies sur l'Égypte.
+
+    Après la dernière plaie, Pharaon accepta enfin de laisser partir
+
+    les Israélites.
+
+  </p>
+
+  <p><strong>Référence biblique : Exode 5 à 12</strong></p>
+
+  <h3>5. Le passage de la mer Rouge</h3>
+
+  <p>
+
+    Alors que les Israélites quittaient l'Égypte, Pharaon changea d'avis
+
+    et se lança à leur poursuite.
+
+  </p>
+
+  <p>
+
+    Le peuple se retrouva devant la mer Rouge. Dieu ordonna à Moïse
+
+    d'étendre sa main sur la mer. Les eaux s'ouvrirent et les Israélites
+
+    traversèrent sur la terre sèche.
+
+  </p>
+
+  <p>
+
+    Lorsque les Égyptiens voulurent les suivre, les eaux revinrent
+
+    sur eux. Dieu avait délivré son peuple.
+
+  </p>
+
+  <p><strong>Référence biblique : Exode 14:1-31</strong></p>
+
+  <h3>6. Les dix commandements</h3>
+
+  <p>
+
+    Dans le désert, Dieu conduisit les Israélites jusqu'au mont Sinaï.
+
+    Il donna à Moïse les dix commandements pour guider son peuple.
+
+  </p>
+
+  <p>
+
+    Ces commandements enseignaient au peuple à respecter Dieu
+
+    et à vivre avec justice.
+
+  </p>
+
+  <p><strong>Référence biblique : Exode 19 et 20:1-17</strong></p>
+
+  <h3>7. Moïse accompagne le peuple</h3>
+
+  <p>
+
+    Pendant quarante ans, Moïse conduisit les Israélites dans le désert.
+
+    Le chemin fut difficile, mais Dieu continua de prendre soin de son peuple.
+
+  </p>
+
+  <p>
+
+    Moïse ne conduisit pas lui-même le peuple jusqu'à la Terre promise.
+
+    Avant sa mort, il put contempler le pays depuis le mont Nébo.
+
+  </p>
+
+  <p><strong>Référence biblique : Deutéronome 34:1-8</strong></p>
+
+</section>
+
+<section class="carte">
+
+  <h2>💛 Ce que nous retenons</h2>
+
+  <p>
+
+    Moïse nous montre que Dieu peut appeler une personne qui doute
+
+    de ses capacités et lui donner la force d'accomplir une mission.
+
+  </p>
+
+  <p>
+
+    Son histoire nous rappelle aussi que Dieu entend les cris de ceux
+
+    qui souffrent et qu'il accompagne son peuple dans les moments difficiles.
+
+  </p>
+
+</section>
+
+<section class="carte" id="quiz">
+
+  <h2>🎯 Le quiz de Moïse</h2>
+
+  <p>Réponds aux cinq questions pour vérifier ce que tu as appris !</p>
+
+  <div class="quiz-question" data-answer="b">
+
+    <p>1. Où Moïse a-t-il été déposé lorsqu'il était bébé ?</p>
+
+    <button type="button" data-choice="a">A. Dans le désert</button>
+
+    <button type="button" data-choice="b">B. Dans un panier sur le Nil</button>
+
+    <button type="button" data-choice="c">C. Dans une maison au palais</button>
+
+    <p class="feedback" aria-live="polite"></p>
 
   </div>
 
-  <div class="contenu">
+  <div class="quiz-question" data-answer="a">
 
-    <h2>L'appel de Dieu</h2>
+    <p>2. Qui a parlé à Moïse dans le buisson ardent ?</p>
 
-    <p>Devenu adulte, Moïse dut quitter l'Égypte. Un jour, dans le désert, Dieu lui parla depuis un buisson qui brûlait sans se consumer.</p>
+    <button type="button" data-choice="a">A. Dieu</button>
 
-    <p>Dieu lui demanda de retourner en Égypte pour libérer le peuple hébreu de l'esclavage.</p>
+    <button type="button" data-choice="b">B. Pharaon</button>
 
-  </div>
+    <button type="button" data-choice="c">C. Aaron</button>
 
-  <div class="contenu">
-
-    <h2>La traversée de la mer</h2>
-
-    <p>Après de nombreuses épreuves, le Pharaon laissa partir les Hébreux. Mais son armée les poursuivit.</p>
-
-    <p>Dieu ouvrit un passage dans la mer, et le peuple traversa à pied sec. Moïse guida ensuite le peuple dans le désert.</p>
+    <p class="feedback" aria-live="polite"></p>
 
   </div>
 
-  <div class="contenu">
+  <div class="quiz-question" data-answer="c">
 
-    <h2>Les paroles de Dieu</h2>
+    <p>3. Quel était le nom du frère de Moïse ?</p>
 
-    <p>Sur le mont Sinaï, Dieu donna à Moïse les Dix Commandements pour aider le peuple à vivre selon Sa volonté.</p>
+    <button type="button" data-choice="a">A. Joseph</button>
 
-  </div>
+    <button type="button" data-choice="b">B. Isaac</button>
 
-  <div class="contenu">
+    <button type="button" data-choice="c">C. Aaron</button>
 
-    <h2>La leçon de cette histoire</h2>
-
-    <p>L'histoire de Moïse nous enseigne le courage, l'obéissance et la confiance en Dieu, même lorsque la mission semble difficile.</p>
+    <p class="feedback" aria-live="polite"></p>
 
   </div>
 
-  <div class="contenu">
+  <div class="quiz-question" data-answer="b">
 
-    <h2>📖 Dans la Bible</h2>
+    <p>4. Quelle mer Dieu a-t-il ouverte pour laisser passer son peuple ?</p>
 
-    <p>Exode, chapitres 1 à 20</p>
+    <button type="button" data-choice="a">A. La mer Méditerranée</button>
+
+    <button type="button" data-choice="b">B. La mer Rouge</button>
+
+    <button type="button" data-choice="c">C. La mer Morte</button>
+
+    <p class="feedback" aria-live="polite"></p>
 
   </div>
+
+  <div class="quiz-question" data-answer="a">
+
+    <p>5. Que Dieu a-t-il donné à Moïse sur le mont Sinaï ?</p>
+
+    <button type="button" data-choice="a">A. Les dix commandements</button>
+
+    <button type="button" data-choice="b">B. Une couronne</button>
+
+    <button type="button" data-choice="c">C. Une épée</button>
+
+    <p class="feedback" aria-live="polite"></p>
+
+  </div>
+
+  <p id="resultat" aria-live="polite">Ton score : 0 / 5</p>
+
+  <div style="text-align:center;">
+
+    <button class="action" id="recommencer" type="button">
+
+      Recommencer le quiz
+
+    </button>
+
+  </div>
+
+</section>
+
+<section class="lecons">
+
+  <h2>🌿 Les leçons à retenir</h2>
+
+  <ul>
+
+    <li><strong>Faire confiance à Dieu :</strong> même lorsque nous avons peur.</li>
+
+    <li><strong>Être courageux :</strong> défendre ce qui est juste.</li>
+
+    <li><strong>Écouter Dieu :</strong> prendre le temps de comprendre sa parole.</li>
+
+    <li><strong>Ne pas se sous-estimer :</strong> Dieu peut nous aider à dépasser nos limites.</li>
+
+    <li><strong>Persévérer :</strong> continuer à avancer malgré les difficultés.</li>
+
+    <li><strong>Respecter les autres :</strong> vivre selon les commandements de Dieu.</li>
+
+  </ul>
+
+</section>
+
+<section class="questions">
+
+  <h2>🤔 Les questions à se poser</h2>
+
+  <ul>
+
+    <li>Est-ce que je fais confiance à Dieu lorsque j'ai peur ?</li>
+
+    <li>Est-ce que j'ose défendre une personne qui subit une injustice ?</li>
+
+    <li>Est-ce que je crois que Dieu peut m'aider à accomplir de belles choses ?</li>
+
+    <li>Comment puis-je mieux écouter la parole de Dieu ?</li>
+
+    <li>Est-ce que mes actions respectent les autres ?</li>
+
+  </ul>
+
+</section>
+
+<section class="priere">
+
+  <h2>🙏 Ma prière</h2>
+
+  <p>Seigneur mon Dieu,</p>
+
+  <p>
+
+    Merci pour l'histoire de Moïse et pour la façon dont tu as accompagné
+
+    ton peuple.
+
+  </p>
+
+  <p>
+
+    Lorsque j'ai peur ou que je doute de moi, donne-moi du courage.
+
+    Aide-moi à écouter ta parole et à faire ce qui est juste.
+
+  </p>
+
+  <p>
+
+    Apprends-moi à faire confiance à ta présence et à avancer avec foi,
+
+    même lorsque le chemin est difficile.
+
+  </p>
+
+  <p>Amen.</p>
+
+</section>
+
+<section class="boutons-retour" aria-label="Navigation">
 
   <a class="retour" href="personnages.html">← Retour aux personnages</a>
+
+  <a class="retour" href="univers.html">← Retour à l'univers</a>
+
+</section>
+
+</main>
+
+<script>
+
+const questions = document.querySelectorAll(".quiz-question");
+
+const resultat = document.getElementById("resultat");
+
+const recommencer = document.getElementById("recommencer");
+
+let score = 0;
+
+let reponses = 0;
+
+questions.forEach((question) => {
+
+  const bonneReponse = question.dataset.answer;
+
+  const boutons = question.querySelectorAll("button");
+
+  const feedback = question.querySelector(".feedback");
+
+  boutons.forEach((bouton) => {
+
+    bouton.addEventListener("click", () => {
+
+      if (question.dataset.done === "true") return;
+
+      question.dataset.done = "true";
+
+      reponses++;
+
+      if (bouton.dataset.choice === bonneReponse) {
+
+        score++;
+
+        feedback.textContent = "✓ Bravo ! Bonne réponse.";
+
+      } else {
+
+        feedback.textContent = "✗ Ce n'est pas la bonne réponse. Relis l'histoire et réessaie au prochain quiz !";
+
+      }
+
+      boutons.forEach((b) => {
+
+        b.disabled = true;
+
+      });
+
+      resultat.textContent = "Ton score : " + score + " / 5";
+
+      if (reponses === questions.length) {
+
+        resultat.textContent =
+
+          "Quiz terminé ! Ton score : " + score + " / 5. " +
+
+          (score === 5 ? "Excellent ! Bravo !" :
+
+          score >= 3 ? "Très bien ! Continue à apprendre !" :
+
+          "Continue tes découvertes bibliques ! Tu peux recommencer.");
+
+      }
+
+    });
+
+  });
+
+});
+
+recommencer.addEventListener("click", () => {
+
+  score = 0;
+
+  reponses = 0;
+
+  questions.forEach((question) => {
+
+    delete question.dataset.done;
+
+    question.querySelector(".feedback").textContent = "";
+
+    question.querySelectorAll("button").forEach((bouton) => {
+
+      bouton.disabled = false;
+
+    });
+
+  });
+
+  resultat.textContent = "Ton score : 0 / 5";
+
+});
+
+</script>
 
 </body>
 
