@@ -5,187 +5,735 @@
 
 <head>
 
-  <meta charset="UTF-8">
+<meta charset="UTF-8">
 
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Abraham - La Parole Vivante</title>
+<title>Abraham - La Parole Vivante</title>
 
-  <style>
+<style>
 
-    body {
+* {
 
-      margin: 0;
+  box-sizing: border-box;
 
-      padding: 20px;
+}
 
-      min-height: 100vh;
+body {
 
-      box-sizing: border-box;
+  margin: 0;
 
-      background: linear-gradient(#071a38, #142e52);
+  padding: 20px 12px;
 
-      color: white;
+  font-family: Georgia, serif;
 
-      font-family: Georgia, serif;
+  color: #493719;
 
-      text-align: center;
+  text-align: center;
 
-    }
+  background: linear-gradient(180deg, #fffdf5, #f5e8c8, #fffdf5);
 
-    h1, h2 {
+  line-height: 1.7;
 
-      color: #ffe6a1;
+}
 
-    }
+h1, h2, h3 {
 
-    p {
+  color: #b8862d;
 
-      font-size: 17px;
+}
 
-      line-height: 1.7;
+h1 {
 
-    }
+  font-size: 32px;
 
-    .contenu {
+  margin-bottom: 10px;
 
-      max-width: 600px;
+}
 
-      margin: 22px auto;
+h2 {
 
-      padding: 20px;
+  margin-top: 0;
 
-      border: 1px solid #d9bd7a;
+}
 
-      border-radius: 18px;
+.intro {
 
-      background: #ffffff12;
+  max-width: 850px;
 
-    }
+  margin: 15px auto 25px;
 
-    a {
+}
 
-      color: #ffe6a1;
+.portrait {
 
-      text-decoration: none;
+  width: min(100%, 340px);
 
-      font-size: 18px;
+  height: auto;
 
-    }
+  border-radius: 20px;
 
-    .retour {
+  border: 3px solid #d9ad52;
 
-      display: inline-block;
+  box-shadow: 0 5px 18px #8b713c33;
 
-      margin: 30px 0;
+  margin: 15px auto;
 
-    }
+}
 
-  </style>
+.carte, .lecons, .questions, .priere {
+
+  max-width: 850px;
+
+  margin: 25px auto;
+
+  padding: 22px;
+
+  background: rgba(255,255,255,0.88);
+
+  border: 1px solid #d9ad52;
+
+  border-radius: 18px;
+
+  box-shadow: 0 4px 12px #8b713c18;
+
+  text-align: left;
+
+}
+
+.carte p, .lecons li, .questions li, .priere p {
+
+  color: #493719;
+
+}
+
+.carte h2, .lecons h2, .questions h2, .priere h2 {
+
+  text-align: center;
+
+}
+
+ul {
+
+  padding-left: 24px;
+
+}
+
+li {
+
+  margin: 10px 0;
+
+}
+
+.quiz-question {
+
+  margin: 22px 0;
+
+  padding: 15px;
+
+  background: #fffaf0;
+
+  border: 1px solid #ead6a5;
+
+  border-radius: 14px;
+
+}
+
+.quiz-question p {
+
+  font-weight: bold;
+
+}
+
+.quiz-question button {
+
+  display: block;
+
+  width: 100%;
+
+  margin: 8px 0;
+
+  padding: 12px;
+
+  background: #fff;
+
+  color: #493719;
+
+  border: 1px solid #d9ad52;
+
+  border-radius: 10px;
+
+  font-size: 16px;
+
+  font-family: Georgia, serif;
+
+  cursor: pointer;
+
+  text-align: left;
+
+}
+
+.quiz-question button:hover:not(:disabled) {
+
+  background: #fff0c9;
+
+}
+
+.quiz-question button:focus-visible,
+
+.action:focus-visible,
+
+.retour:focus-visible {
+
+  outline: 3px solid #493719;
+
+  outline-offset: 3px;
+
+}
+
+.quiz-question button:disabled {
+
+  cursor: default;
+
+  opacity: 0.85;
+
+}
+
+.feedback {
+
+  font-weight: bold;
+
+  min-height: 25px;
+
+}
+
+#resultat {
+
+  text-align: center;
+
+  font-weight: bold;
+
+  font-size: 19px;
+
+  color: #8b641e;
+
+}
+
+.action, .retour {
+
+  display: inline-block;
+
+  background: linear-gradient(135deg, #ffe6a1, #d9ad52);
+
+  color: #493719;
+
+  border: 0;
+
+  border-radius: 14px;
+
+  padding: 14px 20px;
+
+  margin: 8px;
+
+  font-size: 17px;
+
+  font-weight: bold;
+
+  text-decoration: none;
+
+  cursor: pointer;
+
+  font-family: Georgia, serif;
+
+}
+
+.boutons-retour {
+
+  max-width: 850px;
+
+  margin: 30px auto 15px;
+
+  padding: 15px;
+
+  text-align: center;
+
+}
+
+@media (max-width: 480px) {
+
+  h1 {
+
+    font-size: 27px;
+
+  }
+
+  .carte, .lecons, .questions, .priere {
+
+    padding: 17px;
+
+  }
+
+}
+
+</style>
 
 </head>
 
 <body>
 
-  <h1>⭐ Abraham, l'homme de foi</h1>
+<header>
 
-  <div class="contenu">
+  <h1>Abraham</h1>
 
-    <h2>Un appel de Dieu</h2>
+  <p class="intro">
 
-    <p>
+    Découvrons l'histoire d'un homme qui a choisi de faire confiance à Dieu,
 
-      Abraham vivait dans un pays appelé Ur.
+    même lorsqu'il ne connaissait pas encore le chemin.
 
-      Un jour, Dieu lui demanda de quitter son pays,
+  </p>
 
-      sa famille et sa maison pour partir vers un pays
+  <img
 
-      qu'Il lui montrerait.
+    class="portrait"
 
-    </p>
+    src="0C5C0865-CE38-4EF3-B4A2-3E63B1E99691.jpg"
 
-    <p>
+    alt="Portrait d'Abraham"
 
-      Dieu lui fit une grande promesse :
+  >
 
-      sa descendance deviendrait un peuple nombreux
+</header>
 
-      et serait une bénédiction pour les autres peuples.
+<main>
 
-    </p>
+<section class="carte">
 
-    <p>
+  <h2>📖 L'histoire d'Abraham</h2>
 
-      Abraham fit confiance à Dieu et partit,
+  <h3>1. Dieu appelle Abraham</h3>
 
-      même s'il ne connaissait pas encore sa destination.
+  <p>
 
-    </p>
+    Abraham s'appelait autrefois Abram. Un jour, Dieu lui demanda de quitter
+
+    son pays, sa famille et sa maison pour partir vers le pays qu'Il lui
+
+    montrerait.
+
+  </p>
+
+  <p>
+
+    Dieu lui fit une grande promesse : Il ferait de lui une grande nation
+
+    et bénirait toutes les familles de la terre à travers lui.
+
+  </p>
+
+  <p><strong>Référence biblique : Genèse 12:1-3</strong></p>
+
+  <h3>2. Abraham fait confiance à Dieu</h3>
+
+  <p>
+
+    Abraham ne connaissait pas exactement sa destination, mais il choisit
+
+    d'obéir à Dieu. Il partit avec sa femme Saraï et son neveu Lot.
+
+  </p>
+
+  <p>
+
+    Son histoire nous montre qu'avoir la foi, c'est faire confiance à Dieu
+
+    même lorsque nous ne savons pas encore ce qui nous attend.
+
+  </p>
+
+  <p><strong>Référence biblique : Genèse 12:4-5</strong></p>
+
+  <h3>3. Dieu fait une promesse</h3>
+
+  <p>
+
+    Abraham et sa femme Sarah étaient très âgés et n'avaient pas d'enfant.
+
+    Pourtant, Dieu promit à Abraham qu'il aurait une descendance aussi
+
+    nombreuse que les étoiles du ciel.
+
+  </p>
+
+  <p>
+
+    Abraham crut à la promesse de Dieu.
+
+  </p>
+
+  <p><strong>Référence biblique : Genèse 15:1-6</strong></p>
+
+  <h3>4. La naissance d'Isaac</h3>
+
+  <p>
+
+    Dieu accomplit sa promesse. Sarah donna naissance à un fils qu'ils
+
+    appelèrent Isaac. Abraham avait cent ans lorsque son fils naquit.
+
+  </p>
+
+  <p>
+
+    Cette naissance leur rappela que rien n'est impossible à Dieu.
+
+  </p>
+
+  <p><strong>Référence biblique : Genèse 21:1-7</strong></p>
+
+  <h3>5. Une grande épreuve</h3>
+
+  <p>
+
+    Dieu mit Abraham à l'épreuve en lui demandant de lui offrir Isaac.
+
+    Abraham partit avec son fils et lui fit confiance.
+
+  </p>
+
+  <p>
+
+    Au moment où Abraham allait accomplir ce qu'il avait compris comme
+
+    l'ordre de Dieu, un ange l'arrêta. Dieu avait prévu un bélier pour
+
+    le sacrifice à la place d'Isaac.
+
+  </p>
+
+  <p>
+
+    Cet épisode montre la confiance d'Abraham et rappelle que Dieu a
+
+    pourvu au sacrifice.
+
+  </p>
+
+  <p><strong>Référence biblique : Genèse 22:1-14</strong></p>
+
+  <h3>6. Abraham, un homme de foi</h3>
+
+  <p>
+
+    Abraham est devenu un exemple de foi. Il a appris à marcher avec Dieu,
+
+    à lui faire confiance et à croire en ses promesses.
+
+  </p>
+
+  <p><strong>Référence biblique : Hébreux 11:8-12</strong></p>
+
+</section>
+
+<section class="carte">
+
+  <h2>💛 Ce que nous retenons</h2>
+
+  <p>
+
+    Abraham nous enseigne que la foi consiste à faire confiance à Dieu,
+
+    même lorsque nous ne comprenons pas tout.
+
+  </p>
+
+  <p>
+
+    Il nous rappelle aussi que Dieu est fidèle à ses promesses et qu'il
+
+    faut apprendre à marcher avec Lui avec patience et courage.
+
+  </p>
+
+</section>
+
+<section class="carte" id="quiz">
+
+  <h2>🎯 Le quiz d'Abraham</h2>
+
+  <p>Réponds aux cinq questions pour vérifier ce que tu as appris !</p>
+
+  <div class="quiz-question" data-answer="b">
+
+    <p>1. Quel était le premier nom d'Abraham ?</p>
+
+    <button type="button" data-choice="a">A. Moïse</button>
+
+    <button type="button" data-choice="b">B. Abram</button>
+
+    <button type="button" data-choice="c">C. Isaac</button>
+
+    <p class="feedback" aria-live="polite"></p>
 
   </div>
 
-  <div class="contenu">
+  <div class="quiz-question" data-answer="c">
 
-    <h2>Une promesse extraordinaire</h2>
+    <p>2. Qui a appelé Abraham à quitter son pays ?</p>
 
-    <p>
+    <button type="button" data-choice="a">A. Son frère</button>
 
-      Abraham et sa femme Sara attendaient depuis longtemps
+    <button type="button" data-choice="b">B. Le roi</button>
 
-      l'enfant que Dieu leur avait promis.
+    <button type="button" data-choice="c">C. Dieu</button>
 
-    </p>
-
-    <p>
-
-      Malgré leur grand âge, Dieu leur annonça
-
-      qu'ils auraient un fils.
-
-    </p>
-
-    <p>
-
-      Leur fils s'appela Isaac.
-
-      La promesse de Dieu s'accomplit.
-
-    </p>
+    <p class="feedback" aria-live="polite"></p>
 
   </div>
 
-  <div class="contenu">
+  <div class="quiz-question" data-answer="a">
 
-    <h2>La leçon de cette histoire</h2>
+    <p>3. Comment s'appelait le fils d'Abraham et de Sarah ?</p>
 
-    <p>
+    <button type="button" data-choice="a">A. Isaac</button>
 
-      L'histoire d'Abraham nous enseigne la confiance,
+    <button type="button" data-choice="b">B. Jacob</button>
 
-      la patience et la foi en Dieu,
+    <button type="button" data-choice="c">C. Joseph</button>
 
-      même lorsque nous ne connaissons pas encore
-
-      la suite du chemin.
-
-    </p>
+    <p class="feedback" aria-live="polite"></p>
 
   </div>
 
-  <div class="contenu">
+  <div class="quiz-question" data-answer="b">
 
-    <h2>📖 Dans la Bible</h2>
+    <p>4. Que Dieu avait-il promis à Abraham ?</p>
 
-    <p>Genèse, chapitres 12 à 22</p>
+    <button type="button" data-choice="a">A. Un grand palais</button>
+
+    <button type="button" data-choice="b">B. Une grande descendance</button>
+
+    <button type="button" data-choice="c">C. Une armée</button>
+
+    <p class="feedback" aria-live="polite"></p>
 
   </div>
 
-  <a class="retour" href="personnages.html">
+  <div class="quiz-question" data-answer="c">
 
-    ← Retour aux personnages
+    <p>5. Que nous enseigne principalement l'histoire d'Abraham ?</p>
 
-  </a>
+    <button type="button" data-choice="a">A. La richesse</button>
+
+    <button type="button" data-choice="b">B. La célébrité</button>
+
+    <button type="button" data-choice="c">C. La foi et la confiance en Dieu</button>
+
+    <p class="feedback" aria-live="polite"></p>
+
+  </div>
+
+  <p id="resultat" aria-live="polite">Ton score : 0 / 5</p>
+
+  <div style="text-align:center;">
+
+    <button class="action" id="recommencer" type="button">
+
+      Recommencer le quiz
+
+    </button>
+
+  </div>
+
+</section>
+
+<section class="lecons">
+
+  <h2>🌿 Les leçons à retenir</h2>
+
+  <ul>
+
+    <li><strong>Faire confiance à Dieu :</strong> même lorsque le chemin semble inconnu.</li>
+
+    <li><strong>Obéir à Dieu :</strong> apprendre à écouter sa parole.</li>
+
+    <li><strong>Être patient :</strong> les promesses de Dieu peuvent demander du temps.</li>
+
+    <li><strong>Garder la foi :</strong> ne pas abandonner lorsque les choses semblent difficiles.</li>
+
+    <li><strong>Se souvenir de la fidélité de Dieu :</strong> Dieu n'oublie pas ses promesses.</li>
+
+  </ul>
+
+</section>
+
+<section class="questions">
+
+  <h2>🤔 Les questions à se poser</h2>
+
+  <ul>
+
+    <li>Est-ce que je fais confiance à Dieu lorsque je ne comprends pas tout ?</li>
+
+    <li>Est-ce que je prends le temps d'écouter sa parole ?</li>
+
+    <li>Est-ce que je sais être patient lorsque j'attends quelque chose ?</li>
+
+    <li>Comment puis-je montrer ma foi dans ma vie de tous les jours ?</li>
+
+    <li>Quelle promesse de Dieu m'encourage aujourd'hui ?</li>
+
+  </ul>
+
+</section>
+
+<section class="priere">
+
+  <h2>🙏 Ma prière</h2>
+
+  <p>
+
+    Seigneur mon Dieu,
+
+  </p>
+
+  <p>
+
+    Merci pour l'histoire d'Abraham et pour l'exemple de foi qu'il nous
+
+    laisse.
+
+  </p>
+
+  <p>
+
+    Apprends-moi à te faire confiance, même lorsque je ne connais pas
+
+    le chemin. Donne-moi la patience, le courage et un cœur prêt à
+
+    écouter ta parole.
+
+  </p>
+
+  <p>
+
+    Aide-moi à garder la foi et à me souvenir que tu es fidèle.
+
+  </p>
+
+  <p>
+
+    Amen.
+
+  </p>
+
+</section>
+
+<section class="boutons-retour" aria-label="Navigation">
+
+  <a class="retour" href="personnages.html">← Retour aux personnages</a>
+
+  <a class="retour" href="univers.html">← Retour à l'univers</a>
+
+</section>
+
+</main>
+
+<script>
+
+const questions = document.querySelectorAll(".quiz-question");
+
+const resultat = document.getElementById("resultat");
+
+const recommencer = document.getElementById("recommencer");
+
+let score = 0;
+
+let reponses = 0;
+
+questions.forEach((question) => {
+
+  const bonneReponse = question.dataset.answer;
+
+  const boutons = question.querySelectorAll("button");
+
+  const feedback = question.querySelector(".feedback");
+
+  boutons.forEach((bouton) => {
+
+    bouton.addEventListener("click", () => {
+
+      if (question.dataset.done === "true") return;
+
+      question.dataset.done = "true";
+
+      reponses++;
+
+      if (bouton.dataset.choice === bonneReponse) {
+
+        score++;
+
+        feedback.textContent = "✓ Bravo ! Bonne réponse.";
+
+      } else {
+
+        feedback.textContent = "✗ Ce n'est pas la bonne réponse. Relis l'histoire et réessaie au prochain quiz !";
+
+      }
+
+      boutons.forEach((b) => {
+
+        b.disabled = true;
+
+      });
+
+      resultat.textContent = "Ton score : " + score + " / 5";
+
+      if (reponses === questions.length) {
+
+        resultat.textContent =
+
+          "Quiz terminé ! Ton score : " + score + " / 5. " +
+
+          (score === 5 ? "Excellent ! Bravo !" :
+
+          score >= 3 ? "Très bien ! Continue à apprendre !" :
+
+          "Continue tes découvertes bibliques ! Tu peux recommencer.");
+
+      }
+
+    });
+
+  });
+
+});
+
+recommencer.addEventListener("click", () => {
+
+  score = 0;
+
+  reponses = 0;
+
+  questions.forEach((question) => {
+
+    delete question.dataset.done;
+
+    question.querySelector(".feedback").textContent = "";
+
+    question.querySelectorAll("button").forEach((bouton) => {
+
+      bouton.disabled = false;
+
+    });
+
+  });
+
+  resultat.textContent = "Ton score : 0 / 5";
+
+});
+
+</script>
 
 </body>
 
