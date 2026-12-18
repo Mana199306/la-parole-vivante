@@ -1,125 +1,764 @@
 
+
 <!DOCTYPE html>
 
 <html lang="fr">
 
 <head>
 
-  <meta charset="UTF-8">
+<meta charset="UTF-8">
 
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Joseph - La Parole Vivante</title>
+<title>Joseph - La Parole Vivante</title>
 
-  <style>
+<style>
 
-    body {
+* {
 
-      margin: 0;
+  box-sizing: border-box;
 
-      padding: 20px;
+}
 
-      min-height: 100vh;
+body {
 
-      box-sizing: border-box;
+  margin: 0;
 
-      background: linear-gradient(#071a38, #142e52);
+  padding: 20px 12px;
 
-      color: white;
+  font-family: Georgia, serif;
 
-      font-family: Georgia, serif;
+  color: #493719;
 
-      text-align: center;
+  text-align: center;
 
-    }
+  background: linear-gradient(180deg, #fffdf5, #f5e8c8, #fffdf5);
 
-    h1, h2 { color: #ffe6a1; }
+  line-height: 1.7;
 
-    p { font-size: 17px; line-height: 1.7; }
+}
 
-    .contenu {
+h1, h2, h3 {
 
-      max-width: 600px;
+  color: #b8862d;
 
-      margin: 22px auto;
+}
 
-      padding: 20px;
+h1 {
 
-      border: 1px solid #d9bd7a;
+  font-size: 32px;
 
-      border-radius: 18px;
+  margin-bottom: 10px;
 
-      background: #ffffff12;
+}
 
-    }
+.intro {
 
-    a {
+  max-width: 850px;
 
-      color: #ffe6a1;
+  margin: 15px auto 25px;
 
-      text-decoration: none;
+}
 
-      font-size: 18px;
+.portrait {
 
-    }
+  width: min(100%, 340px);
 
-    .retour { display: inline-block; margin: 30px 0; }
+  height: auto;
 
-  </style>
+  border-radius: 20px;
+
+  border: 3px solid #d9ad52;
+
+  box-shadow: 0 5px 18px #8b713c33;
+
+  margin: 15px auto;
+
+}
+
+.carte, .lecons, .questions, .priere {
+
+  max-width: 850px;
+
+  margin: 25px auto;
+
+  padding: 22px;
+
+  background: rgba(255,255,255,0.88);
+
+  border: 1px solid #d9ad52;
+
+  border-radius: 18px;
+
+  box-shadow: 0 4px 12px #8b713c18;
+
+  text-align: left;
+
+}
+
+.carte h2, .lecons h2, .questions h2, .priere h2 {
+
+  text-align: center;
+
+}
+
+ul {
+
+  padding-left: 24px;
+
+}
+
+li {
+
+  margin: 10px 0;
+
+}
+
+.quiz-question {
+
+  margin: 22px 0;
+
+  padding: 15px;
+
+  background: #fffaf0;
+
+  border: 1px solid #ead6a5;
+
+  border-radius: 14px;
+
+}
+
+.quiz-question p {
+
+  font-weight: bold;
+
+}
+
+.quiz-question button {
+
+  display: block;
+
+  width: 100%;
+
+  margin: 8px 0;
+
+  padding: 12px;
+
+  background: #fff;
+
+  color: #493719;
+
+  border: 1px solid #d9ad52;
+
+  border-radius: 10px;
+
+  font-size: 16px;
+
+  font-family: Georgia, serif;
+
+  cursor: pointer;
+
+  text-align: left;
+
+}
+
+.quiz-question button:hover:not(:disabled) {
+
+  background: #fff0c9;
+
+}
+
+.quiz-question button:focus-visible,
+
+.action:focus-visible,
+
+.retour:focus-visible {
+
+  outline: 3px solid #493719;
+
+  outline-offset: 3px;
+
+}
+
+.quiz-question button:disabled {
+
+  cursor: default;
+
+  opacity: 0.85;
+
+}
+
+.feedback {
+
+  font-weight: bold;
+
+  min-height: 25px;
+
+}
+
+#resultat {
+
+  text-align: center;
+
+  font-weight: bold;
+
+  font-size: 19px;
+
+  color: #8b641e;
+
+}
+
+.action, .retour {
+
+  display: inline-block;
+
+  background: linear-gradient(135deg, #ffe6a1, #d9ad52);
+
+  color: #493719;
+
+  border: 0;
+
+  border-radius: 14px;
+
+  padding: 14px 20px;
+
+  margin: 8px;
+
+  font-size: 17px;
+
+  font-weight: bold;
+
+  text-decoration: none;
+
+  cursor: pointer;
+
+  font-family: Georgia, serif;
+
+}
+
+.boutons-retour {
+
+  max-width: 850px;
+
+  margin: 30px auto 15px;
+
+  padding: 15px;
+
+  text-align: center;
+
+}
+
+@media (max-width: 480px) {
+
+  h1 {
+
+    font-size: 27px;
+
+  }
+
+  .carte, .lecons, .questions, .priere {
+
+    padding: 17px;
+
+  }
+
+}
+
+</style>
 
 </head>
 
 <body>
 
-  <h1>⭐ Joseph, celui qui pardonna</h1>
+<header>
 
-  <div class="contenu">
+  <h1>Joseph</h1>
 
-    <h2>Des rêves extraordinaires</h2>
+  <p class="intro">
 
-    <p>Joseph était l'un des fils de Jacob. Son père l'aimait beaucoup et lui avait offert un beau vêtement.</p>
+    Découvrons l'histoire de Joseph, un homme qui a traversé de grandes
 
-    <p>Joseph fit des rêves étonnants qui montraient qu'un jour, sa famille se prosternerait devant lui. Ses frères furent jaloux et se mirent en colère contre lui.</p>
+    épreuves sans abandonner sa confiance en Dieu.
+
+  </p>
+
+  <img
+
+    class="portrait"
+
+    src="E16E4D93-48AC-4945-9782-FB97D2396D3A.jpg"
+
+    alt="Portrait de Joseph"
+
+  >
+
+</header>
+
+<main>
+
+<section class="carte">
+
+  <h2>📖 L'histoire de Joseph</h2>
+
+  <h3>1. Joseph, le fils préféré de Jacob</h3>
+
+  <p>
+
+    Joseph était l'un des fils de Jacob. Son père l'aimait particulièrement
+
+    et lui offrit une magnifique tunique. Ses frères devinrent jaloux de lui.
+
+  </p>
+
+  <p>
+
+    Joseph fit également des rêves qui annonçaient qu'un jour sa famille
+
+    se prosternerait devant lui. Cela augmenta encore la colère de ses frères.
+
+  </p>
+
+  <p><strong>Référence biblique : Genèse 37:1-11</strong></p>
+
+  <h3>2. Joseph est vendu par ses frères</h3>
+
+  <p>
+
+    Un jour, alors que Joseph rejoignait ses frères, ceux-ci décidèrent
+
+    de se débarrasser de lui. Ils le jetèrent dans une citerne, puis
+
+    le vendirent à des marchands qui l'emmenèrent en Égypte.
+
+  </p>
+
+  <p>
+
+    Ses frères firent croire à leur père que Joseph était mort.
+
+    Jacob fut profondément bouleversé.
+
+  </p>
+
+  <p><strong>Référence biblique : Genèse 37:18-36</strong></p>
+
+  <h3>3. Joseph en Égypte</h3>
+
+  <p>
+
+    En Égypte, Joseph fut vendu à Potiphar, un responsable de Pharaon.
+
+    Dieu était avec Joseph et lui permit de réussir dans son travail.
+
+  </p>
+
+  <p>
+
+    Mais la femme de Potiphar l'accusa injustement, et Joseph fut envoyé
+
+    en prison alors qu'il n'avait rien fait de mal.
+
+  </p>
+
+  <p><strong>Référence biblique : Genèse 39:1-20</strong></p>
+
+  <h3>4. Joseph interprète les rêves</h3>
+
+  <p>
+
+    Même en prison, Joseph ne perdit pas confiance en Dieu.
+
+    Il avait reçu de Dieu la capacité d'interpréter les rêves.
+
+  </p>
+
+  <p>
+
+    Un jour, Pharaon fit des rêves inquiétants. Personne ne pouvait
+
+    les expliquer. On fit alors venir Joseph, qui expliqua que l'Égypte
+
+    connaîtrait sept années d'abondance suivies de sept années de famine.
+
+  </p>
+
+  <p>
+
+    Joseph conseilla à Pharaon de préparer des réserves pendant les
+
+    années d'abondance.
+
+  </p>
+
+  <p><strong>Référence biblique : Genèse 40 et 41:1-36</strong></p>
+
+  <h3>5. Joseph devient gouverneur d'Égypte</h3>
+
+  <p>
+
+    Pharaon reconnut la sagesse de Joseph et le plaça à la tête de
+
+    l'Égypte, juste après lui.
+
+  </p>
+
+  <p>
+
+    Joseph organisa les réserves de nourriture. Lorsque la famine arriva,
+
+    l'Égypte avait de quoi nourrir sa population et aider les peuples
+
+    des pays voisins.
+
+  </p>
+
+  <p><strong>Référence biblique : Genèse 41:37-57</strong></p>
+
+  <h3>6. Joseph retrouve ses frères</h3>
+
+  <p>
+
+    La famine poussa les frères de Joseph à venir chercher de la nourriture
+
+    en Égypte. Ils ne le reconnurent pas.
+
+  </p>
+
+  <p>
+
+    Après plusieurs événements, Joseph leur révéla son identité.
+
+    Ses frères eurent peur de ce qu'il pourrait leur faire.
+
+  </p>
+
+  <p>
+
+    Mais Joseph choisit de leur pardonner. Il leur expliqua que Dieu avait
+
+    permis que les événements servent à sauver de nombreuses vies.
+
+  </p>
+
+  <p><strong>Référence biblique : Genèse 42 à 45</strong></p>
+
+  <h3>7. Une famille réunie</h3>
+
+  <p>
+
+    Joseph fit venir son père Jacob et toute sa famille en Égypte.
+
+    Après tant d'années de séparation, ils furent enfin réunis.
+
+  </p>
+
+  <p>
+
+    L'histoire de Joseph nous montre que Dieu peut nous accompagner
+
+    même dans les moments les plus difficiles.
+
+  </p>
+
+  <p><strong>Référence biblique : Genèse 46:1-7 et 47:1-12</strong></p>
+
+</section>
+
+<section class="carte">
+
+  <h2>💛 Ce que nous retenons</h2>
+
+  <p>
+
+    Joseph a connu la jalousie, l'injustice, la solitude et les épreuves.
+
+    Pourtant, il n'a pas abandonné sa foi.
+
+  </p>
+
+  <p>
+
+    Il nous montre qu'il est possible de rester fidèle à Dieu,
+
+    de garder un cœur bon et de choisir le pardon plutôt que la vengeance.
+
+  </p>
+
+</section>
+
+<section class="carte" id="quiz">
+
+  <h2>🎯 Le quiz de Joseph</h2>
+
+  <p>Réponds aux cinq questions pour vérifier ce que tu as appris !</p>
+
+  <div class="quiz-question" data-answer="b">
+
+    <p>1. Qui était le père de Joseph ?</p>
+
+    <button type="button" data-choice="a">A. Abraham</button>
+
+    <button type="button" data-choice="b">B. Jacob</button>
+
+    <button type="button" data-choice="c">C. Moïse</button>
+
+    <p class="feedback" aria-live="polite"></p>
 
   </div>
 
-  <div class="contenu">
+  <div class="quiz-question" data-answer="a">
 
-    <h2>Un long chemin en Égypte</h2>
+    <p>2. Pourquoi les frères de Joseph étaient-ils jaloux ?</p>
 
-    <p>Ses frères le vendirent comme esclave et Joseph fut emmené en Égypte. Il traversa de nombreuses épreuves, mais il continua à faire confiance à Dieu.</p>
+    <button type="button" data-choice="a">A. Parce que leur père l'aimait particulièrement</button>
 
-    <p>Avec l'aide de Dieu, Joseph expliqua les rêves du Pharaon. Il fut alors nommé gouverneur d'Égypte et prépara le pays à une grande famine.</p>
+    <button type="button" data-choice="b">B. Parce qu'il était roi</button>
 
-  </div>
+    <button type="button" data-choice="c">C. Parce qu'il habitait loin</button>
 
-  <div class="contenu">
-
-    <h2>Le pardon et les retrouvailles</h2>
-
-    <p>Lorsque la famine arriva, les frères de Joseph vinrent chercher de la nourriture en Égypte. Ils ne le reconnurent pas tout de suite.</p>
-
-    <p>Joseph finit par leur révéler qui il était. Au lieu de se venger, il leur pardonna et retrouva sa famille.</p>
+    <p class="feedback" aria-live="polite"></p>
 
   </div>
 
-  <div class="contenu">
+  <div class="quiz-question" data-answer="c">
 
-    <h2>La leçon de cette histoire</h2>
+    <p>3. Dans quel pays Joseph fut-il emmené ?</p>
 
-    <p>L'histoire de Joseph nous enseigne le pardon, la persévérance et la confiance en Dieu, même dans les moments difficiles.</p>
+    <button type="button" data-choice="a">A. Israël</button>
+
+    <button type="button" data-choice="b">B. Babylone</button>
+
+    <button type="button" data-choice="c">C. Égypte</button>
+
+    <p class="feedback" aria-live="polite"></p>
+
+  </div>
+
+  <div class="quiz-question" data-answer="b">
+
+    <p>4. Que fit Joseph lorsqu'il retrouva ses frères ?</p>
+
+    <button type="button" data-choice="a">A. Il se vengea</button>
+
+    <button type="button" data-choice="b">B. Il leur pardonna</button>
+
+    <button type="button" data-choice="c">C. Il les chassa immédiatement</button>
+
+    <p class="feedback" aria-live="polite"></p>
 
   </div>
 
-  <div class="contenu">
+  <div class="quiz-question" data-answer="a">
 
-    <h2>📖 Dans la Bible</h2>
+    <p>5. Quelle leçon importante nous enseigne Joseph ?</p>
 
-    <p>Genèse, chapitres 37 à 50</p>
+    <button type="button" data-choice="a">A. Garder la foi et pardonner</button>
+
+    <button type="button" data-choice="b">B. Se venger des autres</button>
+
+    <button type="button" data-choice="c">C. Abandonner quand tout devient difficile</button>
+
+    <p class="feedback" aria-live="polite"></p>
 
   </div>
+
+  <p id="resultat" aria-live="polite">Ton score : 0 / 5</p>
+
+  <div style="text-align:center;">
+
+    <button class="action" id="recommencer" type="button">
+
+      Recommencer le quiz
+
+    </button>
+
+  </div>
+
+</section>
+
+<section class="lecons">
+
+  <h2>🌿 Les leçons à retenir</h2>
+
+  <ul>
+
+    <li><strong>Rester fidèle à Dieu :</strong> même dans les moments difficiles.</li>
+
+    <li><strong>Ne pas laisser la jalousie nous guider :</strong> elle peut faire beaucoup de mal.</li>
+
+    <li><strong>Garder un cœur pur :</strong> choisir le bien même face à l'injustice.</li>
+
+    <li><strong>Apprendre à pardonner :</strong> ne pas laisser la vengeance prendre notre place.</li>
+
+    <li><strong>Garder espoir :</strong> nos épreuves ne définissent pas toute notre vie.</li>
+
+    <li><strong>Reconnaître la présence de Dieu :</strong> même lorsque nous nous sentons seuls.</li>
+
+  </ul>
+
+</section>
+
+<section class="questions">
+
+  <h2>🤔 Les questions à se poser</h2>
+
+  <ul>
+
+    <li>Comment est-ce que je réagis lorsque quelqu'un me fait du mal ?</li>
+
+    <li>Est-ce que je laisse la jalousie entrer dans mon cœur ?</li>
+
+    <li>Est-ce que je continue à faire confiance à Dieu dans les difficultés ?</li>
+
+    <li>Y a-t-il une personne à qui je dois apprendre à pardonner ?</li>
+
+    <li>Comment puis-je faire le bien même lorsque les autres ne sont pas justes avec moi ?</li>
+
+  </ul>
+
+</section>
+
+<section class="priere">
+
+  <h2>🙏 Ma prière</h2>
+
+  <p>Seigneur mon Dieu,</p>
+
+  <p>
+
+    Merci pour l'histoire de Joseph et pour son exemple de foi,
+
+    de patience et de pardon.
+
+  </p>
+
+  <p>
+
+    Aide-moi à garder confiance en toi lorsque je traverse des moments
+
+    difficiles. Protège mon cœur de la jalousie, de la colère et de
+
+    la vengeance.
+
+  </p>
+
+  <p>
+
+    Apprends-moi à pardonner, à faire le bien et à garder l'espérance.
+
+    Merci parce que tu ne m'abandonnes jamais.
+
+  </p>
+
+  <p>Amen.</p>
+
+</section>
+
+<section class="boutons-retour" aria-label="Navigation">
 
   <a class="retour" href="personnages.html">← Retour aux personnages</a>
+
+  <a class="retour" href="univers.html">← Retour à l'univers</a>
+
+</section>
+
+</main>
+
+<script>
+
+const questions = document.querySelectorAll(".quiz-question");
+
+const resultat = document.getElementById("resultat");
+
+const recommencer = document.getElementById("recommencer");
+
+let score = 0;
+
+let reponses = 0;
+
+questions.forEach((question) => {
+
+  const bonneReponse = question.dataset.answer;
+
+  const boutons = question.querySelectorAll("button");
+
+  const feedback = question.querySelector(".feedback");
+
+  boutons.forEach((bouton) => {
+
+    bouton.addEventListener("click", () => {
+
+      if (question.dataset.done === "true") return;
+
+      question.dataset.done = "true";
+
+      reponses++;
+
+      if (bouton.dataset.choice === bonneReponse) {
+
+        score++;
+
+        feedback.textContent = "✓ Bravo ! Bonne réponse.";
+
+      } else {
+
+        feedback.textContent = "✗ Ce n'est pas la bonne réponse. Relis l'histoire et réessaie au prochain quiz !";
+
+      }
+
+      boutons.forEach((b) => {
+
+        b.disabled = true;
+
+      });
+
+      resultat.textContent = "Ton score : " + score + " / 5";
+
+      if (reponses === questions.length) {
+
+        resultat.textContent =
+
+          "Quiz terminé ! Ton score : " + score + " / 5. " +
+
+          (score === 5 ? "Excellent ! Bravo !" :
+
+          score >= 3 ? "Très bien ! Continue à apprendre !" :
+
+          "Continue tes découvertes bibliques ! Tu peux recommencer.");
+
+      }
+
+    });
+
+  });
+
+});
+
+recommencer.addEventListener("click", () => {
+
+  score = 0;
+
+  reponses = 0;
+
+  questions.forEach((question) => {
+
+    delete question.dataset.done;
+
+    question.querySelector(".feedback").textContent = "";
+
+    question.querySelectorAll("button").forEach((bouton) => {
+
+      bouton.disabled = false;
+
+    });
+
+  });
+
+  resultat.textContent = "Ton score : 0 / 5";
+
+});
+
+</script>
 
 </body>
 
