@@ -1,127 +1,682 @@
 
+
 <!DOCTYPE html>
 
 <html lang="fr">
 
 <head>
 
-  <meta charset="UTF-8">
+<meta charset="UTF-8">
 
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Esther - La Parole Vivante</title>
+<title>Esther - La Parole Vivante</title>
 
-  <style>
+<style>
 
-    body {
+body {
 
-      margin: 0;
+  margin: 0;
 
-      padding: 20px;
+  padding: 20px 12px;
 
-      min-height: 100vh;
+  font-family: Georgia, serif;
 
-      box-sizing: border-box;
+  color: #493719;
 
-      background: linear-gradient(#071a38, #142e52);
+  text-align: center;
 
-      color: white;
+  background: linear-gradient(180deg, #fffdf5, #f5e8c8, #fffdf5);
 
-      font-family: Georgia, serif;
+  line-height: 1.7;
 
-      text-align: center;
+}
 
-    }
+h1, h2, h3 {
 
-    h1, h2 { color: #ffe6a1; }
+  color: #b8862d;
 
-    p { font-size: 17px; line-height: 1.7; }
+}
 
-    .contenu {
+h1 {
 
-      max-width: 600px;
+  font-size: 34px;
 
-      margin: 22px auto;
+}
 
-      padding: 20px;
+.portrait {
 
-      border: 1px solid #d9bd7a;
+  width: 100%;
 
-      border-radius: 18px;
+  max-width: 340px;
 
-      background: #ffffff12;
+  height: auto;
 
-    }
+  border-radius: 18px;
 
-    a {
+  border: 3px solid #d9ad52;
 
-      color: #ffe6a1;
+  box-shadow: 0 5px 15px #8b713c30;
 
-      text-decoration: none;
+  margin: 15px auto;
 
-      font-size: 18px;
+}
 
-    }
+.introduction {
 
-    .retour { display: inline-block; margin: 30px 0; }
+  max-width: 850px;
 
-  </style>
+  margin: 15px auto 25px;
+
+}
+
+.carte, .lecons, .questions, .priere, .quiz {
+
+  max-width: 850px;
+
+  margin: 25px auto;
+
+  padding: 22px;
+
+  background: rgba(255,255,255,0.88);
+
+  border: 1px solid #d9ad52;
+
+  border-radius: 18px;
+
+  box-shadow: 0 4px 12px #8b713c18;
+
+  text-align: left;
+
+}
+
+button, .retour {
+
+  display: inline-block;
+
+  background: linear-gradient(135deg, #ffe6a1, #d9ad52);
+
+  color: #493719;
+
+  border: 0;
+
+  border-radius: 14px;
+
+  padding: 14px 20px;
+
+  margin: 8px;
+
+  font-size: 17px;
+
+  font-weight: bold;
+
+  text-decoration: none;
+
+  cursor: pointer;
+
+  font-family: Georgia, serif;
+
+}
+
+button:hover, .retour:hover {
+
+  filter: brightness(1.04);
+
+}
+
+.question {
+
+  margin: 20px 0;
+
+  padding: 15px;
+
+  background: #fffaf0;
+
+  border-radius: 12px;
+
+  border: 1px solid #ead39c;
+
+}
+
+.reponse {
+
+  display: block;
+
+  width: 100%;
+
+  text-align: left;
+
+  margin: 8px 0;
+
+  background: #fff0cc;
+
+  border: 1px solid #d9ad52;
+
+  font-size: 16px;
+
+}
+
+.reponse:disabled {
+
+  opacity: 0.85;
+
+  cursor: default;
+
+}
+
+.feedback {
+
+  font-weight: bold;
+
+  margin-top: 10px;
+
+}
+
+#resultat {
+
+  font-size: 20px;
+
+  font-weight: bold;
+
+  color: #8a641c;
+
+  margin-top: 20px;
+
+}
+
+.navigation {
+
+  max-width: 850px;
+
+  margin: 35px auto 15px;
+
+  padding: 15px;
+
+  text-align: center;
+
+}
+
+@media (max-width: 480px) {
+
+  h1 {
+
+    font-size: 29px;
+
+  }
+
+  .carte, .lecons, .questions, .priere, .quiz {
+
+    padding: 17px;
+
+  }
+
+  button, .retour {
+
+    font-size: 16px;
+
+  }
+
+}
+
+</style>
 
 </head>
 
 <body>
 
-  <h1>⭐ Esther, une reine courageuse</h1>
+<header>
 
-  <div class="contenu">
+  <h1>Esther</h1>
 
-    <h2>Une jeune femme devenue reine</h2>
+  <p><strong>Une femme courageuse au service de son peuple</strong></p>
 
-    <p>Esther était une jeune femme juive élevée par son cousin Mardochée. Elle fut choisie pour devenir reine auprès du roi Assuérus.</p>
+  <img
 
-    <p>Mais elle gardait un secret : son peuple était juif.</p>
+    class="portrait"
 
-  </div>
+    src="7C25D4BC-C6B6-413A-B725-F38B17E639A3.jpg"
 
-  <div class="contenu">
+    alt="Portrait d'Esther"
 
-    <h2>Un peuple en danger</h2>
+    loading="lazy"
 
-    <p>Un homme puissant nommé Haman préparait un terrible projet contre le peuple juif.</p>
+  >
 
-    <p>Mardochée demanda à Esther de parler au roi pour essayer de sauver son peuple.</p>
+  <div class="introduction">
 
-  </div>
+    <p>
 
-  <div class="contenu">
+      Esther était une jeune femme juive devenue reine de Perse.
 
-    <h2>Le courage d'Esther</h2>
+      Grâce à son courage et à sa détermination, elle a risqué sa vie
 
-    <p>Entrer auprès du roi sans y être invitée pouvait être dangereux. Esther décida pourtant de prendre ce risque.</p>
+      pour défendre son peuple.
 
-    <p>Après avoir demandé à son peuple de jeûner, elle se présenta devant le roi et lui révéla la menace.</p>
-
-    <p>Le roi écouta Esther et le peuple fut sauvé.</p>
+    </p>
 
   </div>
 
-  <div class="contenu">
+</header>
 
-    <h2>La leçon de cette histoire</h2>
+<section class="carte">
 
-    <p>L'histoire d'Esther nous enseigne le courage, la sagesse et l'importance de défendre les autres, même lorsque cela demande beaucoup de force.</p>
+  <h2>📖 L'histoire d'Esther</h2>
+
+  <h3>1. Une jeune femme élevée par son cousin</h3>
+
+  <p>
+
+    Esther, dont le nom hébreu était Hadassa, était une jeune femme
+
+    juive. Elle avait perdu ses parents et avait été élevée par
+
+    son cousin Mardochée, qui prit soin d'elle comme de sa propre fille.
+
+  </p>
+
+  <p>
+
+    À cette époque, le roi Assuérus régnait sur l'empire perse.
+
+    Esther fut choisie parmi les jeunes femmes du royaume pour devenir
+
+    reine à la place de Vasthi.
+
+  </p>
+
+  <p><strong>Référence biblique :</strong> Esther 2:5-18.</p>
+
+  <h3>2. Mardochée découvre un complot</h3>
+
+  <p>
+
+    Un jour, Mardochée découvrit un complot contre le roi.
+
+    Il en informa Esther, qui prévint le roi en son nom.
+
+    Le complot fut déjoué et cet événement fut inscrit dans
+
+    les chroniques royales.
+
+  </p>
+
+  <p><strong>Référence biblique :</strong> Esther 2:19-23.</p>
+
+  <h3>3. Haman prépare un terrible projet</h3>
+
+  <p>
+
+    Un homme nommé Haman occupait une place importante auprès du roi.
+
+    Il se mit en colère contre Mardochée parce que celui-ci refusait
+
+    de se prosterner devant lui.
+
+  </p>
+
+  <p>
+
+    Haman décida alors de faire détruire tous les Juifs de l'empire.
+
+    Il réussit à obtenir du roi un décret qui menaçait le peuple
+
+    d'Esther.
+
+  </p>
+
+  <p><strong>Référence biblique :</strong> Esther 3.</p>
+
+  <h3>4. Esther choisit le courage</h3>
+
+  <p>
+
+    Mardochée demanda à Esther d'intervenir auprès du roi.
+
+    Mais entrer chez le roi sans y être invitée pouvait lui coûter
+
+    la vie. Esther demanda alors à son peuple de jeûner pendant
+
+    trois jours avec elle.
+
+  </p>
+
+  <p>
+
+    Après ce temps, elle décida d'aller voir le roi, malgré le danger.
+
+    Elle déclara qu'elle était prête à risquer sa vie pour son peuple.
+
+  </p>
+
+  <p><strong>Référence biblique :</strong> Esther 4:10-17.</p>
+
+  <h3>5. Esther révèle la vérité</h3>
+
+  <p>
+
+    Esther invita le roi et Haman à deux banquets. Lors du second,
+
+    elle révéla au roi qu'elle était juive et expliqua le projet
+
+    d'Haman contre son peuple.
+
+  </p>
+
+  <p>
+
+    Le roi prit des mesures contre Haman et le peuple juif fut
+
+    autorisé à se défendre. Les Juifs furent ainsi délivrés
+
+    de la menace qui pesait sur eux.
+
+  </p>
+
+  <p><strong>Référence biblique :</strong> Esther 5 à 8.</p>
+
+  <h3>6. Une délivrance célébrée chaque année</h3>
+
+  <p>
+
+    Après cette délivrance, les Juifs célébrèrent leur victoire
+
+    et leur survie. Cette fête fut appelée Pourim.
+
+    Elle rappelle le courage d'Esther et la délivrance de son peuple.
+
+  </p>
+
+  <p><strong>Référence biblique :</strong> Esther 9:20-32.</p>
+
+</section>
+
+<section class="lecons">
+
+  <h2>🌿 Ce que nous retenons</h2>
+
+  <ul>
+
+    <li>Le courage, c'est parfois agir même lorsque nous avons peur.</li>
+
+    <li>Nous pouvons utiliser notre place et nos possibilités pour aider les autres.</li>
+
+    <li>Il est important de défendre les personnes qui sont en danger.</li>
+
+    <li>La solidarité et le soutien des autres nous donnent de la force.</li>
+
+    <li>Il faut réfléchir avant d'agir et choisir le bon moment pour parler.</li>
+
+    <li>Une seule personne peut parfois faire une grande différence.</li>
+
+  </ul>
+
+</section>
+
+<section class="quiz">
+
+  <h2>🎯 Le quiz d'Esther</h2>
+
+  <p>Réponds aux cinq questions pour vérifier ce que tu as appris !</p>
+
+  <div class="question quiz-question" data-answer="1">
+
+    <p><strong>1. Qui était Esther avant de devenir reine ?</strong></p>
+
+    <button class="reponse" data-choice="0">Une servante du palais</button>
+
+    <button class="reponse" data-choice="1">Une jeune femme juive</button>
+
+    <button class="reponse" data-choice="2">La fille du roi</button>
+
+    <p class="feedback" aria-live="polite"></p>
 
   </div>
 
-  <div class="contenu">
+  <div class="question quiz-question" data-answer="2">
 
-    <h2>📖 Dans la Bible</h2>
+    <p><strong>2. Qui avait élevé Esther ?</strong></p>
 
-    <p>Livre d'Esther, chapitres 1 à 10</p>
+    <button class="reponse" data-choice="0">Haman</button>
+
+    <button class="reponse" data-choice="1">Assuérus</button>
+
+    <button class="reponse" data-choice="2">Mardochée</button>
+
+    <p class="feedback" aria-live="polite"></p>
 
   </div>
+
+  <div class="question quiz-question" data-answer="0">
+
+    <p><strong>3. Quel était le projet d'Haman ?</strong></p>
+
+    <button class="reponse" data-choice="0">Faire détruire les Juifs</button>
+
+    <button class="reponse" data-choice="1">Devenir roi</button>
+
+    <button class="reponse" data-choice="2">Quitter le royaume</button>
+
+    <p class="feedback" aria-live="polite"></p>
+
+  </div>
+
+  <div class="question quiz-question" data-answer="1">
+
+    <p><strong>4. Que demanda Esther à son peuple avant d'aller voir le roi ?</strong></p>
+
+    <button class="reponse" data-choice="0">De partir du royaume</button>
+
+    <button class="reponse" data-choice="1">De jeûner pendant trois jours</button>
+
+    <button class="reponse" data-choice="2">De combattre le roi</button>
+
+    <p class="feedback" aria-live="polite"></p>
+
+  </div>
+
+  <div class="question quiz-question" data-answer="2">
+
+    <p><strong>5. Quelle qualité Esther nous enseigne-t-elle particulièrement ?</strong></p>
+
+    <button class="reponse" data-choice="0">La jalousie</button>
+
+    <button class="reponse" data-choice="1">L'orgueil</button>
+
+    <button class="reponse" data-choice="2">Le courage</button>
+
+    <p class="feedback" aria-live="polite"></p>
+
+  </div>
+
+  <p id="resultat" aria-live="polite">Score : 0 / 5</p>
+
+  <div style="text-align:center;">
+
+    <button type="button" id="recommencer">Recommencer le quiz</button>
+
+  </div>
+
+</section>
+
+<section class="lecons">
+
+  <h2>💛 Les leçons à retenir</h2>
+
+  <p><strong>Le courage :</strong> Esther a osé parler au roi malgré le danger. Nous pouvons apprendre à faire ce qui est juste même lorsque cela nous fait peur.</p>
+
+  <p><strong>La solidarité :</strong> Esther n'a pas oublié son peuple. Elle a choisi de ne pas rester indifférente à la souffrance des autres.</p>
+
+  <p><strong>La responsabilité :</strong> notre position, nos talents et nos possibilités peuvent servir à faire le bien.</p>
+
+  <p><strong>La patience :</strong> Esther a préparé ses interventions avec sagesse et a choisi le bon moment pour parler.</p>
+
+  <p><strong>La confiance :</strong> dans les moments difficiles, nous pouvons chercher du soutien, prier et avancer avec courage.</p>
+
+</section>
+
+<section class="questions">
+
+  <h2>🤔 Les questions à se poser</h2>
+
+  <ol>
+
+    <li>Est-ce que j'ose défendre quelqu'un qui subit une injustice ?</li>
+
+    <li>Est-ce que j'utilise mes qualités pour aider les autres ?</li>
+
+    <li>Est-ce que je sais écouter les conseils des personnes qui veulent mon bien ?</li>
+
+    <li>Comment puis-je faire preuve de courage dans ma vie quotidienne ?</li>
+
+    <li>Est-ce que je pense aux personnes qui souffrent autour de moi ?</li>
+
+    <li>Qu'est-ce que l'histoire d'Esther m'apprend aujourd'hui ?</li>
+
+  </ol>
+
+</section>
+
+<section class="priere">
+
+  <h2>🙏 Une prière</h2>
+
+  <p>Seigneur mon Dieu,</p>
+
+  <p>
+
+    Merci pour l'histoire d'Esther et pour son courage.
+
+    Apprends-moi à ne pas fermer les yeux devant l'injustice
+
+    et à aider ceux qui ont besoin de soutien.
+
+  </p>
+
+  <p>
+
+    Donne-moi la force de faire ce qui est juste,
+
+    même lorsque j'ai peur. Apprends-moi à parler avec sagesse,
+
+    à écouter les autres et à utiliser mes qualités pour faire le bien.
+
+  </p>
+
+  <p>
+
+    Mets dans mon cœur l'amour, la compassion et le courage.
+
+    Guide-moi chaque jour sur le chemin du bien.
+
+  </p>
+
+  <p>Au nom de Jésus-Christ. Amen.</p>
+
+</section>
+
+<section class="navigation">
 
   <a class="retour" href="personnages.html">← Retour aux personnages</a>
+
+  <a class="retour" href="univers.html">← Retour à l'univers</a>
+
+</section>
+
+<script>
+
+let score = 0;
+
+let reponsesDonnees = 0;
+
+const questionsQuiz = document.querySelectorAll(".quiz-question");
+
+const resultat = document.getElementById("resultat");
+
+questionsQuiz.forEach((question) => {
+
+  const boutons = question.querySelectorAll(".reponse");
+
+  const bonneReponse = Number(question.dataset.answer);
+
+  const feedback = question.querySelector(".feedback");
+
+  boutons.forEach((bouton) => {
+
+    bouton.addEventListener("click", () => {
+
+      if (question.dataset.done === "true") return;
+
+      question.dataset.done = "true";
+
+      reponsesDonnees++;
+
+      const choix = Number(bouton.dataset.choice);
+
+      if (choix === bonneReponse) {
+
+        score++;
+
+        feedback.textContent = "Bonne réponse ! Bravo ! 🌟";
+
+      } else {
+
+        feedback.textContent = "Ce n'est pas la bonne réponse. Continue d'apprendre ! 🌿";
+
+      }
+
+      boutons.forEach((b) => {
+
+        b.disabled = true;
+
+      });
+
+      resultat.textContent = "Score : " + score + " / 5";
+
+      if (reponsesDonnees === questionsQuiz.length) {
+
+        resultat.textContent =
+
+          "Ton résultat : " + score + " / 5. " +
+
+          (score === 5
+
+            ? "Excellent ! Tu as tout compris ! ❤️"
+
+            : "Bravo pour ta participation ! Tu peux recommencer pour progresser. 🌿");
+
+      }
+
+    });
+
+  });
+
+});
+
+document.getElementById("recommencer").addEventListener("click", () => {
+
+  score = 0;
+
+  reponsesDonnees = 0;
+
+  questionsQuiz.forEach((question) => {
+
+    question.dataset.done = "false";
+
+    question.querySelector(".feedback").textContent = "";
+
+    question.querySelectorAll(".reponse").forEach((bouton) => {
+
+      bouton.disabled = false;
+
+    });
+
+  });
+
+  resultat.textContent = "Score : 0 / 5";
+
+});
+
+</script>
 
 </body>
 
