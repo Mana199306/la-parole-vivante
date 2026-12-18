@@ -1,135 +1,746 @@
 
+
 <!DOCTYPE html>
 
 <html lang="fr">
 
 <head>
 
-  <meta charset="UTF-8">
+<meta charset="UTF-8">
 
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Marie - La Parole Vivante</title>
+<title>Marie - La Parole Vivante</title>
 
-  <style>
+<style>
 
-    body {
+body {
 
-      margin: 0;
+  margin: 0;
 
-      padding: 20px;
+  padding: 20px 12px;
 
-      min-height: 100vh;
+  font-family: Georgia, serif;
 
-      box-sizing: border-box;
+  color: #493719;
 
-      background: linear-gradient(#071a38, #142e52);
+  text-align: center;
 
-      color: white;
+  background: linear-gradient(180deg, #fffdf5, #f5e8c8, #fffdf5);
 
-      font-family: Georgia, serif;
+  line-height: 1.7;
 
-      text-align: center;
+}
 
-    }
+h1, h2, h3 {
 
-    h1, h2 { color: #ffe6a1; }
+  color: #b8862d;
 
-    p { font-size: 17px; line-height: 1.7; }
+}
 
-    .contenu {
+h1 {
 
-      max-width: 600px;
+  font-size: 34px;
 
-      margin: 22px auto;
+}
 
-      padding: 20px;
+.portrait {
 
-      border: 1px solid #d9bd7a;
+  width: 100%;
 
-      border-radius: 18px;
+  max-width: 340px;
 
-      background: #ffffff12;
+  height: auto;
 
-    }
+  border-radius: 18px;
 
-    a {
+  border: 3px solid #d9ad52;
 
-      color: #ffe6a1;
+  box-shadow: 0 5px 15px #8b713c30;
 
-      text-decoration: none;
+  margin: 15px auto;
 
-      font-size: 18px;
+}
 
-    }
+.introduction {
 
-    .retour { display: inline-block; margin: 30px 0; }
+  max-width: 850px;
 
-  </style>
+  margin: 15px auto 25px;
+
+}
+
+.carte, .lecons, .questions, .priere, .quiz {
+
+  max-width: 850px;
+
+  margin: 25px auto;
+
+  padding: 22px;
+
+  background: rgba(255,255,255,0.88);
+
+  border: 1px solid #d9ad52;
+
+  border-radius: 18px;
+
+  box-shadow: 0 4px 12px #8b713c18;
+
+  text-align: left;
+
+}
+
+button, .retour {
+
+  display: inline-block;
+
+  background: linear-gradient(135deg, #ffe6a1, #d9ad52);
+
+  color: #493719;
+
+  border: 0;
+
+  border-radius: 14px;
+
+  padding: 14px 20px;
+
+  margin: 8px;
+
+  font-size: 17px;
+
+  font-weight: bold;
+
+  text-decoration: none;
+
+  cursor: pointer;
+
+  font-family: Georgia, serif;
+
+}
+
+button:hover, .retour:hover {
+
+  filter: brightness(1.04);
+
+}
+
+.question {
+
+  margin: 20px 0;
+
+  padding: 15px;
+
+  background: #fffaf0;
+
+  border-radius: 12px;
+
+  border: 1px solid #ead39c;
+
+}
+
+.reponse {
+
+  display: block;
+
+  width: 100%;
+
+  text-align: left;
+
+  margin: 8px 0;
+
+  background: #fff0cc;
+
+  border: 1px solid #d9ad52;
+
+  font-size: 16px;
+
+}
+
+.reponse:disabled {
+
+  opacity: 0.85;
+
+  cursor: default;
+
+}
+
+.feedback {
+
+  font-weight: bold;
+
+  margin-top: 10px;
+
+}
+
+#resultat {
+
+  font-size: 20px;
+
+  font-weight: bold;
+
+  color: #8a641c;
+
+  margin-top: 20px;
+
+}
+
+.navigation {
+
+  max-width: 850px;
+
+  margin: 35px auto 15px;
+
+  padding: 15px;
+
+  text-align: center;
+
+}
+
+@media (max-width: 480px) {
+
+  h1 {
+
+    font-size: 29px;
+
+  }
+
+  .carte, .lecons, .questions, .priere, .quiz {
+
+    padding: 17px;
+
+  }
+
+  button, .retour {
+
+    font-size: 16px;
+
+  }
+
+}
+
+</style>
 
 </head>
 
 <body>
 
-  <h1>🌹 Marie, la mère de Jésus</h1>
+<header>
 
-  <div class="contenu">
+  <h1>Marie</h1>
 
-    <h2>Une annonce extraordinaire</h2>
+  <p><strong>Une femme de foi, d'humilité et de confiance en Dieu</strong></p>
 
-    <p>Marie était une jeune femme qui vivait à Nazareth. Un jour, l'ange Gabriel lui apparut et lui annonça qu'elle allait avoir un fils, Jésus.</p>
+  <img
 
-    <p>Marie accueillit cette annonce avec foi et confiance en Dieu.</p>
+    class="portrait"
 
-  </div>
+    src="59D193C7-3A8A-47F1-A358-5257A181089F.jpg"
 
-  <div class="contenu">
+    alt="Portrait de Marie, la mère de Jésus"
 
-    <h2>La naissance de Jésus</h2>
+    loading="lazy"
 
-    <p>Marie et Joseph se rendirent à Bethléem. C'est là que Jésus naquit. Marie l'enveloppa de langes et le coucha dans une mangeoire, car il n'y avait pas de place pour eux dans la salle d'accueil.</p>
+  >
 
-    <p>Des bergers vinrent rendre visite à l'enfant après avoir reçu une annonce des anges.</p>
+  <div class="introduction">
 
-  </div>
+    <p>
 
-  <div class="contenu">
+      Marie était une jeune femme de Nazareth.
 
-    <h2>Une maman attentive</h2>
+      Dieu l'a choisie pour être la mère de Jésus.
 
-    <p>Marie accompagna Jésus tout au long de sa vie. Elle gardait précieusement dans son cœur les événements qu'elle vivait avec lui.</p>
+      Son histoire nous enseigne la foi, l'humilité,
 
-    <p>Lors d'un mariage à Cana, elle encouragea les serviteurs à faire ce que Jésus leur dirait.</p>
+      l'obéissance et la confiance en Dieu.
 
-  </div>
-
-  <div class="contenu">
-
-    <h2>Au pied de la croix</h2>
-
-    <p>Marie fut présente lorsque Jésus fut crucifié. Elle traversa cette grande épreuve avec douleur.</p>
-
-    <p>Après la résurrection de Jésus, les disciples se réunirent pour prier, et Marie était avec eux.</p>
+    </p>
 
   </div>
 
-  <div class="contenu">
+</header>
 
-    <h2>La leçon de cette histoire</h2>
+<section class="carte">
 
-    <p>L'histoire de Marie nous enseigne la foi, l'humilité, le courage et la confiance en Dieu.</p>
+  <h2>📖 L'histoire de Marie</h2>
+
+  <h3>1. L'annonce de l'ange Gabriel</h3>
+
+  <p>
+
+    Un jour, l'ange Gabriel fut envoyé par Dieu auprès de Marie,
+
+    qui vivait à Nazareth. Il lui annonça qu'elle aurait un fils
+
+    et qu'elle l'appellerait Jésus. Cet enfant serait appelé
+
+    Fils du Très-Haut et son règne n'aurait pas de fin.
+
+  </p>
+
+  <p>
+
+    Marie fut étonnée, mais elle répondit avec confiance :
+
+    elle accepta de servir Dieu selon sa parole.
+
+  </p>
+
+  <p><strong>Référence biblique :</strong> Luc 1:26-38.</p>
+
+  <h3>2. Marie rend visite à Élisabeth</h3>
+
+  <p>
+
+    Après cette annonce, Marie partit rendre visite à sa parente
+
+    Élisabeth, qui attendait elle aussi un enfant.
+
+    Quand Élisabeth entendit la salutation de Marie,
+
+    l'enfant qu'elle portait tressaillit dans son ventre.
+
+  </p>
+
+  <p>
+
+    Élisabeth bénit Marie, et Marie répondit par une louange
+
+    à Dieu, connue sous le nom de Magnificat.
+
+  </p>
+
+  <p><strong>Référence biblique :</strong> Luc 1:39-56.</p>
+
+  <h3>3. La naissance de Jésus</h3>
+
+  <p>
+
+    Marie et Joseph se rendirent à Bethléem.
+
+    C'est là que Jésus naquit. Marie l'enveloppa de langes
+
+    et le coucha dans une mangeoire, car il n'y avait
+
+    pas de place pour eux dans la salle d'hébergement.
+
+  </p>
+
+  <p>
+
+    Des bergers vinrent voir l'enfant après avoir reçu
+
+    l'annonce des anges. Marie gardait et méditait
+
+    ces événements dans son cœur.
+
+  </p>
+
+  <p><strong>Référence biblique :</strong> Luc 2:1-20.</p>
+
+  <h3>4. Marie et Joseph présentent Jésus au Temple</h3>
+
+  <p>
+
+    Selon la loi, Marie et Joseph amenèrent Jésus à Jérusalem
+
+    pour le présenter au Seigneur. Ils y rencontrèrent Siméon,
+
+    un homme juste qui reconnut en Jésus le salut préparé par Dieu.
+
+  </p>
+
+  <p>
+
+    Siméon annonça aussi à Marie qu'une grande douleur
+
+    toucherait un jour son cœur.
+
+  </p>
+
+  <p><strong>Référence biblique :</strong> Luc 2:22-35.</p>
+
+  <h3>5. Jésus au Temple à douze ans</h3>
+
+  <p>
+
+    Lorsque Jésus eut douze ans, Marie et Joseph partirent
+
+    à Jérusalem pour la fête de la Pâque. Sur le chemin du retour,
+
+    ils découvrirent que Jésus n'était pas avec eux.
+
+  </p>
+
+  <p>
+
+    Après l'avoir cherché, ils le retrouvèrent dans le Temple,
+
+    assis au milieu des enseignants, les écoutant et leur posant
+
+    des questions. Marie ne comprit pas tout, mais elle garda
+
+    ces événements dans son cœur.
+
+  </p>
+
+  <p><strong>Référence biblique :</strong> Luc 2:41-52.</p>
+
+  <h3>6. Marie lors des noces de Cana</h3>
+
+  <p>
+
+    Marie était présente lors d'un mariage à Cana, en Galilée.
+
+    Lorsque le vin vint à manquer, elle en parla à Jésus.
+
+    Elle dit ensuite aux serviteurs de faire tout ce que Jésus
+
+    leur demanderait.
+
+  </p>
+
+  <p>
+
+    Jésus accomplit alors son premier signe rapporté dans
+
+    l'Évangile de Jean : il transforma l'eau en vin.
+
+  </p>
+
+  <p><strong>Référence biblique :</strong> Jean 2:1-11.</p>
+
+  <h3>7. Marie au pied de la croix</h3>
+
+  <p>
+
+    Lorsque Jésus fut crucifié, Marie se tenait près de la croix.
+
+    Jésus, voyant sa mère et le disciple qu'il aimait,
+
+    confia sa mère à ce disciple.
+
+  </p>
+
+  <p>
+
+    Marie traversa cette épreuve douloureuse avec les autres
+
+    personnes présentes auprès de Jésus.
+
+  </p>
+
+  <p><strong>Référence biblique :</strong> Jean 19:25-27.</p>
+
+  <h3>8. Marie avec les disciples</h3>
+
+  <p>
+
+    Après l'ascension de Jésus, Marie se trouvait avec les disciples
+
+    à Jérusalem. Ils persévéraient ensemble dans la prière,
+
+    dans l'attente de la promesse du Saint-Esprit.
+
+  </p>
+
+  <p><strong>Référence biblique :</strong> Actes 1:12-14.</p>
+
+</section>
+
+<section class="lecons">
+
+  <h2>🌿 Ce que nous retenons</h2>
+
+  <ul>
+
+    <li>La confiance en Dieu peut nous aider à avancer même lorsque nous ne comprenons pas tout.</li>
+
+    <li>L'humilité nous apprend à accueillir la volonté de Dieu.</li>
+
+    <li>La foi se manifeste aussi par nos paroles et nos actions.</li>
+
+    <li>Il est important de soutenir et d'encourager les autres.</li>
+
+    <li>Nous pouvons garder les paroles de Dieu dans notre cœur et les méditer.</li>
+
+    <li>La prière nous rassemble et nous aide à traverser les épreuves.</li>
+
+  </ul>
+
+</section>
+
+<section class="quiz">
+
+  <h2>🎯 Le quiz de Marie</h2>
+
+  <p>Réponds aux cinq questions pour vérifier ce que tu as appris !</p>
+
+  <div class="question quiz-question" data-answer="1">
+
+    <p><strong>1. Quel ange annonça à Marie qu'elle aurait un fils ?</strong></p>
+
+    <button class="reponse" data-choice="0">Michel</button>
+
+    <button class="reponse" data-choice="1">Gabriel</button>
+
+    <button class="reponse" data-choice="2">Raphaël</button>
+
+    <p class="feedback" aria-live="polite"></p>
 
   </div>
 
-  <div class="contenu">
+  <div class="question quiz-question" data-answer="2">
 
-    <h2>📖 Dans la Bible</h2>
+    <p><strong>2. Dans quelle ville Jésus est-il né ?</strong></p>
 
-    <p>Luc, chapitres 1 à 2 ; Jean, chapitres 2 et 19 ; Actes, chapitre 1</p>
+    <button class="reponse" data-choice="0">Nazareth</button>
+
+    <button class="reponse" data-choice="1">Jérusalem</button>
+
+    <button class="reponse" data-choice="2">Bethléem</button>
+
+    <p class="feedback" aria-live="polite"></p>
 
   </div>
+
+  <div class="question quiz-question" data-answer="0">
+
+    <p><strong>3. Qui Marie est-elle allée visiter après l'annonce de l'ange ?</strong></p>
+
+    <button class="reponse" data-choice="0">Élisabeth</button>
+
+    <button class="reponse" data-choice="1">Marthe</button>
+
+    <button class="reponse" data-choice="2">Marie de Béthanie</button>
+
+    <p class="feedback" aria-live="polite"></p>
+
+  </div>
+
+  <div class="question quiz-question" data-answer="1">
+
+    <p><strong>4. Quel fut le premier signe de Jésus rapporté dans l'Évangile de Jean ?</strong></p>
+
+    <button class="reponse" data-choice="0">La guérison d'un aveugle</button>
+
+    <button class="reponse" data-choice="1">L'eau changée en vin</button>
+
+    <button class="reponse" data-choice="2">La multiplication des pains</button>
+
+    <p class="feedback" aria-live="polite"></p>
+
+  </div>
+
+  <div class="question quiz-question" data-answer="2">
+
+    <p><strong>5. Quelle qualité Marie nous enseigne-t-elle particulièrement ?</strong></p>
+
+    <button class="reponse" data-choice="0">L'orgueil</button>
+
+    <button class="reponse" data-choice="1">La jalousie</button>
+
+    <button class="reponse" data-choice="2">La foi et la confiance en Dieu</button>
+
+    <p class="feedback" aria-live="polite"></p>
+
+  </div>
+
+  <p id="resultat" aria-live="polite">Score : 0 / 5</p>
+
+  <div style="text-align:center;">
+
+    <button type="button" id="recommencer">Recommencer le quiz</button>
+
+  </div>
+
+</section>
+
+<section class="lecons">
+
+  <h2>💛 Les leçons à retenir</h2>
+
+  <p><strong>La foi :</strong> Marie a accueilli l'annonce de Dieu avec confiance, même si elle ne connaissait pas tout ce qui l'attendait.</p>
+
+  <p><strong>L'humilité :</strong> elle a accepté de servir Dieu sans chercher à se mettre en avant.</p>
+
+  <p><strong>L'amour :</strong> Marie a accompagné Jésus et est restée près de lui dans les moments difficiles.</p>
+
+  <p><strong>La méditation :</strong> elle gardait dans son cœur les événements et les paroles qu'elle ne comprenait pas encore.</p>
+
+  <p><strong>La prière :</strong> après l'ascension de Jésus, elle a prié avec les disciples dans l'attente du Saint-Esprit.</p>
+
+</section>
+
+<section class="questions">
+
+  <h2>🤔 Les questions à se poser</h2>
+
+  <ol>
+
+    <li>Est-ce que je fais confiance à Dieu même lorsque je ne comprends pas tout ?</li>
+
+    <li>Est-ce que je sais rester humble dans mes paroles et mes actions ?</li>
+
+    <li>Est-ce que je prends le temps de méditer les paroles de Dieu ?</li>
+
+    <li>Est-ce que je soutiens les personnes qui traversent des moments difficiles ?</li>
+
+    <li>Est-ce que je prends du temps pour prier ?</li>
+
+    <li>Qu'est-ce que l'histoire de Marie m'apprend aujourd'hui ?</li>
+
+  </ol>
+
+</section>
+
+<section class="priere">
+
+  <h2>🙏 Une prière</h2>
+
+  <p>Seigneur mon Dieu,</p>
+
+  <p>
+
+    Merci pour l'histoire de Marie et pour son exemple de foi,
+
+    d'humilité et de confiance.
+
+    Aide-moi à accueillir ta parole avec un cœur ouvert.
+
+  </p>
+
+  <p>
+
+    Apprends-moi à faire confiance à Dieu même lorsque
+
+    je ne comprends pas tout. Donne-moi la force de rester
+
+    fidèle dans les moments de joie comme dans les épreuves.
+
+  </p>
+
+  <p>
+
+    Aide-moi à aimer, à soutenir les autres et à garder
+
+    tes enseignements dans mon cœur.
+
+  </p>
+
+  <p>
+
+    Guide-moi chaque jour sur le chemin de Jésus.
+
+  </p>
+
+  <p>Au nom de Jésus-Christ. Amen.</p>
+
+</section>
+
+<section class="navigation">
 
   <a class="retour" href="personnages.html">← Retour aux personnages</a>
+
+  <a class="retour" href="univers.html">← Retour à l'univers</a>
+
+</section>
+
+<script>
+
+let score = 0;
+
+let reponsesDonnees = 0;
+
+const questionsQuiz = document.querySelectorAll(".quiz-question");
+
+const resultat = document.getElementById("resultat");
+
+questionsQuiz.forEach((question) => {
+
+  const boutons = question.querySelectorAll(".reponse");
+
+  const bonneReponse = Number(question.dataset.answer);
+
+  const feedback = question.querySelector(".feedback");
+
+  boutons.forEach((bouton) => {
+
+    bouton.addEventListener("click", () => {
+
+      if (question.dataset.done === "true") return;
+
+      question.dataset.done = "true";
+
+      reponsesDonnees++;
+
+      const choix = Number(bouton.dataset.choice);
+
+      if (choix === bonneReponse) {
+
+        score++;
+
+        feedback.textContent = "Bonne réponse ! Bravo ! 🌟";
+
+      } else {
+
+        feedback.textContent = "Ce n'est pas la bonne réponse. Continue d'apprendre ! 🌿";
+
+      }
+
+      boutons.forEach((b) => {
+
+        b.disabled = true;
+
+      });
+
+      resultat.textContent = "Score : " + score + " / 5";
+
+      if (reponsesDonnees === questionsQuiz.length) {
+
+        resultat.textContent =
+
+          "Ton résultat : " + score + " / 5. " +
+
+          (score === 5
+
+            ? "Excellent ! Tu as tout compris ! ❤️"
+
+            : "Bravo pour ta participation ! Tu peux recommencer pour progresser. 🌿");
+
+      }
+
+    });
+
+  });
+
+});
+
+document.getElementById("recommencer").addEventListener("click", () => {
+
+  score = 0;
+
+  reponsesDonnees = 0;
+
+  questionsQuiz.forEach((question) => {
+
+    question.dataset.done = "false";
+
+    question.querySelector(".feedback").textContent = "";
+
+    question.querySelectorAll(".reponse").forEach((bouton) => {
+
+      bouton.disabled = false;
+
+    });
+
+  });
+
+  resultat.textContent = "Score : 0 / 5";
+
+});
+
+</script>
 
 </body>
 
