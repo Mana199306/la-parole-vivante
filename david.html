@@ -1,125 +1,666 @@
 
+
 <!DOCTYPE html>
 
 <html lang="fr">
 
 <head>
 
-  <meta charset="UTF-8">
+<meta charset="UTF-8">
 
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>David - La Parole Vivante</title>
+<title>David - La Parole Vivante</title>
 
-  <style>
+<style>
 
-    body {
+body {
 
-      margin: 0;
+  margin: 0;
 
-      padding: 20px;
+  padding: 20px 12px;
 
-      min-height: 100vh;
+  font-family: Georgia, serif;
 
-      box-sizing: border-box;
+  color: #493719;
 
-      background: linear-gradient(#071a38, #142e52);
+  text-align: center;
 
-      color: white;
+  background: linear-gradient(180deg, #fffdf5, #f5e8c8, #fffdf5);
 
-      font-family: Georgia, serif;
+  line-height: 1.7;
 
-      text-align: center;
+}
 
-    }
+h1, h2, h3 {
 
-    h1, h2 { color: #ffe6a1; }
+  color: #b8862d;
 
-    p { font-size: 17px; line-height: 1.7; }
+}
 
-    .contenu {
+h1 {
 
-      max-width: 600px;
+  font-size: 34px;
 
-      margin: 22px auto;
+}
 
-      padding: 20px;
+.portrait {
 
-      border: 1px solid #d9bd7a;
+  width: 100%;
 
-      border-radius: 18px;
+  max-width: 340px;
 
-      background: #ffffff12;
+  height: auto;
 
-    }
+  border-radius: 18px;
 
-    a {
+  border: 3px solid #d9ad52;
 
-      color: #ffe6a1;
+  box-shadow: 0 5px 15px #8b713c30;
 
-      text-decoration: none;
+  margin: 15px auto;
 
-      font-size: 18px;
+}
 
-    }
+.introduction {
 
-    .retour { display: inline-block; margin: 30px 0; }
+  max-width: 850px;
 
-  </style>
+  margin: 15px auto 25px;
+
+}
+
+.carte, .lecons, .questions, .priere, .quiz {
+
+  max-width: 850px;
+
+  margin: 25px auto;
+
+  padding: 22px;
+
+  background: rgba(255,255,255,0.88);
+
+  border: 1px solid #d9ad52;
+
+  border-radius: 18px;
+
+  box-shadow: 0 4px 12px #8b713c18;
+
+  text-align: left;
+
+}
+
+button, .retour {
+
+  display: inline-block;
+
+  background: linear-gradient(135deg, #ffe6a1, #d9ad52);
+
+  color: #493719;
+
+  border: 0;
+
+  border-radius: 14px;
+
+  padding: 14px 20px;
+
+  margin: 8px;
+
+  font-size: 17px;
+
+  font-weight: bold;
+
+  text-decoration: none;
+
+  cursor: pointer;
+
+  font-family: Georgia, serif;
+
+}
+
+button:hover, .retour:hover {
+
+  filter: brightness(1.04);
+
+}
+
+.question {
+
+  margin: 20px 0;
+
+  padding: 15px;
+
+  background: #fffaf0;
+
+  border-radius: 12px;
+
+  border: 1px solid #ead39c;
+
+}
+
+.reponse {
+
+  display: block;
+
+  width: 100%;
+
+  text-align: left;
+
+  margin: 8px 0;
+
+  background: #fff0cc;
+
+  border: 1px solid #d9ad52;
+
+  font-size: 16px;
+
+}
+
+.reponse:disabled {
+
+  opacity: 0.85;
+
+  cursor: default;
+
+}
+
+.feedback {
+
+  font-weight: bold;
+
+  margin-top: 10px;
+
+}
+
+#resultat {
+
+  font-size: 20px;
+
+  font-weight: bold;
+
+  color: #8a641c;
+
+  margin-top: 20px;
+
+}
+
+.navigation {
+
+  max-width: 850px;
+
+  margin: 35px auto 15px;
+
+  padding: 15px;
+
+  text-align: center;
+
+}
+
+@media (max-width: 480px) {
+
+  h1 {
+
+    font-size: 29px;
+
+  }
+
+  .carte, .lecons, .questions, .priere, .quiz {
+
+    padding: 17px;
+
+  }
+
+  button, .retour {
+
+    font-size: 16px;
+
+  }
+
+}
+
+</style>
 
 </head>
 
 <body>
 
-  <h1>⭐ David, le berger devenu roi</h1>
+<header>
 
-  <div class="contenu">
+  <h1>David</h1>
 
-    <h2>Un jeune berger choisi par Dieu</h2>
+  <p><strong>Un cœur qui apprend à faire confiance à Dieu</strong></p>
 
-    <p>David était le plus jeune fils de Jessé. Il gardait les moutons de sa famille et jouait de la harpe.</p>
+  <img
 
-    <p>Dieu envoya le prophète Samuel pour choisir David comme futur roi d'Israël. David n'était pas le plus grand ni le plus fort, mais Dieu regardait son cœur.</p>
+    class="portrait"
 
-  </div>
+    src="775FEFB9-D8F7-4A0A-AEBB-8250CBF89D16.jpg"
 
-  <div class="contenu">
+    alt="Portrait de David"
 
-    <h2>David et Goliath</h2>
+    loading="lazy"
 
-    <p>Un géant nommé Goliath défiait l'armée d'Israël. David décida de lui faire face, même si tout le monde avait peur.</p>
+  >
 
-    <p>Avec sa fronde, une pierre et surtout sa confiance en Dieu, David vainquit Goliath.</p>
+  <div class="introduction">
 
-  </div>
+    <p>
 
-  <div class="contenu">
+      David était un jeune berger choisi par Dieu.
 
-    <h2>Un roi et un musicien</h2>
+      Son histoire nous enseigne le courage, la foi,
 
-    <p>David devint roi d'Israël. Il aimait Dieu et composait des chants et des prières que nous retrouvons dans les Psaumes.</p>
+      le pardon et l'importance de reconnaître ses erreurs.
 
-    <p>Il fit aussi des erreurs, mais il reconnut ses fautes et demanda pardon à Dieu.</p>
-
-  </div>
-
-  <div class="contenu">
-
-    <h2>La leçon de cette histoire</h2>
-
-    <p>L'histoire de David nous enseigne le courage, l'humilité et la confiance en Dieu. Elle nous rappelle que Dieu regarde le cœur plutôt que les apparences.</p>
+    </p>
 
   </div>
 
-  <div class="contenu">
+</header>
 
-    <h2>📖 Dans la Bible</h2>
+<section class="carte">
 
-    <p>1 Samuel, chapitres 16 à 17 ; 2 Samuel ; Psaumes</p>
+  <h2>📖 L'histoire de David</h2>
+
+  <h3>1. Un jeune berger choisi par Dieu</h3>
+
+  <p>
+
+    David était le fils de Jessé. Il gardait les moutons de sa famille.
+
+    Alors que ses frères semblaient être des candidats plus évidents,
+
+    Dieu demanda au prophète Samuel de choisir David pour être roi.
+
+    Dieu regardait avant tout son cœur.
+
+  </p>
+
+  <p><strong>Référence biblique :</strong> 1 Samuel 16:1-13.</p>
+
+  <h3>2. David et Goliath</h3>
+
+  <p>
+
+    Un jour, un géant nommé Goliath défia l'armée d'Israël.
+
+    David, encore jeune, refusa de se laisser intimider.
+
+    Il fit confiance à Dieu et affronta Goliath avec sa fronde
+
+    et une pierre. Il remporta la victoire.
+
+  </p>
+
+  <p><strong>Référence biblique :</strong> 1 Samuel 17.</p>
+
+  <h3>3. L'amitié de David et Jonathan</h3>
+
+  <p>
+
+    David devint très proche de Jonathan, le fils du roi Saül.
+
+    Ils partagèrent une amitié profonde et se promirent fidélité.
+
+    Jonathan protégea David lorsque Saül devint jaloux de lui.
+
+  </p>
+
+  <p><strong>Référence biblique :</strong> 1 Samuel 18:1-4 ; 19:1-7 ; 20.</p>
+
+  <h3>4. David épargne le roi Saül</h3>
+
+  <p>
+
+    Saül poursuivit David parce qu'il voulait lui faire du mal.
+
+    Pourtant, lorsque David eut l'occasion de se venger,
+
+    il choisit de ne pas tuer le roi. Il préféra laisser
+
+    la justice entre les mains de Dieu.
+
+  </p>
+
+  <p><strong>Référence biblique :</strong> 1 Samuel 24 ; 26.</p>
+
+  <h3>5. David devient roi</h3>
+
+  <p>
+
+    Après la mort de Saül, David devint roi d'Israël.
+
+    Il régna sur le peuple et établit Jérusalem comme capitale.
+
+    Dieu lui fit aussi une promesse importante concernant
+
+    sa descendance et son royaume.
+
+  </p>
+
+  <p><strong>Référence biblique :</strong> 2 Samuel 5:1-5 ; 7:8-16.</p>
+
+  <h3>6. David reconnaît ses erreurs</h3>
+
+  <p>
+
+    David commit une grave faute envers Urie et prit sa femme,
+
+    Bath-Schéba. Le prophète Nathan vint lui parler pour lui
+
+    montrer son péché. David reconnut sa faute et demanda
+
+    pardon à Dieu.
+
+  </p>
+
+  <p>
+
+    Son histoire nous rappelle que même une personne choisie
+
+    par Dieu peut faire de mauvais choix, mais qu'elle doit
+
+    reconnaître ses erreurs et revenir sincèrement vers Dieu.
+
+  </p>
+
+  <p><strong>Référence biblique :</strong> 2 Samuel 11–12 ; Psaume 51.</p>
+
+</section>
+
+<section class="lecons">
+
+  <h2>🌿 Ce que nous retenons</h2>
+
+  <ul>
+
+    <li>Dieu regarde le cœur et pas seulement les apparences.</li>
+
+    <li>La foi en Dieu peut nous donner du courage face aux difficultés.</li>
+
+    <li>Une véritable amitié repose sur la fidélité et la confiance.</li>
+
+    <li>La vengeance n'est pas la solution.</li>
+
+    <li>Personne n'est parfait : il faut savoir reconnaître ses erreurs.</li>
+
+    <li>Le pardon et la repentance nous aident à revenir vers Dieu.</li>
+
+  </ul>
+
+</section>
+
+<section class="quiz">
+
+  <h2>🎯 Le quiz de David</h2>
+
+  <p>Réponds aux cinq questions pour vérifier ce que tu as appris !</p>
+
+  <div class="question quiz-question" data-answer="1">
+
+    <p><strong>1. Quel était le métier de David lorsqu'il était jeune ?</strong></p>
+
+    <button class="reponse" data-choice="0">Pêcheur</button>
+
+    <button class="reponse" data-choice="1">Berger</button>
+
+    <button class="reponse" data-choice="2">Soldat</button>
+
+    <p class="feedback" aria-live="polite"></p>
 
   </div>
+
+  <div class="question quiz-question" data-answer="2">
+
+    <p><strong>2. Qui David a-t-il affronté avec sa fronde ?</strong></p>
+
+    <button class="reponse" data-choice="0">Pharaon</button>
+
+    <button class="reponse" data-choice="1">Saül</button>
+
+    <button class="reponse" data-choice="2">Goliath</button>
+
+    <p class="feedback" aria-live="polite"></p>
+
+  </div>
+
+  <div class="question quiz-question" data-answer="0">
+
+    <p><strong>3. Comment s'appelait le grand ami de David ?</strong></p>
+
+    <button class="reponse" data-choice="0">Jonathan</button>
+
+    <button class="reponse" data-choice="1">Moïse</button>
+
+    <button class="reponse" data-choice="2">Noé</button>
+
+    <p class="feedback" aria-live="polite"></p>
+
+  </div>
+
+  <div class="question quiz-question" data-answer="1">
+
+    <p><strong>4. Qu'a choisi de faire David lorsqu'il a eu l'occasion de tuer Saül ?</strong></p>
+
+    <button class="reponse" data-choice="0">Il s'est vengé</button>
+
+    <button class="reponse" data-choice="1">Il l'a épargné</button>
+
+    <button class="reponse" data-choice="2">Il est devenu son ennemi</button>
+
+    <p class="feedback" aria-live="polite"></p>
+
+  </div>
+
+  <div class="question quiz-question" data-answer="2">
+
+    <p><strong>5. Que devons-nous apprendre de David lorsqu'il a reconnu ses fautes ?</strong></p>
+
+    <button class="reponse" data-choice="0">Cacher nos erreurs</button>
+
+    <button class="reponse" data-choice="1">Accuser les autres</button>
+
+    <button class="reponse" data-choice="2">Reconnaître nos erreurs et demander pardon</button>
+
+    <p class="feedback" aria-live="polite"></p>
+
+  </div>
+
+  <p id="resultat" aria-live="polite">Score : 0 / 5</p>
+
+  <div style="text-align:center;">
+
+    <button type="button" id="recommencer">Recommencer le quiz</button>
+
+  </div>
+
+</section>
+
+<section class="lecons">
+
+  <h2>💛 Les leçons à retenir</h2>
+
+  <p><strong>Le courage :</strong> comme David face à Goliath, nous pouvons affronter nos difficultés avec confiance en Dieu.</p>
+
+  <p><strong>L'humilité :</strong> Dieu ne regarde pas uniquement notre apparence ou notre importance aux yeux des autres.</p>
+
+  <p><strong>Le pardon :</strong> nous devons apprendre à pardonner plutôt qu'à chercher à nous venger.</p>
+
+  <p><strong>La repentance :</strong> lorsque nous faisons une erreur, nous devons avoir le courage de la reconnaître et demander pardon.</p>
+
+  <p><strong>La fidélité :</strong> l'amitié de David et Jonathan nous montre la valeur de la loyauté.</p>
+
+</section>
+
+<section class="questions">
+
+  <h2>🤔 Les questions à se poser</h2>
+
+  <ol>
+
+    <li>Est-ce que je fais confiance à Dieu lorsque j'ai peur ?</li>
+
+    <li>Est-ce que je juge les personnes sur leur apparence ?</li>
+
+    <li>Est-ce que je sais être un bon ami ou une bonne amie ?</li>
+
+    <li>Est-ce que je cherche à me venger lorsque quelqu'un me fait du mal ?</li>
+
+    <li>Est-ce que je sais reconnaître mes erreurs et demander pardon ?</li>
+
+    <li>Qu'est-ce que l'histoire de David m'apprend aujourd'hui ?</li>
+
+  </ol>
+
+</section>
+
+<section class="priere">
+
+  <h2>🙏 Une prière</h2>
+
+  <p>
+
+    Seigneur mon Dieu,
+
+  </p>
+
+  <p>
+
+    Merci pour l'histoire de David et pour les leçons qu'elle nous enseigne.
+
+    Apprends-moi à avoir confiance en toi, même lorsque les difficultés
+
+    semblent grandes.
+
+  </p>
+
+  <p>
+
+    Donne-moi un cœur humble, courageux et fidèle.
+
+    Aide-moi à pardonner, à aimer les autres et à reconnaître mes erreurs.
+
+    Lorsque je tombe, donne-moi la force de revenir vers toi.
+
+  </p>
+
+  <p>
+
+    Guide mes pensées, mes paroles et mes actions chaque jour.
+
+  </p>
+
+  <p>
+
+    Au nom de Jésus-Christ. Amen.
+
+  </p>
+
+</section>
+
+<section class="navigation">
 
   <a class="retour" href="personnages.html">← Retour aux personnages</a>
+
+  <a class="retour" href="univers.html">← Retour à l'univers</a>
+
+</section>
+
+<script>
+
+let score = 0;
+
+let reponsesDonnees = 0;
+
+const questionsQuiz = document.querySelectorAll(".quiz-question");
+
+const resultat = document.getElementById("resultat");
+
+questionsQuiz.forEach((question) => {
+
+  const boutons = question.querySelectorAll(".reponse");
+
+  const bonneReponse = Number(question.dataset.answer);
+
+  const feedback = question.querySelector(".feedback");
+
+  boutons.forEach((bouton) => {
+
+    bouton.addEventListener("click", () => {
+
+      if (question.dataset.done === "true") return;
+
+      question.dataset.done = "true";
+
+      reponsesDonnees++;
+
+      const choix = Number(bouton.dataset.choice);
+
+      if (choix === bonneReponse) {
+
+        score++;
+
+        feedback.textContent = "Bonne réponse ! Bravo ! 🌟";
+
+      } else {
+
+        feedback.textContent = "Ce n'est pas la bonne réponse. Continue d'apprendre ! 🌿";
+
+      }
+
+      boutons.forEach((b) => {
+
+        b.disabled = true;
+
+      });
+
+      resultat.textContent = "Score : " + score + " / 5";
+
+      if (reponsesDonnees === questionsQuiz.length) {
+
+        resultat.textContent =
+
+          "Ton résultat : " + score + " / 5. " +
+
+          (score === 5
+
+            ? "Excellent ! Tu as tout compris ! ❤️"
+
+            : "Bravo pour ta participation ! Tu peux recommencer pour progresser. 🌿");
+
+      }
+
+    });
+
+  });
+
+});
+
+document.getElementById("recommencer").addEventListener("click", () => {
+
+  score = 0;
+
+  reponsesDonnees = 0;
+
+  questionsQuiz.forEach((question) => {
+
+    question.dataset.done = "false";
+
+    question.querySelector(".feedback").textContent = "";
+
+    question.querySelectorAll(".reponse").forEach((bouton) => {
+
+      bouton.disabled = false;
+
+    });
+
+  });
+
+  resultat.textContent = "Score : 0 / 5";
+
+});
+
+</script>
 
 </body>
 
