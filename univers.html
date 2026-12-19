@@ -8,69 +8,339 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+  <meta name="description" content="Bienvenue dans La Parole Vivante, un univers pour découvrir les histoires, les personnages et les aventures de la Bible.">
+
   <title>La Parole Vivante - Univers</title>
 
   <style>
+
+    * {
+
+      box-sizing: border-box;
+
+    }
+
+    html {
+
+      scroll-behavior: smooth;
+
+    }
 
     body {
 
       margin: 0;
 
-      padding: 25px;
+      padding: 30px 18px 40px;
 
       min-height: 100vh;
 
-      box-sizing: border-box;
+      background:
 
-      background: linear-gradient(#071a38, #142e52);
+        radial-gradient(circle at top, #263f69 0%, transparent 45%),
 
-      color: white;
+        linear-gradient(180deg, #071a38, #142e52);
+
+      color: #ffffff;
 
       font-family: Georgia, serif;
 
       text-align: center;
 
+      line-height: 1.7;
+
+    }
+
+    .skip-link {
+
+      position: absolute;
+
+      top: -100px;
+
+      left: 15px;
+
+      padding: 12px 18px;
+
+      background: #ffe6a1;
+
+      color: #071a38;
+
+      border-radius: 10px;
+
+      z-index: 10;
+
+    }
+
+    .skip-link:focus {
+
+      top: 15px;
+
+    }
+
+    header {
+
+      max-width: 800px;
+
+      margin: 25px auto 45px;
+
     }
 
     h1 {
 
+      margin-bottom: 15px;
+
       color: #ffe6a1;
 
-      font-size: 30px;
+      font-size: clamp(2rem, 7vw, 3rem);
+
+      line-height: 1.25;
+
+      text-shadow: 0 0 18px #ffe6a155;
 
     }
 
-    p {
+    .subtitle {
 
-      font-size: 18px;
+      max-width: 650px;
 
-      line-height: 1.6;
+      margin: 0 auto;
+
+      font-size: clamp(1.05rem, 4vw, 1.3rem);
+
+      color: #f5e8c7;
+
+    }
+
+    main {
+
+      max-width: 1050px;
+
+      margin: 0 auto;
+
+    }
+
+    .intro {
+
+      max-width: 700px;
+
+      margin: 0 auto 35px;
+
+      color: #e9edf7;
+
+      font-size: 1.05rem;
+
+    }
+
+    .cards {
+
+      display: grid;
+
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+
+      gap: 24px;
+
+      align-items: stretch;
 
     }
 
     .card {
 
-      margin: 20px auto;
+      display: flex;
 
-      padding: 22px;
+      flex-direction: column;
 
-      max-width: 420px;
+      justify-content: space-between;
+
+      margin: 0;
+
+      padding: 28px 22px;
+
+      min-height: 265px;
 
       border: 1px solid #d9bd7a;
 
-      border-radius: 18px;
+      border-radius: 22px;
 
-      background: #ffffff12;
+      background: linear-gradient(145deg, #ffffff18, #ffffff08);
+
+      box-shadow: 0 8px 25px #00000025;
+
+      transition: transform 0.2s ease, background 0.2s ease;
 
     }
 
-    a {
+    .card:hover {
+
+      transform: translateY(-5px);
+
+      background: #ffffff20;
+
+    }
+
+    .card h2 {
+
+      margin: 0 0 12px;
 
       color: #ffe6a1;
 
+      font-size: 1.45rem;
+
+      line-height: 1.4;
+
+    }
+
+    .card p {
+
+      margin: 0 0 25px;
+
+      color: #f2f3f8;
+
+      font-size: 1.05rem;
+
+    }
+
+    .card a {
+
+      display: inline-block;
+
+      align-self: center;
+
+      padding: 11px 25px;
+
+      border: 1px solid #ffe6a1;
+
+      border-radius: 30px;
+
+      color: #071a38;
+
+      background: #ffe6a1;
+
+      font-size: 1.05rem;
+
+      font-weight: bold;
+
       text-decoration: none;
 
-      font-size: 19px;
+      transition: background 0.2s ease, color 0.2s ease;
+
+    }
+
+    .card a:hover {
+
+      color: #ffe6a1;
+
+      background: transparent;
+
+    }
+
+    .coming-soon {
+
+      display: inline-block;
+
+      align-self: center;
+
+      padding: 9px 20px;
+
+      border: 1px solid #d9bd7a;
+
+      border-radius: 30px;
+
+      color: #ffe6a1;
+
+      font-size: 0.95rem;
+
+    }
+
+    a:focus-visible {
+
+      outline: 3px solid #ffffff;
+
+      outline-offset: 5px;
+
+    }
+
+    .back {
+
+      margin-top: 45px;
+
+    }
+
+    .back a {
+
+      display: inline-block;
+
+      padding: 12px 24px;
+
+      border: 1px solid #d9bd7a;
+
+      border-radius: 30px;
+
+      color: #ffe6a1;
+
+      font-size: 1.05rem;
+
+      text-decoration: none;
+
+      transition: background 0.2s ease;
+
+    }
+
+    .back a:hover {
+
+      background: #ffffff18;
+
+    }
+
+    footer {
+
+      margin-top: 45px;
+
+      color: #cbd4e5;
+
+      font-size: 0.9rem;
+
+    }
+
+    @media (max-width: 600px) {
+
+      body {
+
+        padding: 20px 15px 35px;
+
+      }
+
+      header {
+
+        margin-top: 20px;
+
+      }
+
+      .card {
+
+        min-height: 235px;
+
+      }
+
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      html {
+
+        scroll-behavior: auto;
+
+      }
+
+      *,
+
+      *::before,
+
+      *::after {
+
+        transition: none !important;
+
+        animation: none !important;
+
+      }
 
     }
 
@@ -80,41 +350,129 @@
 
 <body>
 
-  <h1>Bienvenue dans l'univers biblique</h1>
+  <a class="skip-link" href="#contenu">
 
-  <p>Un monde entier pour découvrir la Parole de Dieu.</p>
+    Aller au contenu principal
 
-  <div class="card">
+  </a>
 
-    <h2>📖 Les histoires de la Bible</h2>
+  <header>
 
-    <p>Découvre les grandes histoires de la Bible.</p>
+    <h1>✨ Bienvenue dans l'univers biblique ✨</h1>
 
-    <a href="creation.html">Découvrir</a>
+    <p class="subtitle">
 
-  </div>
+      Un monde entier pour découvrir la Parole de Dieu.
 
-  <div class="card">
+    </p>
 
-    <h2>🌍 Les personnages bibliques</h2>
+  </header>
 
-    <p>Rencontre les hommes et les femmes de la Bible.</p>
+  <main id="contenu">
 
-    <a href="personnages.html">Explorer</a>
+    <p class="intro">
 
-  </div>
+      Explore les récits de la Bible, rencontre celles et ceux
 
-  <div class="card">
+      qui ont marqué son histoire et découvre les enseignements
 
-    <h2>✨ Les aventures bibliques</h2>
+      de Dieu à travers différentes expériences.
 
-    <p>Apprends et découvre à travers des aventures.</p>
+    </p>
 
-    <a href="#">Commencer</a>
+    <div class="cards">
 
-  </div>
+      <section class="card">
 
-  <p><a href="index.html">← Retour à l'accueil</a></p>
+        <div>
+
+          <h2>📖 Les histoires de la Bible</h2>
+
+          <p>
+
+            Découvre les grandes histoires de la Bible
+
+            et les événements qui ont marqué son histoire.
+
+          </p>
+
+        </div>
+
+        <a href="creation.html">
+
+          Découvrir
+
+        </a>
+
+      </section>
+
+      <section class="card">
+
+        <div>
+
+          <h2>🌍 Les personnages bibliques</h2>
+
+          <p>
+
+            Rencontre les hommes et les femmes de la Bible,
+
+            découvre leur vie, leur foi et leurs histoires.
+
+          </p>
+
+        </div>
+
+        <a href="personnages.html">
+
+          Explorer
+
+        </a>
+
+      </section>
+
+      <section class="card">
+
+        <div>
+
+          <h2>✨ Les aventures bibliques</h2>
+
+          <p>
+
+            Apprends, réfléchis et découvre les enseignements
+
+            de la Bible à travers des aventures passionnantes.
+
+          </p>
+
+        </div>
+
+        <span class="coming-soon">
+
+          Bientôt disponible
+
+        </span>
+
+      </section>
+
+    </div>
+
+    <div class="back">
+
+      <a href="index.html">
+
+        ← Retour à l'accueil
+
+      </a>
+
+    </div>
+
+  </main>
+
+  <footer>
+
+    <p>La Parole Vivante — Découvrir, apprendre et grandir dans la foi.</p>
+
+  </footer>
 
 </body>
 
