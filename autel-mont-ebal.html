@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Josué construit un autel sur le mont Ébal. Une histoire biblique sur l'adoration et la fidélité à la Parole de Dieu.">
+
+  <title>L'autel sur le mont Ébal – La Parole Vivante</title>
+
+  <style>
+
+    * {
+
+      box-sizing: border-box;
+
+    }
+
+    html {
+
+      scroll-behavior: smooth;
+
+    }
+
+    body {
+
+      margin: 0;
+
+      padding: 20px;
+
+      font-family: Georgia, serif;
+
+      color: #f8f0dc;
+
+      background: linear-gradient(145deg, #09172c, #1b3150, #10182a);
+
+      line-height: 1.8;
+
+    }
+
+    .container {
+
+      max-width: 950px;
+
+      margin: auto;
+
+    }
+
+    header {
+
+      text-align: center;
+
+      padding: 45px 15px 30px;
+
+    }
+
+    .surtitle {
+
+      color: #e7c77e;
+
+      letter-spacing: 3px;
+
+      text-transform: uppercase;
+
+      font-size: .85rem;
+
+    }
+
+    h1 {
+
+      color: #f3d58d;
+
+      font-size: clamp(2rem, 6vw, 3.4rem);
+
+      line-height: 1.2;
+
+      margin: 15px 0;
+
+    }
+
+    h2 {
+
+      color: #f0d28b;
+
+      font-size: 1.65rem;
+
+      margin-top: 0;
+
+    }
+
+    h3 {
+
+      color: #79591f;
+
+    }
+
+    .subtitle {
+
+      color: #e7dfce;
+
+      font-size: 1.1rem;
+
+    }
+
+    .reference {
+
+      display: inline-block;
+
+      margin-top: 15px;
+
+      padding: 8px 18px;
+
+      border: 1px solid #c9a85e;
+
+      border-radius: 30px;
+
+      color: #f5d991;
+
+    }
+
+    .hero {
+
+      text-align: center;
+
+      padding: 35px 25px;
+
+      margin-bottom: 25px;
+
+      border: 1px solid #a98a4d;
+
+      border-radius: 18px;
+
+      background: linear-gradient(135deg, #253b5d, #14213a);
+
+    }
+
+    .hero-symbol {
+
+      font-size: 3rem;
+
+      margin-bottom: 10px;
+
+    }
+
+    .panel {
+
+      background: #f7efdc;
+
+      color: #263044;
+
+      padding: 28px;
+
+      margin: 25px 0;
+
+      border-radius: 16px;
+
+      box-shadow: 0 8px 25px rgba(0,0,0,.2);
+
+    }
+
+    .panel h2 {
+
+      color: #77551d;
+
+    }
+
+    .panel p {
+
+      margin-bottom: 15px;
+
+    }
+
+    .lesson {
+
+      background: #f3e8c9;
+
+      border-left: 5px solid #bd984c;
+
+      padding: 15px 20px;
+
+      margin: 15px 0;
+
+      border-radius: 8px;
+
+    }
+
+    .verse {
+
+      text-align: center;
+
+      padding: 25px;
+
+      margin: 25px 0;
+
+      border: 1px solid #c8a65f;
+
+      border-radius: 15px;
+
+      color: #f5d991;
+
+      background: #14223a;
+
+      font-size: 1.15rem;
+
+      font-style: italic;
+
+    }
+
+    .question {
+
+      padding: 18px;
+
+      margin: 18px 0;
+
+      border-radius: 10px;
+
+      background: #f4ead0;
+
+      border: 1px solid #dfcda5;
+
+    }
+
+    .question p {
+
+      font-weight: bold;
+
+      color: #293751;
+
+    }
+
+    .question label {
+
+      display: block;
+
+      padding: 7px 5px;
+
+      cursor: pointer;
+
+    }
+
+    input[type="radio"] {
+
+      margin-right: 9px;
+
+      accent-color: #94702f;
+
+    }
+
+    button {
+
+      border: none;
+
+      border-radius: 30px;
+
+      padding: 13px 23px;
+
+      margin: 7px 5px 7px 0;
+
+      font-family: Georgia, serif;
+
+      font-size: 1rem;
+
+      font-weight: bold;
+
+      cursor: pointer;
+
+      color: #17223a;
+
+      background: #e3c477;
+
+    }
+
+    button:hover {
+
+      background: #f4dfa4;
+
+    }
+
+    button:focus-visible,
+
+    a:focus-visible,
+
+    input:focus-visible {
+
+      outline: 3px solid #d5a83d;
+
+      outline-offset: 4px;
+
+    }
+
+    #resultat {
+
+      margin-top: 20px;
+
+      padding: 18px;
+
+      border-radius: 10px;
+
+      background: #e7dbba;
+
+      color: #243047;
+
+      font-weight: bold;
+
+    }
+
+    .navigation {
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      justify-content: center;
+
+      gap: 15px;
+
+      margin: 35px 0;
+
+    }
+
+    .navigation a {
+
+      text-decoration: none;
+
+      color: #17223a;
+
+      background: #e3c477;
+
+      padding: 13px 22px;
+
+      border-radius: 30px;
+
+      font-weight: bold;
+
+      text-align: center;
+
+    }
+
+    .navigation a:hover {
+
+      background: #f4dfa4;
+
+    }
+
+    footer {
+
+      text-align: center;
+
+      padding: 30px 10px;
+
+      color: #d9c99f;
+
+      font-size: .9rem;
+
+    }
+
+    @media (max-width: 600px) {
+
+      body {
+
+        padding: 12px;
+
+      }
+
+      .panel {
+
+        padding: 20px;
+
+      }
+
+      header {
+
+        padding-top: 30px;
+
+      }
+
+      .navigation {
+
+        flex-direction: column;
+
+      }
+
+      .navigation a {
+
+        width: 100%;
+
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+  <header>
+
+    <div class="surtitle">La Parole Vivante</div>
+
+    <h1>L'autel sur le mont Ébal</h1>
+
+    <p class="subtitle">
+
+      Le peuple se rassemble pour écouter la Parole de Dieu
+
+    </p>
+
+    <div class="reference">Josué 8:30-35</div>
+
+  </header>
+
+  <section class="hero">
+
+    <div class="hero-symbol" aria-hidden="true">✦</div>
+
+    <h2>Se souvenir de la Parole de Dieu</h2>
+
+    <p>
+
+      Après la victoire sur Aï, Josué conduit
+
+      le peuple vers les montagnes pour adorer
+
+      Dieu et entendre les paroles de son alliance.
+
+    </p>
+
+  </section>
+
+  <main>
+
+    <section class="panel">
+
+      <h2>1. Le récit biblique</h2>
+
+      <p>
+
+        Après la victoire sur la ville d'Aï,
+
+        Josué conduisit le peuple d'Israël
+
+        vers le mont Ébal.
+
+      </p>
+
+      <p>
+
+        Là, Josué construisit un autel à l'Éternel,
+
+        le Dieu d'Israël, comme Moïse, le serviteur
+
+        de Dieu, l'avait ordonné.
+
+      </p>
+
+      <p>
+
+        Cet autel fut construit avec des pierres
+
+        brutes, sur lesquelles aucun outil de fer
+
+        n'avait été utilisé. Josué y offrit des
+
+        sacrifices à l'Éternel : des holocaustes
+
+        et des sacrifices d'actions de grâces.
+
+      </p>
+
+      <p>
+
+        Ensuite, Josué écrivit sur les pierres
+
+        une copie de la loi de Moïse.
+
+        Il voulait que le peuple garde en mémoire
+
+        les paroles et les commandements de Dieu.
+
+      </p>
+
+      <p>
+
+        Puis les Israélites se rassemblèrent.
+
+        Une partie du peuple se tenait devant
+
+        le mont Garizim et l'autre devant le
+
+        mont Ébal, selon les instructions
+
+        données auparavant par Moïse.
+
+      </p>
+
+      <p>
+
+        Josué lut toutes les paroles de la loi :
+
+        les bénédictions et les malédictions,
+
+        ainsi que tout ce qui était écrit dans
+
+        le livre de la loi.
+
+      </p>
+
+      <p>
+
+        Il n'oublia personne. Toute l'assemblée
+
+        était présente : les hommes, les femmes,
+
+        les enfants et les étrangers qui vivaient
+
+        parmi eux.
+
+      </p>
+
+      <p>
+
+        Toute la communauté entendit les paroles
+
+        de Dieu. Personne ne fut laissé de côté.
+
+      </p>
+
+      <p>
+
+        Ce rassemblement rappelait au peuple
+
+        l'importance de rester fidèle à Dieu
+
+        et de respecter son alliance.
+
+      </p>
+
+    </section>
+
+    <div class="verse">
+
+      « Il n'y eut rien de tout ce que Moïse
+
+      avait ordonné, que Josué ne lût
+
+      en présence de toute l'assemblée d'Israël. »
+
+      <br><br>
+
+      <strong>Josué 8:35</strong>
+
+      <br>
+
+      <small>Référence biblique – Louis Segond</small>
+
+    </div>
+
+    <section class="panel">
+
+      <h2>2. Ce que cette histoire nous enseigne</h2>
+
+      <div class="lesson">
+
+        <h3>Adorer Dieu</h3>
+
+        <p>
+
+          Josué construisit un autel pour honorer
+
+          Dieu. Nous apprenons que Dieu mérite
+
+          notre reconnaissance et notre adoration.
+
+        </p>
+
+      </div>
+
+      <div class="lesson">
+
+        <h3>Garder la Parole de Dieu</h3>
+
+        <p>
+
+          La loi fut écrite sur les pierres.
+
+          Cela nous rappelle l'importance de
+
+          connaître, de conserver et de méditer
+
+          les enseignements de Dieu.
+
+        </p>
+
+      </div>
+
+      <div class="lesson">
+
+        <h3>Se souvenir de l'alliance</h3>
+
+        <p>
+
+          Le peuple devait se souvenir de son
+
+          engagement envers Dieu et de ses
+
+          responsabilités.
+
+        </p>
+
+      </div>
+
+      <div class="lesson">
+
+        <h3>Ne laisser personne de côté</h3>
+
+        <p>
+
+          Les hommes, les femmes, les enfants
+
+          et les étrangers étaient présents.
+
+          La Parole fut proclamée devant toute
+
+          l'assemblée.
+
+        </p>
+
+      </div>
+
+      <div class="lesson">
+
+        <h3>Écouter et mettre en pratique</h3>
+
+        <p>
+
+          Entendre la Parole de Dieu est important,
+
+          mais il faut aussi chercher à vivre selon
+
+          ses enseignements.
+
+        </p>
+
+      </div>
+
+    </section>
+
+    <section class="panel">
+
+      <h2>3. Comprendre selon son âge</h2>
+
+      <h3>Pour les petits enfants</h3>
+
+      <p>
+
+        Josué a réuni le peuple pour écouter
+
+        les paroles de Dieu. Nous aussi,
+
+        nous pouvons écouter les histoires
+
+        de la Bible et apprendre à aimer Dieu.
+
+      </p>
+
+      <h3>Pour les enfants</h3>
+
+      <p>
+
+        Cette histoire nous apprend que la Parole
+
+        de Dieu est importante pour tout le monde.
+
+        Les enfants aussi ont leur place dans
+
+        la communauté et peuvent apprendre
+
+        à connaître Dieu.
+
+      </p>
+
+      <h3>Pour les adolescents</h3>
+
+      <p>
+
+        Josué ne voulait pas que le peuple oublie
+
+        son engagement envers Dieu.
+
+        Cette histoire invite à prendre le temps
+
+        de réfléchir à ses choix et à ses valeurs.
+
+      </p>
+
+      <h3>Pour les adultes</h3>
+
+      <p>
+
+        Le rassemblement sur les monts Ébal
+
+        et Garizim manifeste publiquement
+
+        le renouvellement de l'engagement
+
+        du peuple envers l'alliance.
+
+        La lecture de toute la Loi rappelle
+
+        que la foi concerne l'ensemble de la vie
+
+        et de la communauté.
+
+      </p>
+
+    </section>
+
+    <section class="panel">
+
+      <h2>4. Mettons-nous à l'épreuve !</h2>
+
+      <p>
+
+        Réponds aux cinq questions pour découvrir
+
+        ce que tu as retenu de cette histoire.
+
+      </p>
+
+      <form id="quiz">
+
+        <div class="question">
+
+          <p>1. Sur quelle montagne Josué construisit-il un autel ?</p>
+
+          <label><input type="radio" name="q1" value="a"> Le mont Sinaï</label>
+
+          <label><input type="radio" name="q1" value="b"> Le mont Ébal</label>
+
+          <label><input type="radio" name="q1" value="c"> Le mont Carmel</label>
+
+        </div>
+
+        <div class="question">
+
+          <p>2. À qui l'autel était-il destiné ?</p>
+
+          <label><input type="radio" name="q2" value="a"> À l'Éternel</label>
+
+          <label><input type="radio" name="q2" value="b"> Au roi d'Israël</label>
+
+          <label><input type="radio" name="q2" value="c"> Aux habitants d'Aï</label>
+
+        </div>
+
+        <div class="question">
+
+          <p>3. Avec quelles pierres l'autel fut-il construit ?</p>
+
+          <label><input type="radio" name="q3" value="a"> Des pierres sculptées</label>
+
+          <label><input type="radio" name="q3" value="b"> Des pierres peintes</label>
+
+          <label><input type="radio" name="q3" value="c"> Des pierres brutes, non travaillées avec du fer</label>
+
+        </div>
+
+        <div class="question">
+
+          <p>4. Qu'est-ce que Josué écrivit sur les pierres ?</p>
+
+          <label><input type="radio" name="q4" value="a"> Les noms des rois</label>
+
+          <label><input type="radio" name="q4" value="b"> Une copie de la loi de Moïse</label>
+
+          <label><input type="radio" name="q4" value="c"> Une liste de villes</label>
+
+        </div>
+
+        <div class="question">
+
+          <p>5. Qui entendit la lecture de la Loi ?</p>
+
+          <label><input type="radio" name="q5" value="a"> Seulement les chefs</label>
+
+          <label><input type="radio" name="q5" value="b"> Seulement les soldats</label>
+
+          <label><input type="radio" name="q5" value="c"> Toute l'assemblée, y compris les femmes, les enfants et les étrangers</label>
+
+        </div>
+
+        <button type="submit">Vérifier mes réponses</button>
+
+        <button type="reset">Recommencer</button>
+
+        <div id="resultat" role="status" aria-live="polite" hidden></div>
+
+      </form>
+
+    </section>
+
+    <section class="panel">
+
+      <h2>5. Un moment de prière</h2>
+
+      <p>Seigneur notre Dieu,</p>
+
+      <p>
+
+        Merci pour ta Parole qui nous guide
+
+        et nous enseigne.
+
+      </p>
+
+      <p>
+
+        Aide-nous à ne jamais oublier tes
+
+        enseignements. Apprends-nous à t'écouter,
+
+        à te respecter et à vivre avec fidélité.
+
+      </p>
+
+      <p>
+
+        Que personne ne soit oublié dans nos
+
+        communautés. Aide-nous à accueillir
+
+        les autres et à partager ta Parole
+
+        avec amour.
+
+      </p>
+
+      <p>
+
+        Fais grandir en nous la sagesse,
+
+        la reconnaissance et la foi.
+
+      </p>
+
+      <p>Amen.</p>
+
+    </section>
+
+    <section class="panel">
+
+      <h2>6. Ce que nous retenons</h2>
+
+      <p>
+
+        Sur le mont Ébal, Josué a rappelé au peuple
+
+        l'importance de l'alliance avec Dieu.
+
+        Il a construit un autel, écrit la Loi
+
+        et lu toutes les paroles devant l'assemblée.
+
+      </p>
+
+      <p>
+
+        Cette histoire nous invite à garder
+
+        la Parole de Dieu au centre de notre vie
+
+        et à ne jamais oublier ses enseignements.
+
+      </p>
+
+      <div class="lesson">
+
+        <strong>ADORATION – FIDÉLITÉ – PAROLE DE DIEU</strong>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <nav class="navigation" aria-label="Navigation de la page">
+
+    <a href="personnages.html">← Retour aux personnages</a>
+
+    <a href="index.html">⌂ Retour à l'univers</a>
+
+  </nav>
+
+  <footer>
+
+    <p>La Parole Vivante</p>
+
+    <p>Une parole, une histoire, une lumière pour tous.</p>
+
+  </footer>
+
+</div>
+
+<script>
+
+  const quiz = document.getElementById("quiz");
+
+  const resultat = document.getElementById("resultat");
+
+  const bonnesReponses = {
+
+    q1: "b",
+
+    q2: "a",
+
+    q3: "c",
+
+    q4: "b",
+
+    q5: "c"
+
+  };
+
+  quiz.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    let score = 0;
+
+    const total = Object.keys(bonnesReponses).length;
+
+    for (const question in bonnesReponses) {
+
+      const reponse = quiz.querySelector(
+
+        'input[name="' + question + '"]:checked'
+
+      );
+
+      if (reponse && reponse.value === bonnesReponses[question]) {
+
+        score++;
+
+      }
+
+    }
+
+    resultat.hidden = false;
+
+    if (score === total) {
+
+      resultat.textContent =
+
+        "Magnifique ! Tu as obtenu " + score +
+
+        " sur " + total + ". Toutes tes réponses sont correctes !";
+
+    } else {
+
+      resultat.textContent =
+
+        "Tu as obtenu " + score + " sur " + total +
+
+        ". Relis l'histoire et essaie encore. Tu peux y arriver !";
+
+    }
+
+    resultat.scrollIntoView({
+
+      behavior: "smooth",
+
+      block: "center"
+
+    });
+
+  });
+
+  quiz.addEventListener("reset", function() {
+
+    resultat.hidden = true;
+
+    resultat.textContent = "";
+
+  });
+
+</script>
+
+</body>
+
+</html>
