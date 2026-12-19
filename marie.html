@@ -4,781 +4,1153 @@
 
 <head>
 
-  <meta charset="UTF-8">
+<meta charset="UTF-8">
 
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <meta name="description" content="Découvre l'histoire biblique de Marie, sa foi, son humilité et les leçons à retenir.">
+<title>Marie - La Parole Vivante</title>
 
-  <title>Marie - La Parole Vivante</title>
+<style>
 
-  <style>
+* {
 
-    * {
+  box-sizing: border-box;
 
-      box-sizing: border-box;
+}
 
-    }
+body {
 
-    body {
+  margin: 0;
 
-      margin: 0;
+  padding: 25px 15px 40px;
 
-      padding: 20px;
+  font-family: Georgia, serif;
 
-      font-family: Georgia, serif;
+  color: #493719;
 
-      color: #493719;
+  text-align: center;
 
-      background: linear-gradient(180deg, #fffaf0, #f5e7c9);
+  background: linear-gradient(180deg, #fffdf6, #f7ebc9);
 
-      line-height: 1.7;
+  line-height: 1.7;
 
-    }
+}
 
-    main {
+header {
 
-      max-width: 850px;
+  max-width: 850px;
 
-      margin: auto;
+  margin: 20px auto 65px;
 
-    }
+}
 
-    h1, h2 {
+h1 {
 
-      color: #9b7027;
+  color: #bd872c;
 
-      text-align: center;
+  font-size: clamp(2.2rem, 7vw, 3.5rem);
 
-    }
+  line-height: 1.2;
 
-    h1 {
+  margin-bottom: 25px;
 
-      margin-bottom: 10px;
+}
 
-    }
+.subtitle {
 
-    .intro {
+  font-size: clamp(1.15rem, 4vw, 1.6rem);
 
-      text-align: center;
+  margin-bottom: 20px;
 
-      margin-bottom: 25px;
+}
 
-    }
+.reference {
 
-    .portrait {
+  font-size: clamp(1.1rem, 4vw, 1.5rem);
 
-      display: block;
+  font-weight: bold;
 
-      width: 100%;
+}
 
-      max-width: 320px;
+.portrait {
 
-      height: auto;
+  display: block;
 
-      margin: 20px auto 30px;
+  width: 260px;
 
-      border: 3px solid #d4af62;
+  height: 260px;
 
-      border-radius: 18px;
+  max-width: 75vw;
 
-      box-shadow: 0 5px 15px rgba(120, 85, 30, 0.15);
+  object-fit: cover;
 
-    }
+  border-radius: 50%;
 
-    section {
+  border: 9px solid #dfb34f;
 
-      margin: 22px 0;
+  margin: 35px auto;
 
-      padding: 22px;
+}
 
-      background: rgba(255, 255, 255, 0.72);
+main {
 
-      border: 1px solid #dfc58e;
+  max-width: 850px;
 
-      border-radius: 16px;
+  margin: auto;
 
-      box-shadow: 0 4px 12px rgba(120, 85, 30, 0.08);
+}
 
-    }
+section {
 
-    section h2 {
+  background: #fffdfb;
 
-      margin-top: 0;
+  border: 2px solid #e3ad43;
 
-    }
+  border-radius: 35px;
 
-    .quiz-question {
+  padding: 35px;
 
-      font-weight: bold;
+  margin: 35px 0;
 
-      margin-bottom: 15px;
+  text-align: left;
 
-    }
+}
 
-    .answer {
+h2 {
 
-      display: block;
+  color: #bd872c;
 
-      width: 100%;
+  text-align: center;
 
-      margin: 10px 0;
+  font-size: clamp(1.7rem, 5vw, 2.3rem);
 
-      padding: 13px;
+  margin: 5px 0 25px;
 
-      color: #493719;
+  line-height: 1.35;
 
-      background: #f6e8c7;
+}
 
-      border: 1px solid #c8a45d;
+h3 {
 
-      border-radius: 10px;
+  color: #9f7127;
 
-      font-size: 16px;
+  font-size: 1.45rem;
 
-      font-family: inherit;
+  margin-top: 25px;
 
-      text-align: left;
+}
 
-      cursor: pointer;
+p, li {
 
-      transition: background 0.2s;
+  font-size: clamp(1.1rem, 3.8vw, 1.4rem);
 
-    }
+}
 
-    .answer:hover:not(:disabled) {
+.story-part {
 
-      background: #ead5a5;
+  background: #fffaf0;
 
-    }
+  border: 1.5px solid #efd69e;
 
-    .answer:disabled {
+  border-radius: 22px;
 
-      cursor: default;
+  padding: 22px;
 
-      opacity: 1;
+  margin: 25px 0;
 
-    }
+}
 
-    .answer.correct {
+.story-part h3 {
 
-      background: #dcebd5;
+  margin-top: 0;
 
-      border-color: #6c985d;
+}
 
-    }
+.bible {
 
-    .answer.incorrect {
+  font-weight: bold;
 
-      background: #f4dada;
+  color: #9b7029;
 
-      border-color: #bd7777;
+}
 
-    }
+.quiz-intro {
 
-    #feedback {
+  text-align: left;
 
-      margin-top: 15px;
+  margin-bottom: 25px;
 
-      font-weight: bold;
+}
 
-    }
+.question-card {
 
-    #score {
+  background: #fffaf0;
 
-      text-align: center;
+  border: 2px solid #efd69e;
 
-      font-weight: bold;
+  border-radius: 28px;
 
-      color: #9b7027;
+  padding: 25px;
 
-      margin-top: 15px;
+  margin: 25px 0;
 
-    }
+}
 
-    .quiz-controls {
+.question-card h3 {
 
-      display: flex;
+  color: #493719;
 
-      justify-content: center;
+  font-size: clamp(1.25rem, 4vw, 1.65rem);
 
-      gap: 12px;
+  line-height: 1.5;
 
-      flex-wrap: wrap;
+  margin: 10px 0 25px;
 
-      margin-top: 20px;
+}
 
-    }
+.answer {
 
-    .gold-button {
+  display: block;
 
-      display: inline-block;
+  width: 100%;
 
-      padding: 12px 20px;
+  padding: 16px 20px;
 
-      background: #f6e8c7;
+  margin: 12px 0;
 
-      color: #493719;
+  border: 2px solid #dfa83e;
 
-      border: 1px solid #c8a45d;
+  border-radius: 22px;
 
-      border-radius: 10px;
+  background: #fff0ca;
 
-      text-decoration: none;
+  color: #493719;
 
-      font-family: inherit;
+  font-family: Georgia, serif;
 
-      font-size: 16px;
+  font-size: clamp(1.1rem, 3.8vw, 1.4rem);
 
-      cursor: pointer;
+  text-align: left;
 
-    }
+  cursor: pointer;
 
-    .gold-button:hover {
+}
 
-      background: #ead5a5;
+.answer:hover {
 
-    }
+  background: #f8dfaa;
 
-    .navigation {
+}
 
-      display: flex;
+.answer:disabled {
 
-      justify-content: center;
+  opacity: 1;
 
-      gap: 15px;
+  cursor: default;
 
-      flex-wrap: wrap;
+}
 
-      margin: 35px 0 15px;
+.answer.correct {
 
-    }
+  background: #dcefd8;
 
-    .hidden {
+  border-color: #60965a;
 
-      display: none;
+}
 
-    }
+.answer.wrong {
 
-    @media (max-width: 600px) {
+  background: #f7dddd;
 
-      body {
+  border-color: #bd7777;
 
-        padding: 14px;
+}
 
-      }
+.feedback {
 
-      section {
+  font-size: 1.15rem;
 
-        padding: 17px;
+  font-weight: bold;
 
-      }
+  margin-top: 18px;
 
-    }
+  min-height: 35px;
 
-  </style>
+}
+
+.quiz-controls {
+
+  text-align: center;
+
+  margin-top: 25px;
+
+}
+
+.quiz-button {
+
+  background: #bd872c;
+
+  color: white;
+
+  border: none;
+
+  border-radius: 30px;
+
+  padding: 15px 28px;
+
+  font-family: Georgia, serif;
+
+  font-size: 1.15rem;
+
+  cursor: pointer;
+
+  margin: 8px;
+
+}
+
+.quiz-button:hover {
+
+  background: #95651c;
+
+}
+
+#result {
+
+  text-align: center;
+
+  font-size: 1.4rem;
+
+  font-weight: bold;
+
+  color: #9b7029;
+
+  margin-top: 20px;
+
+}
+
+.reflection {
+
+  background: #fffaf0;
+
+  border-left: 5px solid #dfb34f;
+
+  padding: 12px 20px;
+
+  margin: 15px 0;
+
+  border-radius: 12px;
+
+}
+
+.prayer {
+
+  text-align: center;
+
+  font-style: italic;
+
+}
+
+.navigation {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  justify-content: center;
+
+  gap: 18px;
+
+  margin: 45px auto 20px;
+
+}
+
+.nav-button {
+
+  background: #bd872c;
+
+  color: white;
+
+  text-decoration: none;
+
+  padding: 15px 24px;
+
+  border-radius: 30px;
+
+  font-size: 1.1rem;
+
+  border: 2px solid #e3b957;
+
+}
+
+.nav-button:hover {
+
+  background: #95651c;
+
+}
+
+@media (max-width: 500px) {
+
+  body {
+
+    padding: 15px 12px 30px;
+
+  }
+
+  section {
+
+    padding: 22px 18px;
+
+    border-radius: 28px;
+
+  }
+
+  .question-card {
+
+    padding: 20px;
+
+  }
+
+  .portrait {
+
+    width: 230px;
+
+    height: 230px;
+
+  }
+
+}
+
+</style>
 
 </head>
 
 <body>
 
-<main>
+<header>
 
-  <h1>Marie</h1>
+  <h1>🌿 Marie 🌿</h1>
 
-  <p class="intro">
+  <img class="portrait"
 
-    Une femme de foi, d'humilité et de confiance en Dieu.
+       src="59D193C7-3A8A-47F1-A358-5257A181089F.jpg"
+
+       alt="Portrait de Marie"
+
+       loading="lazy">
+
+  <p class="subtitle">
+
+    Découvrons l'histoire de Marie, la mère de Jésus,
+
+    une femme de foi et de confiance en Dieu.
 
   </p>
 
-  <img
+  <p class="reference">
 
-    class="portrait"
+    📖 Luc 1–2 ; Jean 2 et 19
 
-    src="59D193C7-3A8A-47F1-A358-5257A181089F.jpg"
+  </p>
 
-    alt="Portrait de Marie, mère de Jésus"
+</header>
 
-  >
+<main>
 
-  <section>
+<section>
 
-    <h2>L'histoire de Marie</h2>
+<h2>📖 L'histoire de Marie</h2>
 
-    <p>
+<div class="story-part">
 
-      Marie était une jeune femme qui vivait à Nazareth. Elle était fiancée
+<h3>1. L'annonce de l'ange Gabriel</h3>
 
-      à Joseph. Un jour, Dieu envoya l'ange Gabriel lui annoncer une nouvelle
+<p>
 
-      extraordinaire : elle allait avoir un fils, et elle devrait lui donner
+Marie était une jeune femme qui vivait à Nazareth.
 
-      le nom de Jésus.
+Elle était fiancée à Joseph.
 
-    </p>
+Un jour, l'ange Gabriel vint lui annoncer une nouvelle extraordinaire :
 
-    <p>
+elle allait avoir un fils et elle devait lui donner le nom de Jésus.
 
-      Marie fut étonnée par cette annonce. L'ange lui expliqua que cet enfant
+</p>
 
-      serait le Fils du Très-Haut et que rien n'est impossible à Dieu.
+<p>
 
-      Malgré ses interrogations, Marie choisit de faire confiance au Seigneur.
+Marie demanda comment cela pourrait arriver.
 
-    </p>
+L'ange lui expliqua que l'enfant serait conçu par la puissance du Saint-Esprit.
 
-    <p>
+Marie répondit avec confiance qu'elle acceptait la volonté de Dieu.
 
-      Elle répondit avec humilité :
+</p>
 
-      « Je suis la servante du Seigneur ; qu'il me soit fait selon ta parole. »
+<p class="bible">
 
-      (Luc 1:38)
+📖 Référence : Luc 1:26-38
 
-    </p>
+</p>
 
-    <p>
+</div>
 
-      Marie rendit ensuite visite à sa parente Élisabeth, qui attendait
+<div class="story-part">
 
-      elle aussi un enfant. Élisabeth reconnut la bénédiction que Dieu
+<h3>2. Marie rend visite à Élisabeth</h3>
 
-      avait accordée à Marie. Celle-ci loua alors le Seigneur dans un chant
+<p>
 
-      de reconnaissance.
+Après cette annonce, Marie partit rendre visite à sa parente Élisabeth,
 
-    </p>
+qui attendait elle aussi un enfant.
 
-    <p>
+Lorsque Élisabeth entendit la salutation de Marie,
 
-      Lorsque le moment arriva, Marie donna naissance à Jésus à Bethléhem.
+elle fut remplie du Saint-Esprit et reconnut la bénédiction
 
-      Elle l'enveloppa de langes et le coucha dans une mangeoire, car il
+que Dieu avait accordée à Marie.
 
-      n'y avait pas de place pour eux dans l'hôtellerie.
+</p>
 
-    </p>
+<p>
 
-    <p>
+Marie répondit en louant Dieu.
 
-      Marie accompagna Jésus tout au long de sa vie. Elle était présente
+Elle exprimait sa joie et sa reconnaissance
 
-      lors de son premier miracle, aux noces de Cana, et elle resta près
+pour tout ce que le Seigneur accomplissait.
 
-      de lui jusqu'à la croix.
+</p>
 
-    </p>
+<p class="bible">
 
-    <p>
+📖 Référence : Luc 1:39-56
 
-      Marie nous montre qu'une personne peut servir Dieu avec confiance,
+</p>
 
-      courage, humilité et amour, même lorsqu'elle ne comprend pas tout
+</div>
 
-      ce qui lui arrive.
+<div class="story-part">
 
-    </p>
+<h3>3. La naissance de Jésus à Bethléem</h3>
 
-    <p><strong>Références bibliques :</strong> Luc 1:26-56 ; Luc 2:1-20 ;
+<p>
 
-      Jean 2:1-12 ; Jean 19:25-27.</p>
+À cause d'un recensement, Joseph et Marie partirent
 
-  </section>
+pour Bethléem.
 
-  <section>
+Pendant leur séjour, le moment de la naissance arriva.
 
-    <h2>Ce que nous retenons</h2>
+Marie donna naissance à Jésus, l'enveloppa de langes
 
-    <p>
+et le coucha dans une mangeoire,
 
-      Marie a accepté la mission que Dieu lui confiait avec foi et humilité.
+car il n'y avait pas de place pour eux dans le logement.
 
-      Elle ne connaissait pas tous les événements qui allaient suivre,
+</p>
 
-      mais elle a choisi de faire confiance à Dieu.
+<p>
 
-    </p>
+Le Fils de Dieu venait au monde dans une grande simplicité.
 
-    <p>
+</p>
 
-      Son histoire nous rappelle que Dieu peut nous appeler à accomplir
+<p class="bible">
 
-      de belles choses, même lorsque nous nous sentons petits ou incapables.
+📖 Référence : Luc 2:1-7
 
-    </p>
+</p>
 
-  </section>
+</div>
 
-  <section id="quiz">
+<div class="story-part">
 
-    <h2>Quiz : connais-tu l'histoire de Marie ?</h2>
+<h3>4. La visite des bergers</h3>
 
-    <p id="progress"></p>
+<p>
 
-    <p id="question" class="quiz-question"></p>
+Dans les environs de Bethléem, des bergers gardaient leurs troupeaux.
 
-    <div id="answers"></div>
+Un ange leur apparut et leur annonça la naissance du Sauveur.
 
-    <p id="feedback" aria-live="polite"></p>
+Ils reçurent cette nouvelle avec joie et partirent voir l'enfant.
 
-    <p id="score" aria-live="polite"></p>
+</p>
 
-    <div class="quiz-controls">
+<p>
 
-      <button id="nextButton" class="gold-button hidden" type="button">
+Ils trouvèrent Marie, Joseph et le bébé couché dans la mangeoire.
 
-        Question suivante
+Après leur visite, ils racontèrent ce qu'ils avaient entendu.
 
-      </button>
+Marie, elle, gardait précieusement toutes ces choses
 
-      <button id="restartButton" class="gold-button hidden" type="button">
+et les méditait dans son cœur.
 
-        Recommencer le quiz
+</p>
 
-      </button>
+<p class="bible">
 
-    </div>
+📖 Référence : Luc 2:8-20
 
-  </section>
+</p>
 
-  <section>
+</div>
 
-    <h2>Les leçons à retenir</h2>
+<div class="story-part">
 
-    <ul>
+<h3>5. Marie présente Jésus au temple</h3>
 
-      <li>Faire confiance à Dieu, même lorsque nous ne comprenons pas tout.</li>
+<p>
 
-      <li>Rester humble et accueillir la volonté de Dieu.</li>
+Lorsque le moment fut venu, Marie et Joseph emmenèrent Jésus
 
-      <li>Ne pas avoir peur lorsque Dieu nous confie une mission.</li>
+à Jérusalem pour le présenter au Seigneur.
 
-      <li>Remercier Dieu pour ses bénédictions.</li>
+Au temple, ils rencontrèrent Siméon,
 
-      <li>Garder l'amour et la foi dans les moments difficiles.</li>
+un homme juste qui attendait la consolation d'Israël.
 
-    </ul>
+</p>
 
-  </section>
+<p>
 
-  <section>
+Siméon prit Jésus dans ses bras et remercia Dieu.
 
-    <h2>Les questions à se poser</h2>
+Une prophétesse nommée Anne était également présente
 
-    <ul>
+et parlait de l'enfant à ceux qui attendaient la délivrance.
 
-      <li>Est-ce que je fais confiance à Dieu dans ma vie ?</li>
+</p>
 
-      <li>Comment puis-je montrer davantage d'humilité ?</li>
+<p class="bible">
 
-      <li>Est-ce que j'accepte d'aider les autres avec amour ?</li>
+📖 Référence : Luc 2:22-38
 
-      <li>Comment puis-je remercier Dieu chaque jour ?</li>
+</p>
 
-      <li>Est-ce que je garde confiance lorsque les choses deviennent difficiles ?</li>
+</div>
 
-    </ul>
+<div class="story-part">
 
-  </section>
+<h3>6. Marie et Jésus aux noces de Cana</h3>
 
-  <section>
+<p>
 
-    <h2>Une prière</h2>
+Un jour, Marie et Jésus furent invités à un mariage à Cana,
 
-    <p>
+en Galilée.
 
-      Seigneur,
+Pendant la fête, le vin vint à manquer.
 
-    </p>
+Marie en informa Jésus.
 
-    <p>
+</p>
 
-      Merci pour l'exemple de Marie, qui a choisi de te faire confiance
+<p>
 
-      avec foi et humilité.
+Jésus demanda aux serviteurs de remplir d'eau des jarres.
 
-    </p>
+Il accomplit alors son premier signe à Cana :
 
-    <p>
+l'eau fut changée en vin.
 
-      Aide-moi à avoir un cœur rempli d'amour, à ne pas avoir peur
+Ses disciples virent ce signe et crurent en lui.
 
-      lorsque tu me confies une mission et à toujours chercher à faire
+</p>
 
-      ta volonté.
+<p class="bible">
 
-    </p>
+📖 Référence : Jean 2:1-12
 
-    <p>
+</p>
 
-      Apprends-moi à te faire confiance chaque jour, même lorsque
+</div>
 
-      je ne comprends pas tout.
+<div class="story-part">
 
-    </p>
+<h3>7. Marie au pied de la croix</h3>
 
-    <p>
+<p>
 
-      Amen.
+Lorsque Jésus fut crucifié, Marie se tenait près de la croix,
 
-    </p>
+avec d'autres personnes qui l'accompagnaient.
 
-  </section>
+Elle traversait un moment de grande douleur.
 
-  <nav class="navigation" aria-label="Navigation">
+</p>
 
-    <a class="gold-button" href="personnages.html">
+<p>
 
-      ← Retour aux personnages
+Jésus vit sa mère et le disciple qu'il aimait.
 
-    </a>
+Il confia sa mère à ce disciple,
 
-    <a class="gold-button" href="univers.html">
+et le disciple la prit chez lui.
 
-      ← Retour à l'univers
+Même dans sa souffrance, Jésus prit soin de sa mère.
 
-    </a>
+</p>
 
-  </nav>
+<p class="bible">
+
+📖 Référence : Jean 19:25-27
+
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>💛 Ce que nous retenons</h2>
+
+<p>
+
+Marie nous montre l'exemple d'une femme qui a fait confiance à Dieu,
+
+même lorsqu'elle ne comprenait pas tout ce qui allait arriver.
+
+</p>
+
+<p>
+
+Elle a accueilli la mission que Dieu lui confiait,
+
+elle a loué le Seigneur avec joie,
+
+et elle a accompagné Jésus au fil de sa vie.
+
+</p>
+
+<p>
+
+Son histoire nous rappelle que la foi,
+
+l'humilité, l'amour et la confiance en Dieu
+
+peuvent nous aider à traverser les moments difficiles.
+
+</p>
+
+</section>
+
+<section>
+
+<h2>🎯 Le quiz de Marie</h2>
+
+<p class="quiz-intro">
+
+Voyons ce que tu as retenu de l'histoire de Marie !
+
+Choisis la bonne réponse à chaque question.
+
+</p>
+
+<div id="question-area" aria-live="polite"></div>
+
+<div class="quiz-controls">
+
+<button id="next-button" class="quiz-button"
+
+        onclick="nextQuestion()" hidden>
+
+Question suivante →
+
+</button>
+
+<div id="result" aria-live="polite"></div>
+
+<button id="restart-button" class="quiz-button"
+
+        onclick="restartQuiz()" hidden>
+
+Recommencer le quiz
+
+</button>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>🌱 Les leçons à retenir</h2>
+
+<ul>
+
+<li>Faire confiance à Dieu, même lorsque nous ne comprenons pas tout.</li>
+
+<li>Accueillir avec humilité les missions qui nous sont confiées.</li>
+
+<li>Remercier Dieu et le louer pour ses bienfaits.</li>
+
+<li>Garder dans son cœur les paroles et les promesses de Dieu.</li>
+
+<li>Être présent pour ceux que nous aimons dans les moments difficiles.</li>
+
+<li>Faire preuve de patience, de courage et d'amour.</li>
+
+</ul>
+
+</section>
+
+<section>
+
+<h2>💭 Les questions à se poser</h2>
+
+<div class="reflection">
+
+<p>
+
+Est-ce que je fais confiance à Dieu lorsque je ne comprends pas
+
+ce qui m'arrive ?
+
+</p>
+
+</div>
+
+<div class="reflection">
+
+<p>
+
+Comment puis-je montrer de la reconnaissance pour les bienfaits
+
+que je reçois ?
+
+</p>
+
+</div>
+
+<div class="reflection">
+
+<p>
+
+Est-ce que je sais être présent pour les personnes
+
+qui ont besoin de moi ?
+
+</p>
+
+</div>
+
+<div class="reflection">
+
+<p>
+
+Comment puis-je montrer davantage d'amour,
+
+de patience et d'humilité dans ma vie ?
+
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>🙏 La prière</h2>
+
+<p class="prayer">
+
+Seigneur notre Dieu,
+
+<br><br>
+
+Merci pour l'exemple de Marie,
+
+qui a placé sa confiance en toi.
+
+Aide-nous à avoir un cœur rempli de foi,
+
+d'amour et d'humilité.
+
+<br><br>
+
+Apprends-nous à te faire confiance
+
+dans les moments faciles comme dans les moments difficiles.
+
+Aide-nous à prendre soin des autres
+
+et à garder tes paroles dans notre cœur.
+
+<br><br>
+
+Merci pour Jésus, ton Fils,
+
+et pour ton amour envers nous.
+
+<br><br>
+
+Amen.
+
+</p>
+
+</section>
+
+<section class="navigation">
+
+<a href="personnages.html" class="nav-button">
+
+← Retour aux personnages
+
+</a>
+
+<a href="univers.html" class="nav-button">
+
+← Retour à l'univers
+
+</a>
+
+</section>
 
 </main>
 
 <script>
 
-  const questions = [
+const questions = [
 
-    {
+{
 
-      question: "Dans quelle ville Marie vivait-elle ?",
+question: "Quel ange annonça à Marie qu'elle allait avoir un fils ?",
 
-      answers: ["Bethléhem", "Nazareth", "Jérusalem"],
+answers: ["Michel", "Gabriel", "Raphaël"],
 
-      correct: 1,
+correct: 1,
 
-      explanation: "Marie vivait à Nazareth, en Galilée."
+explanation: "C'est l'ange Gabriel qui annonça à Marie la naissance de Jésus."
 
-    },
+},
 
-    {
+{
 
-      question: "Quel ange est venu annoncer à Marie la naissance de Jésus ?",
+question: "Quelle parente Marie alla-t-elle visiter après l'annonce de l'ange ?",
 
-      answers: ["Michel", "Raphaël", "Gabriel"],
+answers: ["Marthe", "Anne", "Élisabeth"],
 
-      correct: 2,
+correct: 2,
 
-      explanation: "C'est l'ange Gabriel qui a annoncé à Marie qu'elle aurait un fils."
+explanation: "Marie rendit visite à Élisabeth, qui attendait elle aussi un enfant."
 
-    },
+},
 
-    {
+{
 
-      question: "Quel nom Marie devait-elle donner à son fils ?",
+question: "Dans quelle ville Jésus est-il né ?",
 
-      answers: ["Jean", "Jésus", "Joseph"],
+answers: ["Nazareth", "Bethléem", "Jérusalem"],
 
-      correct: 1,
+correct: 1,
 
-      explanation: "L'ange lui a annoncé que son fils devait être appelé Jésus."
+explanation: "Jésus est né à Bethléem, où Marie le coucha dans une mangeoire."
 
-    },
+},
 
-    {
+{
 
-      question: "Comment s'appelait la parente de Marie qu'elle est allée visiter ?",
+question: "Lors de quel événement Jésus accomplit-il son premier signe dans l'Évangile de Jean ?",
 
-      answers: ["Élisabeth", "Marthe", "Anne"],
+answers: ["Aux noces de Cana", "Au bord du Jourdain", "À Jéricho"],
 
-      correct: 0,
+correct: 0,
 
-      explanation: "Marie est allée rendre visite à Élisabeth, qui attendait elle aussi un enfant."
+explanation: "À Cana, Jésus changea l'eau en vin pendant un mariage."
 
-    },
+},
 
-    {
+{
 
-      question: "Quelle qualité Marie nous enseigne-t-elle particulièrement ?",
+question: "À qui Jésus confia-t-il sa mère près de la croix ?",
 
-      answers: [
+answers: ["À Pierre", "À Joseph", "Au disciple qu'il aimait"],
 
-        "L'orgueil",
+correct: 2,
 
-        "La désobéissance",
+explanation: "Jésus confia Marie au disciple qu'il aimait, qui la prit chez lui."
 
-        "La foi et l'humilité"
+}
 
-      ],
+];
 
-      correct: 2,
+let currentQuestion = 0;
 
-      explanation: "Marie nous donne un exemple de foi, de confiance et d'humilité."
+let score = 0;
 
-    }
+let answered = false;
 
-  ];
+function showQuestion() {
 
-  let currentQuestion = 0;
+  answered = false;
 
-  let score = 0;
+  const area = document.getElementById("question-area");
 
-  let answered = false;
+  const question = questions[currentQuestion];
 
-  const progress = document.getElementById("progress");
+  area.innerHTML = `
 
-  const questionElement = document.getElementById("question");
+    <div class="question-card">
 
-  const answersElement = document.getElementById("answers");
+      <h3>
+
+        Question ${currentQuestion + 1} / ${questions.length}
+
+        <br><br>
+
+        ${question.question}
+
+      </h3>
+
+      <div id="answers"></div>
+
+      <div class="feedback" id="feedback"
+
+           aria-live="polite"></div>
+
+    </div>
+
+  `;
+
+  const answersDiv = document.getElementById("answers");
+
+  question.answers.forEach((answer, index) => {
+
+    const button = document.createElement("button");
+
+    button.className = "answer";
+
+    button.textContent = answer;
+
+    button.addEventListener("click", function() {
+
+      checkAnswer(index);
+
+    });
+
+    answersDiv.appendChild(button);
+
+  });
+
+  document.getElementById("next-button").hidden = true;
+
+  document.getElementById("result").textContent = "";
+
+}
+
+function checkAnswer(index) {
+
+  if (answered) return;
+
+  answered = true;
+
+  const question = questions[currentQuestion];
+
+  const buttons = document.querySelectorAll(".answer");
 
   const feedback = document.getElementById("feedback");
 
-  const scoreElement = document.getElementById("score");
+  buttons.forEach((button, i) => {
 
-  const nextButton = document.getElementById("nextButton");
+    button.disabled = true;
 
-  const restartButton = document.getElementById("restartButton");
+    if (i === question.correct) {
 
-  function displayQuestion() {
-
-    answered = false;
-
-    const q = questions[currentQuestion];
-
-    progress.textContent =
-
-      "Question " + (currentQuestion + 1) + " sur " + questions.length;
-
-    questionElement.textContent = q.question;
-
-    answersElement.innerHTML = "";
-
-    feedback.textContent = "";
-
-    scoreElement.textContent = "Score : " + score + " / " + questions.length;
-
-    nextButton.classList.add("hidden");
-
-    restartButton.classList.add("hidden");
-
-    q.answers.forEach((answer, index) => {
-
-      const button = document.createElement("button");
-
-      button.type = "button";
-
-      button.className = "answer";
-
-      button.textContent = answer;
-
-      button.addEventListener("click", () => checkAnswer(index, button));
-
-      answersElement.appendChild(button);
-
-    });
-
-  }
-
-  function checkAnswer(selected, selectedButton) {
-
-    if (answered) return;
-
-    answered = true;
-
-    const q = questions[currentQuestion];
-
-    const buttons = answersElement.querySelectorAll("button");
-
-    buttons.forEach((button, index) => {
-
-      button.disabled = true;
-
-      if (index === q.correct) {
-
-        button.classList.add("correct");
-
-      }
-
-    });
-
-    if (selected === q.correct) {
-
-      score++;
-
-      feedback.textContent = "Bonne réponse ! " + q.explanation;
-
-    } else {
-
-      selectedButton.classList.add("incorrect");
-
-      feedback.textContent = "Ce n'est pas la bonne réponse. " + q.explanation;
+      button.classList.add("correct");
 
     }
 
-    scoreElement.textContent = "Score : " + score + " / " + questions.length;
+    if (i === index && index !== question.correct) {
 
-    if (currentQuestion < questions.length - 1) {
-
-      nextButton.classList.remove("hidden");
-
-    } else {
-
-      finishQuiz();
-
-    }
-
-  }
-
-  function finishQuiz() {
-
-    questionElement.textContent = "Quiz terminé !";
-
-    progress.textContent = "Tu as terminé les 5 questions.";
-
-    let message = "";
-
-    if (score === 5) {
-
-      message = "Bravo ! Tu as tout juste !";
-
-    } else if (score >= 3) {
-
-      message = "Très bien ! Continue à découvrir la Parole de Dieu.";
-
-    } else {
-
-      message = "Continue à apprendre ! Tu peux relire l'histoire et recommencer.";
-
-    }
-
-    feedback.textContent = message;
-
-    restartButton.classList.remove("hidden");
-
-  }
-
-  nextButton.addEventListener("click", () => {
-
-    if (currentQuestion < questions.length - 1) {
-
-      currentQuestion++;
-
-      displayQuestion();
+      button.classList.add("wrong");
 
     }
 
   });
 
-  restartButton.addEventListener("click", () => {
+  if (index === question.correct) {
 
-    currentQuestion = 0;
+    score++;
 
-    score = 0;
+    feedback.textContent =
 
-    displayQuestion();
+      "✨ Bravo ! Bonne réponse ! " + question.explanation;
 
-  });
+  } else {
 
-  displayQuestion();
+    feedback.textContent =
+
+      "💛 Ce n'est pas la bonne réponse. " + question.explanation;
+
+  }
+
+  if (currentQuestion < questions.length - 1) {
+
+    document.getElementById("next-button").hidden = false;
+
+  } else {
+
+    finishQuiz();
+
+  }
+
+}
+
+function nextQuestion() {
+
+  currentQuestion++;
+
+  showQuestion();
+
+}
+
+function finishQuiz() {
+
+  document.getElementById("next-button").hidden = true;
+
+  const result = document.getElementById("result");
+
+  result.textContent =
+
+    "Ton score : " + score + " / " + questions.length;
+
+  if (score === 5) {
+
+    result.textContent += " 🌟 Excellent ! Tu connais très bien l'histoire de Marie !";
+
+  } else if (score >= 3) {
+
+    result.textContent += " 💛 Bravo ! Continue à apprendre !";
+
+  } else {
+
+    result.textContent += " 🌱 Continue à découvrir l'histoire de Marie !";
+
+  }
+
+  document.getElementById("restart-button").hidden = false;
+
+}
+
+function restartQuiz() {
+
+  currentQuestion = 0;
+
+  score = 0;
+
+  answered = false;
+
+  document.getElementById("restart-button").hidden = true;
+
+  showQuestion();
+
+}
+
+showQuestion();
 
 </script>
 
