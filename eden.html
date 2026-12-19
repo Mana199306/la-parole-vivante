@@ -1,0 +1,1431 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Découvre l'histoire biblique d'Adam et Ève dans le jardin d'Éden.">
+
+  <title>Le jardin d'Éden - La Parole Vivante</title>
+
+  <style>
+
+    * {
+
+      box-sizing: border-box;
+
+    }
+
+    html {
+
+      scroll-behavior: smooth;
+
+    }
+
+    body {
+
+      margin: 0;
+
+      padding: 25px 15px 40px;
+
+      background: linear-gradient(180deg, #fffdf6, #f7ebc9);
+
+      color: #493719;
+
+      font-family: Georgia, serif;
+
+      text-align: center;
+
+      line-height: 1.7;
+
+    }
+
+    .skip-link {
+
+      position: absolute;
+
+      top: -100px;
+
+      left: 15px;
+
+      padding: 12px;
+
+      background: #bd872c;
+
+      color: white;
+
+      border-radius: 10px;
+
+      z-index: 10;
+
+    }
+
+    .skip-link:focus {
+
+      top: 15px;
+
+    }
+
+    header {
+
+      max-width: 850px;
+
+      margin: 20px auto 45px;
+
+    }
+
+    h1 {
+
+      color: #bd872c;
+
+      font-size: clamp(2.2rem, 7vw, 3.5rem);
+
+      line-height: 1.2;
+
+    }
+
+    .subtitle {
+
+      font-size: 1.15rem;
+
+      color: #80612e;
+
+    }
+
+    .portrait {
+
+      width: 260px;
+
+      height: 260px;
+
+      max-width: 75vw;
+
+      object-fit: cover;
+
+      border-radius: 50%;
+
+      border: 9px solid #e3ad43;
+
+      margin: 25px auto;
+
+      background: #f3e5bd;
+
+      display: flex;
+
+      align-items: center;
+
+      justify-content: center;
+
+      font-size: 5rem;
+
+    }
+
+    main {
+
+      max-width: 850px;
+
+      margin: auto;
+
+    }
+
+    section {
+
+      margin: 35px 0;
+
+      padding: 30px 25px;
+
+      border: 2px solid #e3ad43;
+
+      border-radius: 30px;
+
+      background: #fffdfb;
+
+      box-shadow: 0 7px 20px #8a68201a;
+
+      text-align: left;
+
+    }
+
+    section h2 {
+
+      color: #bd872c;
+
+      font-size: 1.65rem;
+
+      text-align: center;
+
+      line-height: 1.4;
+
+    }
+
+    section h3 {
+
+      color: #8c6222;
+
+      font-size: 1.25rem;
+
+    }
+
+    .symbol {
+
+      text-align: center;
+
+      font-size: 3rem;
+
+      margin: 10px 0;
+
+    }
+
+    .story-part {
+
+      margin: 22px 0;
+
+      padding: 20px;
+
+      border-radius: 20px;
+
+      background: #fbf4e5;
+
+      border-left: 5px solid #d9ad52;
+
+    }
+
+    .story-part p {
+
+      margin-bottom: 0;
+
+    }
+
+    .reference {
+
+      text-align: center;
+
+      color: #98702e;
+
+      font-style: italic;
+
+    }
+
+    .highlight {
+
+      color: #94651d;
+
+      font-weight: bold;
+
+    }
+
+    .question {
+
+      margin: 20px 0;
+
+      padding: 18px;
+
+      background: #fbf4e5;
+
+      border-radius: 18px;
+
+    }
+
+    button {
+
+      display: inline-block;
+
+      margin: 8px;
+
+      padding: 13px 20px;
+
+      border: 2px solid #d9ad52;
+
+      border-radius: 15px;
+
+      background: linear-gradient(135deg, #ffe6a1, #e8c16e);
+
+      color: #493719;
+
+      font-family: Georgia, serif;
+
+      font-size: 1rem;
+
+      font-weight: bold;
+
+      cursor: pointer;
+
+    }
+
+    button:hover:not(:disabled) {
+
+      background: #f5d78f;
+
+    }
+
+    button:focus-visible,
+
+    a:focus-visible {
+
+      outline: 3px solid #805518;
+
+      outline-offset: 5px;
+
+    }
+
+    button:disabled {
+
+      opacity: 0.75;
+
+      cursor: default;
+
+    }
+
+    .progression {
+
+      width: 90%;
+
+      max-width: 450px;
+
+      height: 14px;
+
+      margin: 20px auto;
+
+      border-radius: 20px;
+
+      background: #eadfc7;
+
+      overflow: hidden;
+
+    }
+
+    #barre-progression {
+
+      width: 0%;
+
+      height: 100%;
+
+      background: linear-gradient(90deg, #bd872c, #f3d58d);
+
+      border-radius: 20px;
+
+      transition: width 0.3s ease;
+
+    }
+
+    #progression-texte {
+
+      text-align: center;
+
+      color: #94651d;
+
+      font-weight: bold;
+
+    }
+
+    #question {
+
+      text-align: center;
+
+    }
+
+    #resultat {
+
+      min-height: 55px;
+
+      text-align: center;
+
+      font-weight: bold;
+
+    }
+
+    #score {
+
+      text-align: center;
+
+      color: #94651d;
+
+      font-size: 1.2rem;
+
+      font-weight: bold;
+
+    }
+
+    .prayer {
+
+      text-align: center;
+
+      font-style: italic;
+
+      color: #72501d;
+
+    }
+
+    .navigation {
+
+      margin: 40px auto 10px;
+
+      display: flex;
+
+      justify-content: center;
+
+      flex-wrap: wrap;
+
+      gap: 12px;
+
+    }
+
+    .navigation a {
+
+      display: inline-block;
+
+      padding: 12px 20px;
+
+      border: 2px solid #d9ad52;
+
+      border-radius: 30px;
+
+      color: #805518;
+
+      background: #fffdfb;
+
+      text-decoration: none;
+
+      font-size: 1rem;
+
+    }
+
+    .navigation a:hover {
+
+      background: #f8edcf;
+
+    }
+
+    footer {
+
+      margin-top: 35px;
+
+      color: #80612e;
+
+      font-size: 0.9rem;
+
+    }
+
+    @media (max-width: 600px) {
+
+      section {
+
+        padding: 23px 17px;
+
+      }
+
+      .portrait {
+
+        width: 230px;
+
+        height: 230px;
+
+      }
+
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      html {
+
+        scroll-behavior: auto;
+
+      }
+
+      *,
+
+      *::before,
+
+      *::after {
+
+        animation: none !important;
+
+        transition: none !important;
+
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <a class="skip-link" href="#contenu">
+
+    Aller au contenu principal
+
+  </a>
+
+  <header>
+
+    <h1>🌿 Le jardin d'Éden</h1>
+
+    <p class="subtitle">
+
+      L'histoire d'Adam et Ève, les premiers êtres humains.
+
+    </p>
+
+    <div class="portrait" role="img"
+
+         aria-label="Illustration symbolique du jardin d'Éden">
+
+      🌳🌿
+
+    </div>
+
+    <p class="reference">
+
+      Genèse, chapitres 2 et 3
+
+    </p>
+
+  </header>
+
+  <main id="contenu">
+
+    <section>
+
+      <div class="symbol">🌍</div>
+
+      <h2>1. Dieu crée le premier homme</h2>
+
+      <div class="story-part">
+
+        <p>
+
+          Après avoir créé le monde, Dieu forma le premier homme
+
+          avec la poussière de la terre.
+
+        </p>
+
+        <p>
+
+          Il souffla dans ses narines un souffle de vie,
+
+          et l'homme devint un être vivant.
+
+        </p>
+
+        <p>
+
+          Dieu lui donna le nom d'Adam.
+
+        </p>
+
+      </div>
+
+      <p class="reference">
+
+        Genèse 2:7
+
+      </p>
+
+    </section>
+
+    <section>
+
+      <div class="symbol">🌳🌺</div>
+
+      <h2>2. Le magnifique jardin d'Éden</h2>
+
+      <div class="story-part">
+
+        <p>
+
+          Dieu planta un jardin en Éden, à l'orient,
+
+          et y plaça Adam.
+
+        </p>
+
+        <p>
+
+          Dans ce jardin poussaient de beaux arbres,
+
+          agréables à regarder et bons à manger.
+
+        </p>
+
+        <p>
+
+          Il y avait notamment l'arbre de vie et
+
+          l'arbre de la connaissance du bien et du mal.
+
+        </p>
+
+      </div>
+
+      <p>
+
+        Dieu confia à Adam la responsabilité de cultiver
+
+        le jardin et d'en prendre soin.
+
+      </p>
+
+      <p class="reference">
+
+        Genèse 2:8-17
+
+      </p>
+
+    </section>
+
+    <section>
+
+      <div class="symbol">🐘🦁🦜</div>
+
+      <h2>3. Adam découvre les animaux</h2>
+
+      <div class="story-part">
+
+        <p>
+
+          Dieu forma les animaux des champs et les oiseaux du ciel.
+
+        </p>
+
+        <p>
+
+          Il les amena vers Adam afin qu'il leur donne des noms.
+
+          Adam donna donc un nom à chaque animal.
+
+        </p>
+
+      </div>
+
+      <p>
+
+        Mais parmi tous les êtres vivants, Adam n'avait pas
+
+        encore trouvé quelqu'un qui lui corresponde.
+
+      </p>
+
+      <p class="reference">
+
+        Genèse 2:18-20
+
+      </p>
+
+    </section>
+
+    <section>
+
+      <div class="symbol">❤️👫</div>
+
+      <h2>4. Dieu crée Ève</h2>
+
+      <div class="story-part">
+
+        <p>
+
+          Dieu dit qu'il n'était pas bon que l'homme soit seul.
+
+        </p>
+
+        <p>
+
+          Alors Dieu fit tomber Adam dans un profond sommeil.
+
+          Il prit une de ses côtes et forma une femme.
+
+        </p>
+
+        <p>
+
+          Lorsqu'Adam la vit, il reconnut qu'elle était
+
+          de sa propre chair et de ses propres os.
+
+        </p>
+
+        <p>
+
+          Son nom fut Ève.
+
+        </p>
+
+      </div>
+
+      <p>
+
+        Adam et Ève furent réunis et devinrent les premiers
+
+        êtres humains à vivre ensemble dans le jardin.
+
+      </p>
+
+      <p class="reference">
+
+        Genèse 2:21-25 et Genèse 3:20
+
+      </p>
+
+    </section>
+
+    <section>
+
+      <div class="symbol">🐍🌳</div>
+
+      <h2>5. Le serpent et la tentation</h2>
+
+      <div class="story-part">
+
+        <p>
+
+          Le serpent était le plus rusé des animaux des champs.
+
+          Il s'adressa à Ève et remit en question
+
+          ce que Dieu avait dit.
+
+        </p>
+
+        <p>
+
+          Ève répondit que Dieu leur avait permis de manger
+
+          les fruits des arbres du jardin, mais leur avait
+
+          interdit de manger du fruit de l'arbre de la
+
+          connaissance du bien et du mal.
+
+        </p>
+
+        <p>
+
+          Le serpent la trompa en lui faisant croire
+
+          qu'ils ne mourraient pas.
+
+        </p>
+
+      </div>
+
+      <p class="reference">
+
+        Genèse 3:1-5
+
+      </p>
+
+    </section>
+
+    <section>
+
+      <div class="symbol">🍎</div>
+
+      <h2>6. Adam et Ève désobéissent</h2>
+
+      <div class="story-part">
+
+        <p>
+
+          Ève regarda le fruit. Elle le trouva désirable
+
+          et en mangea.
+
+        </p>
+
+        <p>
+
+          Elle en donna aussi à Adam, qui en mangea.
+
+        </p>
+
+        <p>
+
+          Ils réalisèrent alors qu'ils étaient nus
+
+          et cousirent des feuilles de figuier
+
+          pour se couvrir.
+
+        </p>
+
+      </div>
+
+      <p>
+
+        Lorsqu'ils entendirent Dieu dans le jardin,
+
+        ils se cachèrent.
+
+      </p>
+
+      <p class="reference">
+
+        Genèse 3:6-8
+
+      </p>
+
+    </section>
+
+    <section>
+
+      <div class="symbol">🌧️</div>
+
+      <h2>7. Dieu vient à leur rencontre</h2>
+
+      <div class="story-part">
+
+        <p>
+
+          Dieu appela Adam : « Où es-tu ? »
+
+        </p>
+
+        <p>
+
+          Adam expliqua qu'il avait eu peur et qu'il s'était caché.
+
+        </p>
+
+        <p>
+
+          Dieu interrogea Adam et Ève sur ce qui s'était passé.
+
+          Chacun expliqua son geste.
+
+        </p>
+
+      </div>
+
+      <p>
+
+        Leur désobéissance eut des conséquences douloureuses :
+
+        la souffrance entra dans leur vie et leur relation
+
+        avec Dieu fut brisée.
+
+      </p>
+
+      <p class="reference">
+
+        Genèse 3:9-19
+
+      </p>
+
+    </section>
+
+    <section>
+
+      <div class="symbol">🌿🕊️</div>
+
+      <h2>8. Ils quittent le jardin d'Éden</h2>
+
+      <div class="story-part">
+
+        <p>
+
+          Dieu fit des vêtements de peau pour Adam et Ève
+
+          et les en revêtit.
+
+        </p>
+
+        <p>
+
+          Puis il les fit sortir du jardin d'Éden.
+
+          Ils ne pouvaient plus accéder à l'arbre de vie.
+
+        </p>
+
+      </div>
+
+      <p>
+
+        Leur histoire marque le début d'une nouvelle étape
+
+        dans l'histoire de l'humanité.
+
+      </p>
+
+      <p class="reference">
+
+        Genèse 3:20-24
+
+      </p>
+
+    </section>
+
+    <section>
+
+      <div class="symbol">❤️</div>
+
+      <h2>Ce que nous pouvons apprendre</h2>
+
+      <div class="story-part">
+
+        <h3>Écouter Dieu</h3>
+
+        <p>
+
+          La Parole de Dieu nous guide et nous aide
+
+          à faire de bons choix.
+
+        </p>
+
+      </div>
+
+      <div class="story-part">
+
+        <h3>Nos choix ont des conséquences</h3>
+
+        <p>
+
+          Nos décisions peuvent avoir des conséquences
+
+          pour nous et pour les autres.
+
+        </p>
+
+      </div>
+
+      <div class="story-part">
+
+        <h3>Reconnaître ses erreurs</h3>
+
+        <p>
+
+          Il est important d'être honnête, de reconnaître
+
+          ses erreurs et de chercher à faire le bien.
+
+        </p>
+
+      </div>
+
+      <div class="story-part">
+
+        <h3>Prendre soin de la création</h3>
+
+        <p>
+
+          Dieu a confié à l'être humain la responsabilité
+
+          de prendre soin du monde qu'il a créé.
+
+        </p>
+
+      </div>
+
+    </section>
+
+    <section id="quiz">
+
+      <div class="symbol">🎮</div>
+
+      <h2>Le défi du jardin d'Éden</h2>
+
+      <p>
+
+        As-tu bien découvert l'histoire d'Adam et Ève ?
+
+        Réponds aux cinq questions !
+
+      </p>
+
+      <div class="progression"
+
+           role="progressbar"
+
+           aria-label="Progression du quiz"
+
+           aria-valuemin="0"
+
+           aria-valuemax="5"
+
+           aria-valuenow="0"
+
+           id="progression">
+
+        <div id="barre-progression"></div>
+
+      </div>
+
+      <p id="progression-texte" aria-live="polite">
+
+        Question 1 sur 5
+
+      </p>
+
+      <div id="question">
+
+        <h3>Question 1</h3>
+
+        <p>Comment s'appelait le premier homme ?</p>
+
+        <div id="choix"></div>
+
+      </div>
+
+      <p id="resultat" aria-live="polite"></p>
+
+      <button type="button" id="suivant" hidden>
+
+        Question suivante
+
+      </button>
+
+      <p id="score" aria-live="polite"></p>
+
+      <button type="button" id="recommencer" hidden>
+
+        🔄 Recommencer le défi
+
+      </button>
+
+    </section>
+
+    <section>
+
+      <div class="symbol">💭</div>
+
+      <h2>Un moment pour réfléchir</h2>
+
+      <div class="story-part">
+
+        <p>
+
+          Adam et Ève ont dû faire un choix important.
+
+        </p>
+
+        <p>
+
+          Dans notre vie aussi, nous sommes parfois confrontés
+
+          à des choix.
+
+        </p>
+
+        <p class="highlight">
+
+          Et toi, comment peux-tu montrer que tu écoutes Dieu
+
+          et que tu respectes les autres ?
+
+        </p>
+
+        <p>
+
+          Prends un instant pour y réfléchir.
+
+        </p>
+
+      </div>
+
+    </section>
+
+    <section>
+
+      <div class="symbol">🙏</div>
+
+      <h2>Une prière</h2>
+
+      <p class="prayer">
+
+        Seigneur Dieu,
+
+      </p>
+
+      <p class="prayer">
+
+        Merci de nous avoir créés et de nous avoir donné
+
+        un monde merveilleux.
+
+      </p>
+
+      <p class="prayer">
+
+        Aide-nous à écouter ta Parole, à faire de bons choix,
+
+        à reconnaître nos erreurs et à respecter les autres.
+
+      </p>
+
+      <p class="prayer">
+
+        Apprends-nous à prendre soin de ta création
+
+        et à marcher chaque jour dans ton amour.
+
+      </p>
+
+      <p class="prayer">
+
+        Amen.
+
+      </p>
+
+    </section>
+
+    <nav class="navigation" aria-label="Navigation de la page">
+
+      <a href="creation.html">
+
+        ← Retour à la création du monde
+
+      </a>
+
+      <a href="univers.html">
+
+        Retour à l'univers biblique
+
+      </a>
+
+    </nav>
+
+  </main>
+
+  <footer>
+
+    <p>
+
+      La Parole Vivante — Découvrir, apprendre et grandir dans la foi.
+
+    </p>
+
+  </footer>
+
+  <script>
+
+    const questions = [
+
+      {
+
+        question: "Comment s'appelait le premier homme ?",
+
+        choix: ["Noé", "Adam", "Abraham"],
+
+        bonne: 1,
+
+        explication:
+
+          "Dieu forma Adam avec la poussière de la terre et lui donna le souffle de vie."
+
+      },
+
+      {
+
+        question: "Comment s'appelait le jardin où Dieu plaça Adam ?",
+
+        choix: ["Le jardin d'Éden", "Le désert", "La montagne"],
+
+        bonne: 0,
+
+        explication:
+
+          "Dieu planta un jardin en Éden et y plaça Adam."
+
+      },
+
+      {
+
+        question: "Comment Dieu créa-t-il la femme ?",
+
+        choix: [
+
+          "À partir d'un arbre",
+
+          "À partir de poussière uniquement",
+
+          "À partir d'une côte d'Adam"
+
+        ],
+
+        bonne: 2,
+
+        explication:
+
+          "Dieu prit une côte d'Adam et forma la femme."
+
+      },
+
+      {
+
+        question: "Qui tenta Ève dans le jardin ?",
+
+        choix: ["Un lion", "Le serpent", "Un oiseau"],
+
+        bonne: 1,
+
+        explication:
+
+          "Le serpent s'adressa à Ève et la trompa."
+
+      },
+
+      {
+
+        question: "Que fit Dieu après leur désobéissance ?",
+
+        choix: [
+
+          "Il les laissa vivre dans le jardin",
+
+          "Il les fit sortir du jardin",
+
+          "Il détruisit la terre"
+
+        ],
+
+        bonne: 1,
+
+        explication:
+
+          "Adam et Ève quittèrent le jardin d'Éden."
+
+      }
+
+    ];
+
+    let numero = 0;
+
+    let points = 0;
+
+    let repondu = false;
+
+    const questionElement = document.getElementById("question");
+
+    const choixElement = document.getElementById("choix");
+
+    const resultatElement = document.getElementById("resultat");
+
+    const suivantButton = document.getElementById("suivant");
+
+    const recommencerButton = document.getElementById("recommencer");
+
+    const barre = document.getElementById("barre-progression");
+
+    const progression = document.getElementById("progression");
+
+    const progressionTexte = document.getElementById("progression-texte");
+
+    const scoreElement = document.getElementById("score");
+
+    function afficherQuestion() {
+
+      const q = questions[numero];
+
+      repondu = false;
+
+      const titre = questionElement.querySelector("h3");
+
+      const texte = questionElement.querySelector("p");
+
+      titre.textContent =
+
+        "Question " + (numero + 1) + " sur " + questions.length;
+
+      texte.textContent = q.question;
+
+      choixElement.replaceChildren();
+
+      q.choix.forEach((choix, index) => {
+
+        const bouton = document.createElement("button");
+
+        bouton.type = "button";
+
+        bouton.textContent = choix;
+
+        bouton.addEventListener("click", () => repondre(index));
+
+        choixElement.appendChild(bouton);
+
+      });
+
+      barre.style.width =
+
+        (numero / questions.length * 100) + "%";
+
+      progression.setAttribute("aria-valuenow", numero);
+
+      progressionTexte.textContent =
+
+        "Question " + (numero + 1) + " sur " + questions.length;
+
+      resultatElement.textContent = "";
+
+      suivantButton.hidden = true;
+
+      scoreElement.textContent = "";
+
+    }
+
+    function repondre(index) {
+
+      if (repondu) return;
+
+      repondu = true;
+
+      const q = questions[numero];
+
+      const boutons = choixElement.querySelectorAll("button");
+
+      boutons.forEach((bouton, i) => {
+
+        bouton.disabled = true;
+
+        if (i === q.bonne) {
+
+          bouton.textContent = "✓ " + q.choix[i];
+
+        }
+
+      });
+
+      if (index === q.bonne) {
+
+        points++;
+
+        resultatElement.style.color = "#26753a";
+
+        resultatElement.textContent =
+
+          "Bravo ! Bonne réponse ! " + q.explication;
+
+      } else {
+
+        resultatElement.style.color = "#9b3030";
+
+        resultatElement.textContent =
+
+          "Ce n'est pas la bonne réponse. " +
+
+          "La bonne réponse était : " +
+
+          q.choix[q.bonne] + ". " + q.explication;
+
+      }
+
+      suivantButton.hidden = false;
+
+      suivantButton.focus();
+
+    }
+
+    function questionSuivante() {
+
+      numero++;
+
+      if (numero < questions.length) {
+
+        afficherQuestion();
+
+        choixElement.querySelector("button").focus();
+
+      } else {
+
+        barre.style.width = "100%";
+
+        progression.setAttribute(
+
+          "aria-valuenow",
+
+          questions.length
+
+        );
+
+        progressionTexte.textContent = "Défi terminé !";
+
+        questionElement.replaceChildren();
+
+        const celebration = document.createElement("div");
+
+        celebration.className = "symbol";
+
+        celebration.textContent = "✨🎉🌟";
+
+        const titre = document.createElement("h3");
+
+        titre.textContent = "Bravo ! Défi terminé !";
+
+        const message = document.createElement("p");
+
+        message.textContent =
+
+          "Tu as obtenu " + points + " bonne(s) réponse(s) sur " +
+
+          questions.length + ".";
+
+        const merci = document.createElement("p");
+
+        merci.textContent =
+
+          "Merci d'avoir découvert l'histoire du jardin d'Éden !";
+
+        questionElement.append(
+
+          celebration,
+
+          titre,
+
+          message,
+
+          merci
+
+        );
+
+        resultatElement.textContent =
+
+          "Chaque découverte est une belle occasion d'apprendre.";
+
+        scoreElement.textContent =
+
+          "Ton score : " + points + " / " + questions.length;
+
+        suivantButton.hidden = true;
+
+        recommencerButton.hidden = false;
+
+        recommencerButton.focus();
+
+      }
+
+    }
+
+    function recommencer() {
+
+      numero = 0;
+
+      points = 0;
+
+      repondu = false;
+
+      recommencerButton.hidden = true;
+
+      afficherQuestion();
+
+      choixElement.querySelector("button").focus();
+
+    }
+
+    suivantButton.addEventListener("click", questionSuivante);
+
+    recommencerButton.addEventListener("click", recommencer);
+
+    afficherQuestion();
+
+  </script>
+
+</body>
+
+</html>
