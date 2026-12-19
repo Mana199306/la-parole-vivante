@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="theme-color" content="#f7ebc9">
+
+  <meta name="description" content="Découvre l'histoire de Nadab et Abihu et l'importance du respect des instructions de Dieu.">
+
+  <title>Nadab et Abihu - La Parole Vivante</title>
+
+  <style>
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+
+      margin: 0;
+
+      padding: 25px 15px 40px;
+
+      min-height: 100vh;
+
+      background: linear-gradient(180deg, #fffdf6, #f7ebc9);
+
+      color: #493719;
+
+      font-family: Georgia, serif;
+
+      line-height: 1.7;
+
+    }
+
+    a:focus-visible, button:focus-visible,
+
+    textarea:focus-visible, input:focus-visible {
+
+      outline: 3px solid #6546a5;
+
+      outline-offset: 4px;
+
+    }
+
+    .skip-link {
+
+      position: absolute;
+
+      left: -9999px;
+
+      top: 10px;
+
+      background: white;
+
+      padding: 12px;
+
+      z-index: 10;
+
+    }
+
+    .skip-link:focus { left: 10px; }
+
+    header {
+
+      max-width: 850px;
+
+      margin: 0 auto 30px;
+
+      text-align: center;
+
+    }
+
+    h1 {
+
+      color: #bd872c;
+
+      font-size: clamp(2rem, 7vw, 3rem);
+
+      line-height: 1.2;
+
+    }
+
+    h2 {
+
+      color: #a87520;
+
+      margin-top: 0;
+
+    }
+
+    .subtitle {
+
+      font-size: 1.15rem;
+
+      font-style: italic;
+
+    }
+
+    .hero {
+
+      max-width: 850px;
+
+      margin: 25px auto;
+
+      padding: 35px 20px;
+
+      border: 9px solid #d9aa4c;
+
+      border-radius: 28px;
+
+      background: linear-gradient(145deg, #fff9e9, #f1dfb3);
+
+      text-align: center;
+
+    }
+
+    .hero-symbol {
+
+      font-size: clamp(4rem, 15vw, 7rem);
+
+      line-height: 1.3;
+
+    }
+
+    main {
+
+      max-width: 850px;
+
+      margin: auto;
+
+    }
+
+    section {
+
+      margin: 30px 0;
+
+      padding: 25px;
+
+      background: #fffdfb;
+
+      border: 2px solid #e3ad43;
+
+      border-radius: 30px;
+
+    }
+
+    .story-card {
+
+      margin: 18px 0;
+
+      padding: 18px;
+
+      background: #fff6e3;
+
+      border-radius: 18px;
+
+    }
+
+    .lesson {
+
+      padding: 18px;
+
+      margin: 15px 0;
+
+      background: #fff8e9;
+
+      border-left: 5px solid #d9aa4c;
+
+      border-radius: 12px;
+
+    }
+
+    .reference {
+
+      color: #80602b;
+
+      font-style: italic;
+
+    }
+
+    .attention {
+
+      padding: 18px;
+
+      background: #fff4e6;
+
+      border-left: 5px solid #bd872c;
+
+      border-radius: 12px;
+
+    }
+
+    .quiz-question {
+
+      margin: 20px 0;
+
+      padding: 15px;
+
+      background: #fff6e3;
+
+      border-radius: 15px;
+
+    }
+
+    .quiz-question label {
+
+      display: block;
+
+      margin: 9px 0;
+
+      cursor: pointer;
+
+    }
+
+    input[type="radio"] {
+
+      margin-right: 8px;
+
+      accent-color: #a87520;
+
+    }
+
+    button {
+
+      padding: 12px 20px;
+
+      margin: 8px 5px 8px 0;
+
+      border: none;
+
+      border-radius: 25px;
+
+      background: #bd872c;
+
+      color: white;
+
+      font-family: inherit;
+
+      font-size: 1rem;
+
+      cursor: pointer;
+
+    }
+
+    button:hover { background: #95671d; }
+
+    #quiz-result {
+
+      margin-top: 18px;
+
+      font-weight: bold;
+
+    }
+
+    textarea {
+
+      width: 100%;
+
+      min-height: 130px;
+
+      padding: 14px;
+
+      border: 2px solid #e3ad43;
+
+      border-radius: 15px;
+
+      background: #fffdf8;
+
+      color: #493719;
+
+      font-family: inherit;
+
+      font-size: 1rem;
+
+      resize: vertical;
+
+    }
+
+    .prayer {
+
+      font-style: italic;
+
+      text-align: center;
+
+      background: #fff6e3;
+
+      padding: 22px;
+
+      border-radius: 20px;
+
+    }
+
+    .navigation {
+
+      text-align: center;
+
+      margin: 35px auto 10px;
+
+    }
+
+    .navigation a {
+
+      display: inline-block;
+
+      margin: 8px;
+
+      padding: 12px 20px;
+
+      border-radius: 25px;
+
+      background: #bd872c;
+
+      color: white;
+
+      text-decoration: none;
+
+      font-weight: bold;
+
+    }
+
+    .navigation a:hover { background: #95671d; }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      html { scroll-behavior: auto; }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <header>
+
+    <h1>Nadab et Abihu</h1>
+
+    <p class="subtitle">Le respect des instructions de Dieu</p>
+
+    <p>Une histoire sérieuse sur la responsabilité et le respect du sacré.</p>
+
+  </header>
+
+  <div class="hero" role="img" aria-label="Illustration symbolique d'un autel et d'une flamme.">
+
+    <div class="hero-symbol" aria-hidden="true">🔥 🏛️</div>
+
+    <p>Servir Dieu demande du respect et de la responsabilité.</p>
+
+  </div>
+
+  <main id="contenu">
+
+    <section>
+
+      <h2>📖 Le contexte de l'histoire</h2>
+
+      <p>
+
+        Aaron et ses fils viennent d'être consacrés pour servir Dieu dans
+
+        le sanctuaire. Nadab et Abihu sont deux des fils d'Aaron.
+
+        Ils exercent leur service sacerdotal auprès de leur père.
+
+      </p>
+
+      <p>
+
+        Le service dans le sanctuaire suit des instructions précises
+
+        que Dieu a données à Moïse.
+
+      </p>
+
+      <p class="reference">Références : Exode 28 à 29 ; Lévitique 8 à 9.</p>
+
+    </section>
+
+    <section>
+
+      <h2>🕯️ 1. Nadab et Abihu présentent une offrande</h2>
+
+      <div class="story-card">
+
+        <p>
+
+          Un jour, Nadab et Abihu prennent chacun leur encensoir.
+
+          Ils y mettent du feu et de l'encens, puis présentent devant
+
+          l'Éternel un feu que le récit appelle un feu étranger.
+
+        </p>
+
+        <p>
+
+          Le texte précise qu'ils agissent contrairement à ce que Dieu
+
+          leur avait demandé.
+
+        </p>
+
+        <p>
+
+          Le récit ne donne pas tous les détails sur leurs intentions.
+
+          Il insiste surtout sur le fait que leur acte ne respectait pas
+
+          les instructions données pour le service du sanctuaire.
+
+        </p>
+
+      </div>
+
+      <p class="reference">Référence : Lévitique 10:1.</p>
+
+    </section>
+
+    <section>
+
+      <h2>⚠️ 2. Un événement très grave</h2>
+
+      <div class="story-card">
+
+        <p>
+
+          Alors, un feu sort de devant l'Éternel et les consume.
+
+          Nadab et Abihu meurent devant Dieu.
+
+        </p>
+
+        <p>
+
+          Moïse explique à Aaron que cet événement montre la sainteté
+
+          de Dieu et l'importance de le respecter.
+
+        </p>
+
+        <p>
+
+          Aaron garde le silence. Le passage est douloureux et solennel :
+
+          il s'agit de la perte de deux de ses fils.
+
+        </p>
+
+      </div>
+
+      <p class="reference">Référence : Lévitique 10:2-3.</p>
+
+      <div class="attention">
+
+        <strong>Un passage difficile à comprendre</strong>
+
+        <p>
+
+          Ce récit biblique est grave. Il ne faut pas en conclure que
+
+          chaque malheur qui arrive à une personne est une punition de Dieu.
+
+          Le texte raconte un événement précis concernant le service
+
+          sacerdotal d'Israël.
+
+        </p>
+
+      </div>
+
+    </section>
+
+    <section>
+
+      <h2>🤝 3. Le service continue avec responsabilité</h2>
+
+      <div class="story-card">
+
+        <p>
+
+          Moïse demande que les corps de Nadab et Abihu soient emportés
+
+          hors du camp par des membres de leur famille.
+
+        </p>
+
+        <p>
+
+          Aaron et ses deux autres fils, Éléazar et Ithamar, reçoivent
+
+          ensuite des instructions pour poursuivre leur service.
+
+        </p>
+
+        <p>
+
+          Moïse leur rappelle les règles concernant les offrandes et
+
+          leur responsabilité dans le sanctuaire.
+
+        </p>
+
+        <p>
+
+          Plus loin dans le chapitre, Aaron explique à Moïse pourquoi
+
+          il n'a pas mangé une offrande comme cela était prévu.
+
+          Moïse entend son explication et l'accepte.
+
+        </p>
+
+      </div>
+
+      <p class="reference">Référence : Lévitique 10:4-20.</p>
+
+    </section>
+
+    <section>
+
+      <h2>💛 Ce que cette histoire nous enseigne</h2>
+
+      <div class="lesson">
+
+        <strong>1. Le respect est important.</strong>
+
+        <p>
+
+          Les responsabilités importantes demandent de l'attention
+
+          et du respect.
+
+        </p>
+
+      </div>
+
+      <div class="lesson">
+
+        <strong>2. Il faut écouter les instructions.</strong>
+
+        <p>
+
+          Nadab et Abihu n'ont pas respecté les consignes données
+
+          pour leur service.
+
+        </p>
+
+      </div>
+
+      <div class="lesson">
+
+        <strong>3. Nos actes ont de l'importance.</strong>
+
+        <p>
+
+          Avant d'agir, nous pouvons prendre le temps de réfléchir
+
+          aux conséquences de nos choix.
+
+        </p>
+
+      </div>
+
+      <div class="lesson">
+
+        <strong>4. La douleur mérite de la compassion.</strong>
+
+        <p>
+
+          Aaron traverse une épreuve terrible. Cette histoire nous rappelle
+
+          de ne pas juger trop vite les personnes qui souffrent.
+
+        </p>
+
+      </div>
+
+    </section>
+
+    <section>
+
+      <h2>🌱 Une question pour réfléchir</h2>
+
+      <p>
+
+        Pourquoi est-il important d'écouter attentivement les instructions
+
+        lorsqu'on reçoit une responsabilité ?
+
+      </p>
+
+      <textarea
+
+        id="reflection"
+
+        aria-label="Écris ici ta réflexion personnelle"
+
+        placeholder="Je peux écrire ma réflexion ici..."
+
+      ></textarea>
+
+      <p class="reference">
+
+        Ta réflexion reste dans cette page pendant son utilisation.
+
+        Elle n'est pas envoyée.
+
+      </p>
+
+    </section>
+
+    <section>
+
+      <h2>🧠 Le petit quiz biblique</h2>
+
+      <p>Vérifie ce que tu as retenu de cette histoire !</p>
+
+      <form id="quiz">
+
+        <div class="quiz-question">
+
+          <p><strong>1. Qui étaient Nadab et Abihu ?</strong></p>
+
+          <label><input type="radio" name="q1" value="a"> Les fils de Moïse</label>
+
+          <label><input type="radio" name="q1" value="b"> Les fils d'Aaron</label>
+
+          <label><input type="radio" name="q1" value="c"> Les fils de Jacob</label>
+
+        </div>
+
+        <div class="quiz-question">
+
+          <p><strong>2. Que présentent-ils devant Dieu ?</strong></p>
+
+          <label><input type="radio" name="q2" value="a"> Un feu étranger</label>
+
+          <label><input type="radio" name="q2" value="b"> Une couronne</label>
+
+          <label><input type="radio" name="q2" value="c"> Un manteau</label>
+
+        </div>
+
+        <div class="quiz-question">
+
+          <p><strong>3. Qui explique à Aaron l'importance de la sainteté de Dieu ?</strong></p>
+
+          <label><input type="radio" name="q3" value="a"> Josué</label>
+
+          <label><input type="radio" name="q3" value="b"> David</label>
+
+          <label><input type="radio" name="q3" value="c"> Moïse</label>
+
+        </div>
+
+        <div class="quiz-question">
+
+          <p><strong>4. Quels sont les deux fils d'Aaron qui continuent le service avec lui ?</strong></p>
+
+          <label><input type="radio" name="q4" value="a"> Éléazar et Ithamar</label>
+
+          <label><input type="radio" name="q4" value="b"> Caïn et Abel</label>
+
+          <label><input type="radio" name="q4" value="c"> Ésaü et Jacob</label>
+
+        </div>
+
+        <div class="quiz-question">
+
+          <p><strong>5. Quelle leçon importante pouvons-nous retenir ?</strong></p>
+
+          <label><input type="radio" name="q5" value="a"> Il ne faut jamais poser de questions</label>
+
+          <label><input type="radio" name="q5" value="b"> Le respect et la responsabilité sont importants</label>
+
+          <label><input type="radio" name="q5" value="c"> Nos actes n'ont aucune conséquence</label>
+
+        </div>
+
+        <button type="submit">Vérifier mes réponses</button>
+
+        <button type="button" id="restart">Recommencer</button>
+
+      </form>
+
+      <p id="quiz-result" role="status" aria-live="polite"></p>
+
+    </section>
+
+    <section>
+
+      <h2>🙏 Une prière</h2>
+
+      <div class="prayer">
+
+        <p>Seigneur Dieu,</p>
+
+        <p>
+
+          Aide-moi à agir avec sagesse, respect et responsabilité.
+
+          Apprends-moi à écouter, à réfléchir avant d'agir
+
+          et à respecter les autres.
+
+        </p>
+
+        <p>
+
+          Donne du réconfort à ceux qui traversent des moments difficiles
+
+          et apprends-moi à être attentif à leur douleur.
+
+        </p>
+
+        <p>Amen.</p>
+
+      </div>
+
+    </section>
+
+    <div class="navigation">
+
+      <a href="personnages.html">Retour aux personnages</a>
+
+      <a href="univers.html">Retour à l'univers</a>
+
+    </div>
+
+  </main>
+
+  <script>
+
+    const quiz = document.getElementById("quiz");
+
+    const result = document.getElementById("quiz-result");
+
+    const restart = document.getElementById("restart");
+
+    const answers = {
+
+      q1: "b",
+
+      q2: "a",
+
+      q3: "c",
+
+      q4: "a",
+
+      q5: "b"
+
+    };
+
+    quiz.addEventListener("submit", function(event) {
+
+      event.preventDefault();
+
+      let score = 0;
+
+      let unanswered = 0;
+
+      for (const question in answers) {
+
+        const selected = quiz.querySelector(
+
+          'input[name="' + question + '"]:checked'
+
+        );
+
+        if (!selected) {
+
+          unanswered++;
+
+        } else if (selected.value === answers[question]) {
+
+          score++;
+
+        }
+
+      }
+
+      if (unanswered > 0) {
+
+        result.textContent =
+
+          "Il reste " + unanswered +
+
+          " question(s) sans réponse. Tu peux encore les compléter !";
+
+        return;
+
+      }
+
+      if (score === 5) {
+
+        result.textContent =
+
+          "🌟 Bravo ! 5 bonnes réponses sur 5. Excellent travail !";
+
+      } else {
+
+        result.textContent =
+
+          "Tu as obtenu " + score +
+
+          " bonne(s) réponse(s) sur 5. Relis l'histoire et réessaie !";
+
+      }
+
+    });
+
+    restart.addEventListener("click", function() {
+
+      quiz.reset();
+
+      result.textContent = "Le quiz est prêt. À toi de jouer !";
+
+    });
+
+  </script>
+
+</body>
+
+</html>
