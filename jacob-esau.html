@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Jacob et Ésaü - La Parole Vivante</title>
+
+<style>
+
+* { box-sizing: border-box; }
+
+body {
+
+  margin: 0;
+
+  padding: 25px 15px 40px;
+
+  font-family: Georgia, serif;
+
+  color: #493719;
+
+  background: linear-gradient(180deg, #fffdf6, #f7ebc9);
+
+  line-height: 1.7;
+
+}
+
+.skip-link {
+
+  position: absolute;
+
+  left: -9999px;
+
+  top: 10px;
+
+  background: white;
+
+  padding: 10px;
+
+  z-index: 10;
+
+}
+
+.skip-link:focus { left: 10px; }
+
+header {
+
+  max-width: 850px;
+
+  margin: auto;
+
+  text-align: center;
+
+}
+
+h1 {
+
+  color: #bd872c;
+
+  font-size: clamp(2rem, 6vw, 3rem);
+
+  line-height: 1.2;
+
+}
+
+.subtitle {
+
+  font-size: 1.1rem;
+
+  font-style: italic;
+
+}
+
+.hero {
+
+  max-width: 850px;
+
+  margin: 25px auto;
+
+  padding: 35px 20px;
+
+  text-align: center;
+
+  background: #fff8e9;
+
+  border: 9px solid #e3ad43;
+
+  border-radius: 30px;
+
+}
+
+.hero-symbol {
+
+  font-size: 4rem;
+
+  margin-bottom: 10px;
+
+}
+
+main {
+
+  max-width: 850px;
+
+  margin: auto;
+
+}
+
+section {
+
+  background: #fffdfb;
+
+  border: 2px solid #e3ad43;
+
+  border-radius: 30px;
+
+  padding: 25px;
+
+  margin: 30px 0;
+
+}
+
+h2 { color: #a87524; margin-top: 0; }
+
+h3 { color: #a87524; }
+
+.story-card {
+
+  background: #fff6e3;
+
+  padding: 18px;
+
+  border-radius: 18px;
+
+  margin: 18px 0;
+
+}
+
+.lesson {
+
+  background: #fff8e9;
+
+  border-left: 5px solid #d7a13c;
+
+  padding: 15px 18px;
+
+  margin: 15px 0;
+
+  border-radius: 10px;
+
+}
+
+.reference {
+
+  text-align: center;
+
+  font-style: italic;
+
+  color: #80602c;
+
+}
+
+button {
+
+  font-family: Georgia, serif;
+
+  font-size: 1rem;
+
+  padding: 13px 20px;
+
+  border: none;
+
+  border-radius: 25px;
+
+  background: #bd872c;
+
+  color: white;
+
+  cursor: pointer;
+
+  margin: 7px 4px;
+
+}
+
+button:hover { background: #94651e; }
+
+button:focus-visible,
+
+textarea:focus-visible {
+
+  outline: 3px solid #493719;
+
+  outline-offset: 3px;
+
+}
+
+.question {
+
+  background: #fff6e3;
+
+  padding: 17px;
+
+  border-radius: 15px;
+
+  margin: 18px 0;
+
+}
+
+.question label {
+
+  display: block;
+
+  margin: 10px 0;
+
+  cursor: pointer;
+
+}
+
+#quiz-result {
+
+  font-weight: bold;
+
+  margin-top: 18px;
+
+}
+
+textarea {
+
+  width: 100%;
+
+  min-height: 130px;
+
+  padding: 15px;
+
+  border: 2px solid #d9b66f;
+
+  border-radius: 15px;
+
+  font-family: Georgia, serif;
+
+  font-size: 1rem;
+
+  color: #493719;
+
+  background: #fffdf8;
+
+}
+
+.navigation {
+
+  text-align: center;
+
+  margin: 35px auto 10px;
+
+}
+
+.navigation a {
+
+  display: inline-block;
+
+  margin: 8px;
+
+  padding: 13px 20px;
+
+  background: #bd872c;
+
+  color: white;
+
+  text-decoration: none;
+
+  border-radius: 25px;
+
+}
+
+.navigation a:focus-visible {
+
+  outline: 3px solid #493719;
+
+  outline-offset: 3px;
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  *, *::before, *::after {
+
+    scroll-behavior: auto !important;
+
+    animation: none !important;
+
+    transition: none !important;
+
+  }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+<header>
+
+  <h1>Jacob et Ésaü</h1>
+
+  <p class="subtitle">Deux frères, deux chemins</p>
+
+  <p>Une histoire de famille, de choix et de conséquences.</p>
+
+</header>
+
+<div class="hero" role="img" aria-label="Illustration symbolique de deux frères dans un paysage ancien.">
+
+  <div class="hero-symbol" aria-hidden="true">👬 🌄</div>
+
+  <h2>Deux frères et une histoire importante</h2>
+
+  <p>Genèse 25 à 27</p>
+
+</div>
+
+<main id="contenu">
+
+<section>
+
+  <h2>1. Deux enfants attendus avec amour</h2>
+
+  <div class="story-card">
+
+    <p>Isaac avait épousé Rebecca. Pendant longtemps, ils n'avaient pas d'enfant.</p>
+
+    <p>Isaac pria Dieu pour son épouse, et Rebecca devint enceinte.</p>
+
+    <p>Mais les deux enfants qu'elle portait semblaient se heurter dans son ventre. Rebecca demanda à Dieu pourquoi cela se produisait.</p>
+
+    <p>Dieu lui annonça qu'elle attendait deux peuples et que deux nations sortiraient d'elle. L'un serait plus fort que l'autre, et l'aîné servirait le plus jeune.</p>
+
+  </div>
+
+  <p>Rebecca donna naissance à des jumeaux.</p>
+
+  <div class="story-card">
+
+    <p>Le premier enfant était roux et couvert de poils : il fut appelé Ésaü.</p>
+
+    <p>Le deuxième sortit en tenant le talon de son frère. On lui donna le nom de Jacob.</p>
+
+  </div>
+
+  <p class="reference">Genèse 25:19-26</p>
+
+</section>
+
+<section>
+
+  <h2>2. Deux frères très différents</h2>
+
+  <div class="story-card">
+
+    <p>En grandissant, les deux frères développèrent des caractères et des habitudes différents.</p>
+
+    <p>Ésaü aimait la chasse et passait beaucoup de temps dans les champs. Jacob était un homme tranquille qui restait sous les tentes.</p>
+
+    <p>Isaac préférait Ésaü, car il aimait le gibier qu'il rapportait. Rebecca, elle, préférait Jacob.</p>
+
+  </div>
+
+  <p>Cette différence de préférences au sein de la famille allait contribuer à créer des tensions.</p>
+
+  <p class="reference">Genèse 25:27-28</p>
+
+</section>
+
+<section>
+
+  <h2>3. Le droit d'aînesse</h2>
+
+  <div class="story-card">
+
+    <p>Un jour, Jacob préparait un plat de lentilles. Ésaü revint des champs, épuisé et affamé.</p>
+
+    <p>Il demanda à Jacob de lui donner de ce plat.</p>
+
+    <p>Jacob lui proposa alors de lui céder son droit d'aînesse en échange du repas.</p>
+
+    <p>Ésaü accepta et vendit son droit d'aînesse pour un plat de nourriture.</p>
+
+  </div>
+
+  <p>Le droit d'aînesse était un privilège important dans cette famille. Ésaü prit une décision précipitée, sans mesurer pleinement sa valeur.</p>
+
+  <p>Jacob, de son côté, profita de la situation pour obtenir ce privilège. Son comportement n'était pas un exemple de générosité.</p>
+
+  <p class="reference">Genèse 25:29-34</p>
+
+</section>
+
+<section>
+
+  <h2>4. Une bénédiction obtenue par la tromperie</h2>
+
+  <div class="story-card">
+
+    <p>Avec le temps, Isaac devint âgé et sa vue diminua fortement.</p>
+
+    <p>Il demanda à Ésaü d'aller chasser et de lui préparer un repas avant de lui donner sa bénédiction.</p>
+
+    <p>Rebecca entendit cette conversation. Elle voulait que Jacob reçoive la bénédiction et lui proposa un plan.</p>
+
+    <p>Jacob se présenta devant son père en se faisant passer pour Ésaü. Il portait les vêtements de son frère et Rebecca avait préparé un repas pour tromper Isaac.</p>
+
+    <p>Isaac fut trompé et donna sa bénédiction à Jacob.</p>
+
+  </div>
+
+  <p>Cette histoire montre les conséquences douloureuses de la tromperie, même lorsqu'une personne pense agir pour obtenir quelque chose d'important.</p>
+
+  <p class="reference">Genèse 27:1-29</p>
+
+</section>
+
+<section>
+
+  <h2>5. La tristesse et les conséquences</h2>
+
+  <div class="story-card">
+
+    <p>Lorsque Ésaü revint de la chasse et découvrit ce qui s'était passé, il fut profondément bouleversé.</p>
+
+    <p>Il demanda à son père de le bénir lui aussi, mais Isaac lui expliqua que la bénédiction avait déjà été donnée à Jacob.</p>
+
+    <p>Ésaü éprouva une grande colère contre son frère. Il envisagea même de lui faire du mal.</p>
+
+    <p>Rebecca apprit ce qui se passait et demanda à Jacob de partir quelque temps chez son frère Laban, afin de le protéger.</p>
+
+  </div>
+
+  <p>La tromperie avait provoqué de la souffrance et divisé la famille. Les choix de chacun avaient des conséquences réelles.</p>
+
+  <p class="reference">Genèse 27:30-46</p>
+
+</section>
+
+<section>
+
+  <h2>Les leçons de cette histoire</h2>
+
+  <div class="lesson">
+
+    <h3>💛 1. Ne pas mépriser ce qui est précieux</h3>
+
+    <p>Ésaü a échangé son droit d'aînesse contre un repas. Cette histoire nous invite à réfléchir avant de prendre une décision importante.</p>
+
+  </div>
+
+  <div class="lesson">
+
+    <h3>🤝 2. Ne pas chercher à obtenir les choses par la tromperie</h3>
+
+    <p>Jacob a utilisé la ruse pour obtenir la bénédiction. La tromperie peut blesser les autres et détruire la confiance.</p>
+
+  </div>
+
+  <div class="lesson">
+
+    <h3>👨‍👩‍👦 3. Traiter chacun avec équité</h3>
+
+    <p>Les préférences d'Isaac et de Rebecca ont contribué aux tensions entre leurs enfants. Chaque enfant mérite amour, attention et respect.</p>
+
+  </div>
+
+  <div class="lesson">
+
+    <h3>🌱 4. Réfléchir avant d'agir</h3>
+
+    <p>Nos décisions peuvent avoir des conséquences durables. Prenons le temps de réfléchir et de rechercher ce qui est juste.</p>
+
+  </div>
+
+  <div class="lesson">
+
+    <h3>🙏 5. Apprendre de ses erreurs</h3>
+
+    <p>Cette histoire ne présente pas des personnes parfaites. Elle nous permet de réfléchir à nos propres choix et à la manière de mieux agir.</p>
+
+  </div>
+
+</section>
+
+<section>
+
+  <h2>À toi de jouer !</h2>
+
+  <p>Réponds aux cinq questions pour voir ce que tu as retenu.</p>
+
+  <form id="quiz">
+
+    <div class="question">
+
+      <p><strong>1. Comment s'appelaient les deux fils d'Isaac et Rebecca ?</strong></p>
+
+      <label><input type="radio" name="q1" value="a"> Jacob et Ésaü</label>
+
+      <label><input type="radio" name="q1" value="b"> Joseph et Benjamin</label>
+
+      <label><input type="radio" name="q1" value="c"> Moïse et Aaron</label>
+
+    </div>
+
+    <div class="question">
+
+      <p><strong>2. Que préparait Jacob lorsque Ésaü revint des champs ?</strong></p>
+
+      <label><input type="radio" name="q2" value="a"> Du pain</label>
+
+      <label><input type="radio" name="q2" value="b"> Un plat de lentilles</label>
+
+      <label><input type="radio" name="q2" value="c"> Du poisson</label>
+
+    </div>
+
+    <div class="question">
+
+      <p><strong>3. Que céda Ésaü à Jacob contre le repas ?</strong></p>
+
+      <label><input type="radio" name="q3" value="a"> Sa maison</label>
+
+      <label><input type="radio" name="q3" value="b"> Son troupeau</label>
+
+      <label><input type="radio" name="q3" value="c"> Son droit d'aînesse</label>
+
+    </div>
+
+    <div class="question">
+
+      <p><strong>4. Qui a aidé Jacob à tromper Isaac ?</strong></p>
+
+      <label><input type="radio" name="q4" value="a"> Rebecca</label>
+
+      <label><input type="radio" name="q4" value="b"> Ésaü</label>
+
+      <label><input type="radio" name="q4" value="c"> Abraham</label>
+
+    </div>
+
+    <div class="question">
+
+      <p><strong>5. Quelle leçon pouvons-nous retenir ?</strong></p>
+
+      <label><input type="radio" name="q5" value="a"> Il faut toujours tromper les autres</label>
+
+      <label><input type="radio" name="q5" value="b"> Il faut réfléchir avant de prendre une décision</label>
+
+      <label><input type="radio" name="q5" value="c"> Il ne faut jamais aider sa famille</label>
+
+    </div>
+
+    <button type="submit">Vérifier mes réponses</button>
+
+    <button type="button" onclick="restartQuiz()">Recommencer</button>
+
+  </form>
+
+  <p id="quiz-result" role="status" aria-live="polite"></p>
+
+</section>
+
+<section>
+
+  <h2>Un moment pour réfléchir</h2>
+
+  <p>Prends quelques instants pour réfléchir à ces questions :</p>
+
+  <ul>
+
+    <li>Pourquoi est-il important de réfléchir avant de prendre une décision ?</li>
+
+    <li>Pourquoi la vérité est-elle importante dans une famille ?</li>
+
+    <li>Comment peux-tu éviter de blesser quelqu'un par tes paroles ou tes actes ?</li>
+
+  </ul>
+
+  <label for="reflection"><strong>Écris tes pensées ici :</strong></label>
+
+  <textarea id="reflection" placeholder="Je réfléchis à cette histoire..."></textarea>
+
+  <p><small>Ton texte reste dans cette page et ne sera pas envoyé automatiquement.</small></p>
+
+</section>
+
+<section>
+
+  <h2>Une prière</h2>
+
+  <div class="story-card">
+
+    <p>Seigneur,</p>
+
+    <p>Merci pour cette histoire qui m'apprend à réfléchir à mes choix.</p>
+
+    <p>Aide-moi à toujours dire la vérité, à respecter les autres et à ne pas chercher à obtenir quelque chose en trompant quelqu'un.</p>
+
+    <p>Apprends-moi à être juste, patient et bienveillant envers ma famille et toutes les personnes que je rencontre.</p>
+
+    <p>Donne-moi la sagesse de prendre de bonnes décisions.</p>
+
+    <p>Amen.</p>
+
+  </div>
+
+</section>
+
+<p class="reference">Lecture biblique : Genèse 25 à 27</p>
+
+<nav class="navigation" aria-label="Navigation">
+
+  <a href="personnages.html">Retour aux personnages</a>
+
+  <a href="univers.html">Retour à l'univers</a>
+
+</nav>
+
+</main>
+
+<script>
+
+const answers = {
+
+  q1: "a",
+
+  q2: "b",
+
+  q3: "c",
+
+  q4: "a",
+
+  q5: "b"
+
+};
+
+document.getElementById("quiz").addEventListener("submit", function(event) {
+
+  event.preventDefault();
+
+  let score = 0;
+
+  let unanswered = false;
+
+  for (const question in answers) {
+
+    const selected = document.querySelector(
+
+      'input[name="' + question + '"]:checked'
+
+    );
+
+    if (!selected) {
+
+      unanswered = true;
+
+    } else if (selected.value === answers[question]) {
+
+      score++;
+
+    }
+
+  }
+
+  const result = document.getElementById("quiz-result");
+
+  if (unanswered) {
+
+    result.textContent = "Réponds aux cinq questions avant de vérifier tes réponses.";
+
+    return;
+
+  }
+
+  result.textContent =
+
+    "Tu as obtenu " + score + " bonne(s) réponse(s) sur 5 ! " +
+
+    (score === 5
+
+      ? "Bravo, tu as tout compris ! 🌟"
+
+      : score >= 3
+
+      ? "Très bien ! Continue à apprendre ! 💛"
+
+      : "Continue tes efforts, tu peux recommencer ! 🌱");
+
+});
+
+function restartQuiz() {
+
+  document.getElementById("quiz").reset();
+
+  document.getElementById("quiz-result").textContent = "";
+
+}
+
+</script>
+
+</body>
+
+</html>
