@@ -12,11 +12,7 @@
 
 <style>
 
-* {
-
-  box-sizing: border-box;
-
-}
+* { box-sizing: border-box; }
 
 body {
 
@@ -34,29 +30,11 @@ body {
 
 }
 
-.container {
+.container { max-width: 850px; margin: auto; }
 
-  max-width: 850px;
+h1, h2 { color: #9b7027; }
 
-  margin: auto;
-
-}
-
-h1 {
-
-  color: #9b7027;
-
-  font-size: 2.3em;
-
-}
-
-h2 {
-
-  color: #9b7027;
-
-  margin-top: 35px;
-
-}
+h1 { font-size: 2.3em; }
 
 .portrait {
 
@@ -74,13 +52,7 @@ h2 {
 
 }
 
-.intro {
-
-  font-size: 1.1em;
-
-  line-height: 1.7;
-
-}
+.intro { font-size: 1.1em; line-height: 1.7; }
 
 .section {
 
@@ -100,13 +72,7 @@ h2 {
 
 }
 
-.section h2 {
-
-  text-align: center;
-
-  margin-top: 5px;
-
-}
+.section h2 { text-align: center; margin-top: 5px; }
 
 .reference {
 
@@ -154,19 +120,9 @@ h2 {
 
 }
 
-.answer:hover {
+.answer:hover { background: #ecd39c; }
 
-  background: #ecd39c;
-
-}
-
-.answer:disabled {
-
-  cursor: default;
-
-  opacity: 1;
-
-}
+.answer:disabled { cursor: default; opacity: 1; }
 
 #feedback {
 
@@ -204,19 +160,9 @@ h2 {
 
 }
 
-.gold-button:hover {
+.gold-button:hover { background: #98702e; }
 
-  background: #98702e;
-
-}
-
-.navigation {
-
-  margin-top: 35px;
-
-  padding-bottom: 20px;
-
-}
+.navigation { margin-top: 35px; padding-bottom: 20px; }
 
 </style>
 
@@ -250,7 +196,7 @@ loading="lazy">
 
 <p>
 
-À cette époque, le peuple d'Israël vivait en Égypte et était opprimé par Pharaon. Pour protéger son bébé, la mère de Moïse le plaça dans un panier qu'elle déposa parmi les roseaux du fleuve. La fille de Pharaon le découvrit et le recueillit.
+À cette époque, les Israélites vivaient en Égypte et étaient réduits en esclavage. Pour protéger son bébé, la mère de Moïse le plaça dans un panier qu'elle déposa parmi les roseaux du fleuve. La fille de Pharaon le découvrit et le recueillit.
 
 </p>
 
@@ -270,7 +216,7 @@ Devenu adulte, Moïse partit vivre au pays de Madian. Un jour, Dieu lui apparut 
 
 <p>
 
-Moïse et son frère Aaron allèrent parler à Pharaon pour lui demander de laisser partir les Israélites. Pharaon refusa, et l'Égypte fut frappée par les plaies annoncées par Dieu.
+Moïse et son frère Aaron allèrent parler à Pharaon pour lui demander de laisser partir les Israélites. Pharaon refusa. Dieu envoya alors les plaies annoncées à l'Égypte.
 
 </p>
 
@@ -300,7 +246,7 @@ Au mont Sinaï, Dieu donna à Moïse les dix commandements pour guider son peupl
 
 <p>
 
-Pendant de nombreuses années, Moïse conduisit les Israélites dans le désert. Il apprit à faire confiance à Dieu et à guider le peuple malgré les difficultés.
+Pendant de nombreuses années, Moïse conduisit les Israélites dans le désert. Il dut faire face aux difficultés et aux plaintes du peuple, tout en continuant à chercher la direction de Dieu.
 
 </p>
 
@@ -394,11 +340,7 @@ L'histoire de Moïse nous rappelle que Dieu peut appeler chacun à accomplir une
 
 <h2>🙏 Une prière</h2>
 
-<p>
-
-Seigneur,
-
-</p>
+<p>Seigneur,</p>
 
 <p>
 
@@ -412,11 +354,7 @@ Aide-nous à garder la foi et à écouter ta parole chaque jour.
 
 </p>
 
-<p>
-
-Amen.
-
-</p>
+<p>Amen.</p>
 
 </div>
 
@@ -608,15 +546,13 @@ function checkAnswer(index) {
 
   document.getElementById("next").style.display = "inline-block";
 
-  if (currentQuestion === questions.length - 1) {
+  document.getElementById("next").textContent =
 
-    document.getElementById("next").textContent = "Voir mon résultat";
+    currentQuestion === questions.length - 1
 
-  } else {
+      ? "Voir mon résultat"
 
-    document.getElementById("next").textContent = "Question suivante";
-
-  }
+      : "Question suivante";
 
 }
 
