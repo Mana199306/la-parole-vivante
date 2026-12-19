@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Jacob et Rachel - La Parole Vivante</title>
+
+<style>
+
+* { box-sizing: border-box; }
+
+body {
+
+  margin: 0;
+
+  padding: 25px 15px 40px;
+
+  font-family: Georgia, serif;
+
+  color: #493719;
+
+  background: linear-gradient(180deg, #fffdf6, #f7ebc9);
+
+  line-height: 1.7;
+
+}
+
+.skip-link {
+
+  position: absolute;
+
+  left: -9999px;
+
+  top: 10px;
+
+  background: white;
+
+  padding: 10px;
+
+  z-index: 10;
+
+}
+
+.skip-link:focus { left: 10px; }
+
+header {
+
+  max-width: 850px;
+
+  margin: auto;
+
+  text-align: center;
+
+}
+
+h1 {
+
+  color: #bd872c;
+
+  font-size: clamp(2rem, 6vw, 3rem);
+
+  line-height: 1.2;
+
+}
+
+.subtitle {
+
+  font-size: 1.1rem;
+
+  font-style: italic;
+
+}
+
+.hero {
+
+  max-width: 850px;
+
+  margin: 25px auto;
+
+  padding: 35px 20px;
+
+  text-align: center;
+
+  background: #fff8e9;
+
+  border: 9px solid #e3ad43;
+
+  border-radius: 30px;
+
+}
+
+.hero-symbol {
+
+  font-size: 4rem;
+
+  margin-bottom: 10px;
+
+}
+
+main {
+
+  max-width: 850px;
+
+  margin: auto;
+
+}
+
+section {
+
+  background: #fffdfb;
+
+  border: 2px solid #e3ad43;
+
+  border-radius: 30px;
+
+  padding: 25px;
+
+  margin: 30px 0;
+
+}
+
+h2 { color: #a87524; margin-top: 0; }
+
+h3 { color: #a87524; }
+
+.story-card {
+
+  background: #fff6e3;
+
+  padding: 18px;
+
+  border-radius: 18px;
+
+  margin: 18px 0;
+
+}
+
+.lesson {
+
+  background: #fff8e9;
+
+  border-left: 5px solid #d7a13c;
+
+  padding: 15px 18px;
+
+  margin: 15px 0;
+
+  border-radius: 10px;
+
+}
+
+.reference {
+
+  text-align: center;
+
+  font-style: italic;
+
+  color: #80602c;
+
+}
+
+button {
+
+  font-family: Georgia, serif;
+
+  font-size: 1rem;
+
+  padding: 13px 20px;
+
+  border: none;
+
+  border-radius: 25px;
+
+  background: #bd872c;
+
+  color: white;
+
+  cursor: pointer;
+
+  margin: 7px 4px;
+
+}
+
+button:hover { background: #94651e; }
+
+button:focus-visible,
+
+textarea:focus-visible {
+
+  outline: 3px solid #493719;
+
+  outline-offset: 3px;
+
+}
+
+.question {
+
+  background: #fff6e3;
+
+  padding: 17px;
+
+  border-radius: 15px;
+
+  margin: 18px 0;
+
+}
+
+.question label {
+
+  display: block;
+
+  margin: 10px 0;
+
+  cursor: pointer;
+
+}
+
+#quiz-result {
+
+  font-weight: bold;
+
+  margin-top: 18px;
+
+}
+
+textarea {
+
+  width: 100%;
+
+  min-height: 130px;
+
+  padding: 15px;
+
+  border: 2px solid #d9b66f;
+
+  border-radius: 15px;
+
+  font-family: Georgia, serif;
+
+  font-size: 1rem;
+
+  color: #493719;
+
+  background: #fffdf8;
+
+}
+
+.navigation {
+
+  text-align: center;
+
+  margin: 35px auto 10px;
+
+}
+
+.navigation a {
+
+  display: inline-block;
+
+  margin: 8px;
+
+  padding: 13px 20px;
+
+  background: #bd872c;
+
+  color: white;
+
+  text-decoration: none;
+
+  border-radius: 25px;
+
+}
+
+.navigation a:focus-visible {
+
+  outline: 3px solid #493719;
+
+  outline-offset: 3px;
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  *, *::before, *::after {
+
+    scroll-behavior: auto !important;
+
+    animation: none !important;
+
+    transition: none !important;
+
+  }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+<header>
+
+  <h1>Jacob et Rachel</h1>
+
+  <p class="subtitle">Une histoire d'amour et de patience</p>
+
+  <p>Une rencontre, un engagement et des années de travail.</p>
+
+</header>
+
+<div class="hero" role="img" aria-label="Illustration symbolique d'un puits, de deux moutons et d'un paysage pastoral.">
+
+  <div class="hero-symbol" aria-hidden="true">🌿 🐑 💛</div>
+
+  <h2>Une rencontre près d'un puits</h2>
+
+  <p>Genèse 29</p>
+
+</div>
+
+<main id="contenu">
+
+<section>
+
+  <h2>1. Jacob arrive dans un nouveau pays</h2>
+
+  <div class="story-card">
+
+    <p>Après son rêve à Béthel, Jacob poursuivit son voyage vers le pays de l'Orient, où vivait son oncle Laban.</p>
+
+    <p>En arrivant, il aperçut un puits dans les champs. Plusieurs troupeaux de moutons étaient rassemblés près de cet endroit.</p>
+
+    <p>Jacob demanda aux bergers s'ils connaissaient Laban. Ils lui répondirent qu'ils le connaissaient et que sa fille Rachel arrivait justement avec le troupeau de son père.</p>
+
+  </div>
+
+  <p>Jacob allait faire une rencontre qui allait changer sa vie.</p>
+
+  <p class="reference">Genèse 29:1-6</p>
+
+</section>
+
+<section>
+
+  <h2>2. La rencontre avec Rachel</h2>
+
+  <div class="story-card">
+
+    <p>Rachel arriva près du puits avec les moutons de son père, car elle était bergère.</p>
+
+    <p>Lorsque Jacob la vit, il s'approcha du puits, roula la pierre qui en fermait l'ouverture et donna à boire au troupeau de Laban.</p>
+
+    <p>Il embrassa Rachel et se mit à pleurer. Il lui expliqua qu'il était de la famille de son père.</p>
+
+    <p>Rachel courut annoncer la nouvelle à sa famille.</p>
+
+  </div>
+
+  <p>Laban accueillit Jacob chez lui. Jacob resta auprès de cette famille et commença une nouvelle étape de sa vie.</p>
+
+  <p class="reference">Genèse 29:7-14</p>
+
+</section>
+
+<section>
+
+  <h2>3. Jacob veut épouser Rachel</h2>
+
+  <div class="story-card">
+
+    <p>Jacob resta chez Laban et travailla pour lui.</p>
+
+    <p>Laban avait deux filles : l'aînée s'appelait Léa et la plus jeune Rachel.</p>
+
+    <p>Le récit biblique nous dit que Jacob aimait Rachel.</p>
+
+    <p>Laban demanda à Jacob quel salaire il souhaitait recevoir pour son travail. Jacob proposa de travailler sept années pour pouvoir épouser Rachel.</p>
+
+    <p>Laban accepta cette proposition.</p>
+
+  </div>
+
+  <p>Pour Jacob, ces sept années passèrent comme quelques jours, tant il aimait Rachel.</p>
+
+  <p class="reference">Genèse 29:15-20</p>
+
+</section>
+
+<section>
+
+  <h2>4. Une tromperie inattendue</h2>
+
+  <div class="story-card">
+
+    <p>Lorsque les sept années furent terminées, Jacob demanda à Laban de lui donner Rachel pour épouse.</p>
+
+    <p>Laban organisa un mariage. Mais il trompa Jacob : au lieu de lui donner Rachel, il lui donna Léa, sa fille aînée.</p>
+
+    <p>Le lendemain, Jacob découvrit la tromperie et demanda des explications à Laban.</p>
+
+    <p>Laban lui expliqua que, dans leur région, on ne mariait pas la fille cadette avant l'aînée.</p>
+
+  </div>
+
+  <p>Jacob avait lui-même trompé son père et son frère autrefois. Maintenant, il faisait l'expérience d'une tromperie douloureuse à son tour.</p>
+
+  <p class="reference">Genèse 29:21-26</p>
+
+</section>
+
+<section>
+
+  <h2>5. Sept autres années de travail</h2>
+
+  <div class="story-card">
+
+    <p>Laban proposa à Jacob de terminer la semaine de mariage avec Léa, puis de lui donner Rachel également, à condition que Jacob travaille encore sept années.</p>
+
+    <p>Jacob accepta. Après cette semaine, il épousa aussi Rachel.</p>
+
+    <p>Il travailla ensuite sept années supplémentaires pour Laban.</p>
+
+  </div>
+
+  <p>Jacob aimait Rachel particulièrement, mais cette situation familiale allait devenir difficile. Le récit biblique raconte les tensions et les souffrances qui apparurent dans cette famille.</p>
+
+  <p class="reference">Genèse 29:27-30</p>
+
+</section>
+
+<section>
+
+  <h2>Les leçons de cette histoire</h2>
+
+  <div class="lesson">
+
+    <h3>💛 1. La patience demande du courage</h3>
+
+    <p>Jacob a travaillé pendant de nombreuses années pour atteindre son objectif. Cette histoire nous invite à ne pas abandonner trop vite lorsque quelque chose demande du temps.</p>
+
+  </div>
+
+  <div class="lesson">
+
+    <h3>🤝 2. La vérité est importante</h3>
+
+    <p>Laban a trompé Jacob et cela a provoqué de la souffrance. La confiance se construit avec la sincérité et l'honnêteté.</p>
+
+  </div>
+
+  <div class="lesson">
+
+    <h3>🌱 3. Nos actes ont des conséquences</h3>
+
+    <p>Jacob avait autrefois trompé son père. À présent, il découvrait lui-même la douleur d'être trompé. Nous devons réfléchir à la manière dont nos choix affectent les autres.</p>
+
+  </div>
+
+  <div class="lesson">
+
+    <h3>❤️ 4. Chaque personne mérite le respect</h3>
+
+    <p>Léa et Rachel ont toutes les deux vécu une situation familiale difficile. Cette histoire nous rappelle qu'il ne faut pas comparer les personnes ni leur faire sentir qu'elles ont moins de valeur.</p>
+
+  </div>
+
+  <div class="lesson">
+
+    <h3>🙏 5. Continuer à avancer malgré les difficultés</h3>
+
+    <p>Le chemin de Jacob n'a pas été simple. Les difficultés peuvent nous apprendre à grandir, à réfléchir et à rechercher la sagesse.</p>
+
+  </div>
+
+</section>
+
+<section>
+
+  <h2>À toi de jouer !</h2>
+
+  <p>Réponds aux cinq questions pour vérifier ce que tu as retenu.</p>
+
+  <form id="quiz">
+
+    <div class="question">
+
+      <p><strong>1. Où Jacob rencontra-t-il Rachel ?</strong></p>
+
+      <label><input type="radio" name="q1" value="a"> Dans un palais</label>
+
+      <label><input type="radio" name="q1" value="b"> Près d'un puits</label>
+
+      <label><input type="radio" name="q1" value="c"> Dans une ville portuaire</label>
+
+    </div>
+
+    <div class="question">
+
+      <p><strong>2. Comment s'appelait le père de Rachel ?</strong></p>
+
+      <label><input type="radio" name="q2" value="a"> Laban</label>
+
+      <label><input type="radio" name="q2" value="b"> Isaac</label>
+
+      <label><input type="radio" name="q2" value="c"> Abraham</label>
+
+    </div>
+
+    <div class="question">
+
+      <p><strong>3. Combien d'années Jacob proposa-t-il de travailler pour Rachel au départ ?</strong></p>
+
+      <label><input type="radio" name="q3" value="a"> Trois années</label>
+
+      <label><input type="radio" name="q3" value="b"> Dix années</label>
+
+      <label><input type="radio" name="q3" value="c"> Sept années</label>
+
+    </div>
+
+    <div class="question">
+
+      <p><strong>4. Qui Laban donna-t-il d'abord à Jacob à la place de Rachel ?</strong></p>
+
+      <label><input type="radio" name="q4" value="a"> Sa servante</label>
+
+      <label><input type="radio" name="q4" value="b"> Léa</label>
+
+      <label><input type="radio" name="q4" value="c"> Une autre bergère</label>
+
+    </div>
+
+    <div class="question">
+
+      <p><strong>5. Quelle leçon pouvons-nous retenir ?</strong></p>
+
+      <label><input type="radio" name="q5" value="a"> La patience et l'honnêteté sont importantes</label>
+
+      <label><input type="radio" name="q5" value="b"> Il faut tromper les autres</label>
+
+      <label><input type="radio" name="q5" value="c"> Il ne faut jamais faire confiance à personne</label>
+
+    </div>
+
+    <button type="submit">Vérifier mes réponses</button>
+
+    <button type="button" onclick="restartQuiz()">Recommencer</button>
+
+  </form>
+
+  <p id="quiz-result" role="status" aria-live="polite"></p>
+
+</section>
+
+<section>
+
+  <h2>Un moment pour réfléchir</h2>
+
+  <p>Prends quelques instants pour réfléchir :</p>
+
+  <ul>
+
+    <li>Pourquoi faut-il être honnête avec les autres ?</li>
+
+    <li>As-tu déjà dû attendre longtemps pour quelque chose d'important ?</li>
+
+    <li>Comment peux-tu montrer du respect à une personne qui se sent mise de côté ?</li>
+
+  </ul>
+
+  <label for="reflection"><strong>Écris tes pensées ici :</strong></label>
+
+  <textarea id="reflection" placeholder="Je réfléchis à cette histoire..."></textarea>
+
+  <p><small>Ton texte reste dans cette page et ne sera pas envoyé automatiquement.</small></p>
+
+</section>
+
+<section>
+
+  <h2>Une prière</h2>
+
+  <div class="story-card">
+
+    <p>Seigneur,</p>
+
+    <p>Merci pour cette histoire de Jacob, Rachel et Léa.</p>
+
+    <p>Apprends-moi à être patient lorsque les choses prennent du temps.</p>
+
+    <p>Aide-moi à toujours dire la vérité, à respecter les autres et à ne pas blesser les personnes qui m'entourent.</p>
+
+    <p>Donne-moi un cœur rempli de bonté, de sagesse et de patience.</p>
+
+    <p>Amen.</p>
+
+  </div>
+
+</section>
+
+<p class="reference">Lecture biblique : Genèse 29</p>
+
+<nav class="navigation" aria-label="Navigation">
+
+  <a href="personnages.html">Retour aux personnages</a>
+
+  <a href="univers.html">Retour à l'univers</a>
+
+</nav>
+
+</main>
+
+<script>
+
+const answers = {
+
+  q1: "b",
+
+  q2: "a",
+
+  q3: "c",
+
+  q4: "b",
+
+  q5: "a"
+
+};
+
+document.getElementById("quiz").addEventListener("submit", function(event) {
+
+  event.preventDefault();
+
+  let score = 0;
+
+  let unanswered = false;
+
+  for (const question in answers) {
+
+    const selected = document.querySelector(
+
+      'input[name="' + question + '"]:checked'
+
+    );
+
+    if (!selected) {
+
+      unanswered = true;
+
+    } else if (selected.value === answers[question]) {
+
+      score++;
+
+    }
+
+  }
+
+  const result = document.getElementById("quiz-result");
+
+  if (unanswered) {
+
+    result.textContent = "Réponds aux cinq questions avant de vérifier tes réponses.";
+
+    return;
+
+  }
+
+  result.textContent =
+
+    "Tu as obtenu " + score + " bonne(s) réponse(s) sur 5 ! " +
+
+    (score === 5
+
+      ? "Bravo, tu as tout compris ! 🌟"
+
+      : score >= 3
+
+      ? "Très bien ! Continue à apprendre ! 💛"
+
+      : "Continue tes efforts, tu peux recommencer ! 🌱");
+
+});
+
+function restartQuiz() {
+
+  document.getElementById("quiz").reset();
+
+  document.getElementById("quiz-result").textContent = "";
+
+}
+
+</script>
+
+</body>
+
+</html>
