@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Noé et l'arche - La Parole Vivante</title>
+
+<meta name="description" content="Découvre l'histoire de Noé, de l'arche et de l'alliance de Dieu.">
+
+<style>
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+
+  margin: 0;
+
+  padding: 25px 15px 40px;
+
+  font-family: Georgia, serif;
+
+  color: #493719;
+
+  background: linear-gradient(180deg, #fffdf6, #f7ebc9);
+
+  line-height: 1.7;
+
+}
+
+.skip-link {
+
+  position: absolute;
+
+  top: -100px;
+
+  left: 10px;
+
+  padding: 12px;
+
+  background: white;
+
+  z-index: 10;
+
+}
+
+.skip-link:focus { top: 10px; }
+
+header {
+
+  max-width: 850px;
+
+  margin: auto;
+
+  text-align: center;
+
+}
+
+h1 {
+
+  color: #bd872c;
+
+  font-size: clamp(2rem, 7vw, 3.2rem);
+
+  margin-bottom: 8px;
+
+}
+
+.subtitle { font-style: italic; font-size: 1.1rem; }
+
+.illustration {
+
+  width: 260px;
+
+  height: 260px;
+
+  max-width: 75vw;
+
+  border-radius: 50%;
+
+  border: 9px solid #d9a441;
+
+  background: #fff8e8;
+
+  margin: 20px auto;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  font-size: 105px;
+
+}
+
+main { max-width: 850px; margin: auto; }
+
+section {
+
+  background: #fffdfb;
+
+  border: 2px solid #e3ad43;
+
+  border-radius: 30px;
+
+  padding: 25px;
+
+  margin: 30px 0;
+
+  box-shadow: 0 5px 15px rgba(100,65,15,.08);
+
+}
+
+h2 {
+
+  text-align: center;
+
+  color: #b77d21;
+
+  font-size: 1.65rem;
+
+  margin-top: 0;
+
+}
+
+h3 { color: #a66e1d; }
+
+.story-card {
+
+  background: #fff8e8;
+
+  border-left: 5px solid #d9a441;
+
+  border-radius: 15px;
+
+  padding: 18px;
+
+  margin: 20px 0;
+
+}
+
+.reference {
+
+  text-align: center;
+
+  font-style: italic;
+
+  color: #93651f;
+
+  margin-top: 18px;
+
+}
+
+.lesson {
+
+  background: #fff8e8;
+
+  padding: 15px;
+
+  border-radius: 15px;
+
+  margin: 12px 0;
+
+}
+
+.question {
+
+  background: #fff8e8;
+
+  padding: 18px;
+
+  border-radius: 15px;
+
+  margin: 18px 0;
+
+}
+
+.question p { font-weight: bold; }
+
+.answer {
+
+  display: block;
+
+  width: 100%;
+
+  text-align: left;
+
+  padding: 13px;
+
+  margin: 9px 0;
+
+  border: 1px solid #d6ad62;
+
+  border-radius: 12px;
+
+  background: white;
+
+  color: #493719;
+
+  font-family: Georgia, serif;
+
+  font-size: 1rem;
+
+  cursor: pointer;
+
+}
+
+.answer:focus-visible, button:focus-visible, a:focus-visible {
+
+  outline: 3px solid #7048a8;
+
+  outline-offset: 3px;
+
+}
+
+.answer.correct { background: #e3f4df; border-color: #4d9844; }
+
+.answer.wrong { background: #fce6e3; border-color: #c65b50; }
+
+.answer:disabled { cursor: default; opacity: 1; }
+
+.feedback { min-height: 28px; font-weight: bold; margin-top: 10px; }
+
+.progress-container {
+
+  background: #ead9b5;
+
+  border-radius: 20px;
+
+  height: 14px;
+
+  overflow: hidden;
+
+  margin: 20px 0;
+
+}
+
+.progress {
+
+  width: 0%;
+
+  height: 100%;
+
+  background: #bd872c;
+
+  transition: width .3s ease;
+
+}
+
+.primary-button, .nav-button {
+
+  display: inline-block;
+
+  background: linear-gradient(135deg, #f8d27b, #d99b2e);
+
+  color: #493719;
+
+  border: 2px solid #bd872c;
+
+  border-radius: 30px;
+
+  padding: 13px 22px;
+
+  font-family: Georgia, serif;
+
+  font-size: 1rem;
+
+  font-weight: bold;
+
+  text-decoration: none;
+
+  cursor: pointer;
+
+  margin: 8px;
+
+}
+
+.primary-button { display: block; margin: 20px auto 0; }
+
+.prayer {
+
+  text-align: center;
+
+  font-style: italic;
+
+  font-size: 1.1rem;
+
+  background: #fff8e8;
+
+  padding: 25px;
+
+  border-radius: 20px;
+
+}
+
+.reflection {
+
+  background: #fff8e8;
+
+  border-radius: 18px;
+
+  padding: 20px;
+
+  text-align: center;
+
+}
+
+textarea {
+
+  width: 100%;
+
+  min-height: 110px;
+
+  border: 1px solid #d6ad62;
+
+  border-radius: 12px;
+
+  padding: 12px;
+
+  font-family: Georgia, serif;
+
+  font-size: 1rem;
+
+  background: white;
+
+  color: #493719;
+
+}
+
+.navigation { text-align: center; margin: 35px auto 10px; }
+
+footer {
+
+  text-align: center;
+
+  font-size: .9rem;
+
+  margin-top: 30px;
+
+  color: #84632e;
+
+}
+
+@media (max-width: 600px) {
+
+  body { padding: 20px 12px 30px; }
+
+  section { padding: 20px 16px; margin: 23px 0; }
+
+  .illustration { width: 230px; height: 230px; }
+
+  h2 { font-size: 1.4rem; }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  html { scroll-behavior: auto; }
+
+  .progress { transition: none; }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+<header>
+
+  <h1>Noé et l'arche</h1>
+
+  <p class="subtitle">Une histoire de foi, d'obéissance et d'espérance</p>
+
+  <div class="illustration" role="img" aria-label="Une arche avec des animaux et un arc-en-ciel">
+
+    <span aria-hidden="true">🛶🌈</span>
+
+  </div>
+
+  <p>Découvrons comment Noé a fait confiance à Dieu et comment Dieu a renouvelé son alliance avec la création.</p>
+
+</header>
+
+<main id="contenu">
+
+<section>
+
+  <h2>📖 L'histoire de Noé</h2>
+
+  <div class="story-card">
+
+    <h3>1. Un monde qui s'éloignait de Dieu</h3>
+
+    <p>Les hommes étaient devenus très mauvais et la violence remplissait la terre. Mais Noé était un homme juste et fidèle à Dieu parmi les gens de son époque.</p>
+
+    <p class="reference">Genèse 6:5-9</p>
+
+  </div>
+
+  <div class="story-card">
+
+    <h3>2. Dieu donne une mission à Noé</h3>
+
+    <p>Dieu demanda à Noé de construire une grande arche en bois. Il lui donna des instructions précises pour préparer un refuge pour sa famille et les animaux.</p>
+
+    <p>Noé fit tout ce que Dieu lui avait commandé.</p>
+
+    <p class="reference">Genèse 6:13-22</p>
+
+  </div>
+
+  <div class="story-card">
+
+    <h3>3. Les animaux entrent dans l'arche</h3>
+
+    <p>Noé entra dans l'arche avec sa femme, ses fils, leurs femmes et les animaux selon les instructions de Dieu. Puis Dieu ferma la porte de l'arche.</p>
+
+    <p class="reference">Genèse 7:1-16</p>
+
+  </div>
+
+  <div class="story-card">
+
+    <h3>4. Le déluge</h3>
+
+    <p>La pluie tomba sur la terre pendant quarante jours et quarante nuits. Les eaux montèrent et recouvrirent la terre. Noé, sa famille et les animaux étaient protégés dans l'arche.</p>
+
+    <p class="reference">Genèse 7:17-24</p>
+
+  </div>
+
+  <div class="story-card">
+
+    <h3>5. Les eaux diminuent</h3>
+
+    <p>Dieu se souvint de Noé. Les eaux commencèrent à diminuer. Noé envoya un corbeau, puis une colombe, pour savoir si la terre était redevenue habitable.</p>
+
+    <p>La colombe revint avec une feuille d'olivier dans son bec. Noé comprit que les eaux avaient baissé.</p>
+
+    <p class="reference">Genèse 8:1-12</p>
+
+  </div>
+
+  <div class="story-card">
+
+    <h3>6. Une nouvelle vie</h3>
+
+    <p>Lorsque la terre fut sèche, Dieu demanda à Noé de sortir de l'arche avec sa famille et tous les animaux. Noé construisit un autel et offrit un sacrifice à Dieu.</p>
+
+    <p class="reference">Genèse 8:13-22</p>
+
+  </div>
+
+  <div class="story-card">
+
+    <h3>7. L'arc-en-ciel, signe de l'alliance</h3>
+
+    <p>Dieu établit une alliance avec Noé, sa famille et tous les êtres vivants. Il plaça l'arc-en-ciel dans les nuées comme signe de cette alliance : il ne détruirait plus toute chair par les eaux d'un déluge.</p>
+
+    <p class="reference">Genèse 9:8-17</p>
+
+  </div>
+
+</section>
+
+<section>
+
+  <h2>✨ Les leçons bibliques</h2>
+
+  <div class="lesson">
+
+    <strong>🙏 1. Faire confiance à Dieu</strong>
+
+    <p>Noé a fait confiance à Dieu, même lorsque sa mission semblait difficile.</p>
+
+  </div>
+
+  <div class="lesson">
+
+    <strong>❤️ 2. Obéir avec fidélité</strong>
+
+    <p>Noé a suivi les instructions de Dieu avec patience et persévérance.</p>
+
+  </div>
+
+  <div class="lesson">
+
+    <strong>🌍 3. Respecter la création</strong>
+
+    <p>Les animaux et la nature font partie de la création de Dieu. Nous devons en prendre soin.</p>
+
+  </div>
+
+  <div class="lesson">
+
+    <strong>🌈 4. Se souvenir de l'alliance</strong>
+
+    <p>L'arc-en-ciel nous rappelle l'alliance que Dieu a établie avec toute la création.</p>
+
+  </div>
+
+  <div class="lesson">
+
+    <strong>🌱 5. Garder l'espérance</strong>
+
+    <p>Après la pluie et le déluge, une nouvelle vie a commencé. L'histoire de Noé nous invite à garder confiance en Dieu.</p>
+
+  </div>
+
+</section>
+
+<section>
+
+  <h2>💭 Réfléchissons ensemble</h2>
+
+  <div class="reflection">
+
+    <p><strong>Qu'est-ce que l'histoire de Noé nous apprend sur la confiance en Dieu ?</strong></p>
+
+    <p>Comment pouvons-nous prendre soin des animaux et de la nature aujourd'hui ?</p>
+
+    <p>Que représente l'arc-en-ciel dans cette histoire ?</p>
+
+    <label for="reflectionText">Écris ici ta réflexion :</label>
+
+    <textarea id="reflectionText" placeholder="Ma réflexion..."></textarea>
+
+  </div>
+
+</section>
+
+<section>
+
+  <h2>🧠 Questionnaire biblique</h2>
+
+  <p style="text-align:center;">Teste tes connaissances sur Noé et l'arche !</p>
+
+  <div class="progress-container" role="progressbar"
+
+       aria-label="Progression du questionnaire"
+
+       aria-valuemin="0" aria-valuemax="5" aria-valuenow="0"
+
+       id="progressBar">
+
+    <div class="progress" id="progress"></div>
+
+  </div>
+
+  <p id="scoreText" aria-live="polite" style="text-align:center;">Question 1 sur 5</p>
+
+  <div id="quiz">
+
+    <div class="question" data-answer="1">
+
+      <p>1. Qui a construit l'arche ?</p>
+
+      <button class="answer" data-index="0">Abraham</button>
+
+      <button class="answer" data-index="1">Noé</button>
+
+      <button class="answer" data-index="2">Moïse</button>
+
+      <div class="feedback" aria-live="polite"></div>
+
+    </div>
+
+    <div class="question" data-answer="2" hidden>
+
+      <p>2. Pendant combien de jours et de nuits la pluie est-elle tombée ?</p>
+
+      <button class="answer" data-index="0">Sept jours</button>
+
+      <button class="answer" data-index="1">Cent jours</button>
+
+      <button class="answer" data-index="2">Quarante jours et quarante nuits</button>
+
+      <div class="feedback" aria-live="polite"></div>
+
+    </div>
+
+    <div class="question" data-answer="0" hidden>
+
+      <p>3. Quel oiseau est revenu avec une feuille d'olivier ?</p>
+
+      <button class="answer" data-index="0">La colombe</button>
+
+      <button class="answer" data-index="1">L'aigle</button>
+
+      <button class="answer" data-index="2">Le corbeau</button>
+
+      <div class="feedback" aria-live="polite"></div>
+
+    </div>
+
+    <div class="question" data-answer="1" hidden>
+
+      <p>4. Quel signe Dieu a-t-il placé dans les nuées ?</p>
+
+      <button class="answer" data-index="0">Une étoile</button>
+
+      <button class="answer" data-index="1">Un arc-en-ciel</button>
+
+      <button class="answer" data-index="2">Une montagne</button>
+
+      <div class="feedback" aria-live="polite"></div>
+
+    </div>
+
+    <div class="question" data-answer="2" hidden>
+
+      <p>5. Quelle grande leçon retenons-nous de Noé ?</p>
+
+      <button class="answer" data-index="0">Ne jamais écouter personne</button>
+
+      <button class="answer" data-index="1">Abandonner lorsque c'est difficile</button>
+
+      <button class="answer" data-index="2">Faire confiance à Dieu et lui obéir</button>
+
+      <div class="feedback" aria-live="polite"></div>
+
+    </div>
+
+  </div>
+
+  <button class="primary-button" id="nextButton" disabled>Question suivante →</button>
+
+  <div id="result" aria-live="polite" hidden style="text-align:center;">
+
+    <h3>🌟 Bravo pour ta participation !</h3>
+
+    <p id="finalScore"></p>
+
+    <button class="primary-button" id="restartButton">Recommencer le questionnaire</button>
+
+  </div>
+
+</section>
+
+<section>
+
+  <h2>🙏 Notre prière</h2>
+
+  <div class="prayer">
+
+    Seigneur Dieu,<br><br>
+
+    Merci pour l'histoire de Noé et pour ta Parole.<br><br>
+
+    Apprends-nous à te faire confiance, à écouter tes enseignements et à rester fidèles même lorsque les choses sont difficiles.<br><br>
+
+    Aide-nous à protéger la nature, les animaux et toute ta création.<br><br>
+
+    Merci pour ton alliance et pour l'espérance que tu nous donnes.<br><br>
+
+    Amen.
+
+  </div>
+
+</section>
+
+<div class="navigation">
+
+  <a class="nav-button" href="cain-abel.html">← Retour à Caïn et Abel</a>
+
+  <a class="nav-button" href="univers.html">⌂ Retour à l'univers</a>
+
+</div>
+
+</main>
+
+<footer>
+
+  <p>La Parole Vivante</p>
+
+  <p>Grandir dans la foi, découvrir la Bible et avancer avec Dieu.</p>
+
+</footer>
+
+<script>
+
+const questions = Array.from(document.querySelectorAll(".question"));
+
+const nextButton = document.getElementById("nextButton");
+
+const progress = document.getElementById("progress");
+
+const progressBar = document.getElementById("progressBar");
+
+const scoreText = document.getElementById("scoreText");
+
+const result = document.getElementById("result");
+
+const finalScore = document.getElementById("finalScore");
+
+const restartButton = document.getElementById("restartButton");
+
+let currentQuestion = 0;
+
+let score = 0;
+
+let answered = false;
+
+function updateProgress() {
+
+  progress.style.width = (currentQuestion / questions.length * 100) + "%";
+
+  progressBar.setAttribute("aria-valuenow", currentQuestion);
+
+  scoreText.textContent = "Question " + (currentQuestion + 1) +
+
+    " sur " + questions.length;
+
+}
+
+function showQuestion(index) {
+
+  questions.forEach((question, i) => {
+
+    question.hidden = i !== index;
+
+  });
+
+  answered = false;
+
+  nextButton.disabled = true;
+
+  nextButton.textContent = index === questions.length - 1
+
+    ? "Voir mon résultat"
+
+    : "Question suivante →";
+
+  updateProgress();
+
+}
+
+questions.forEach((question) => {
+
+  const buttons = question.querySelectorAll(".answer");
+
+  const correctAnswer = Number(question.dataset.answer);
+
+  const feedback = question.querySelector(".feedback");
+
+  buttons.forEach((button) => {
+
+    button.addEventListener("click", () => {
+
+      if (answered) return;
+
+      answered = true;
+
+      const selected = Number(button.dataset.index);
+
+      if (selected === correctAnswer) {
+
+        score++;
+
+        button.classList.add("correct");
+
+        feedback.textContent = "Bravo ! Bonne réponse. 🌟";
+
+      } else {
+
+        button.classList.add("wrong");
+
+        buttons[correctAnswer].classList.add("correct");
+
+        feedback.textContent = "Ce n'est pas la bonne réponse. Continue !";
+
+      }
+
+      buttons.forEach((b) => b.disabled = true);
+
+      nextButton.disabled = false;
+
+    });
+
+  });
+
+});
+
+nextButton.addEventListener("click", () => {
+
+  if (!answered) return;
+
+  currentQuestion++;
+
+  if (currentQuestion < questions.length) {
+
+    showQuestion(currentQuestion);
+
+  } else {
+
+    questions.forEach((question) => question.hidden = true);
+
+    nextButton.hidden = true;
+
+    progress.style.width = "100%";
+
+    progressBar.setAttribute("aria-valuenow", questions.length);
+
+    scoreText.textContent = "Questionnaire terminé !";
+
+    result.hidden = false;
+
+    finalScore.textContent = "Tu as obtenu " + score +
+
+      " bonne(s) réponse(s) sur " + questions.length +
+
+      ". Continue à découvrir la Parole de Dieu !";
+
+  }
+
+});
+
+restartButton.addEventListener("click", () => {
+
+  currentQuestion = 0;
+
+  score = 0;
+
+  questions.forEach((question) => {
+
+    question.querySelectorAll(".answer").forEach((button) => {
+
+      button.disabled = false;
+
+      button.classList.remove("correct", "wrong");
+
+    });
+
+    question.querySelector(".feedback").textContent = "";
+
+  });
+
+  result.hidden = true;
+
+  nextButton.hidden = false;
+
+  showQuestion(0);
+
+});
+
+showQuestion(0);
+
+</script>
+
+</body>
+
+</html>
