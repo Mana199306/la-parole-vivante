@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Découvre l'histoire des douze espions, Josué et Caleb, dans le livre des Nombres.">
+
+  <title>Les douze espions - La Parole Vivante</title>
+
+  <style>
+
+    * {
+
+      box-sizing: border-box;
+
+    }
+
+    html {
+
+      scroll-behavior: smooth;
+
+    }
+
+    body {
+
+      margin: 0;
+
+      padding: 25px 15px 40px;
+
+      min-height: 100vh;
+
+      background: linear-gradient(180deg, #fffdf6, #f7ebc9);
+
+      color: #493719;
+
+      font-family: Georgia, serif;
+
+      line-height: 1.7;
+
+    }
+
+    a:focus-visible,
+
+    button:focus-visible,
+
+    textarea:focus-visible {
+
+      outline: 3px solid #8b5e16;
+
+      outline-offset: 4px;
+
+    }
+
+    .skip-link {
+
+      position: absolute;
+
+      left: -9999px;
+
+      top: 10px;
+
+      background: white;
+
+      padding: 12px;
+
+      z-index: 10;
+
+    }
+
+    .skip-link:focus {
+
+      left: 10px;
+
+    }
+
+    header {
+
+      max-width: 850px;
+
+      margin: auto;
+
+      text-align: center;
+
+    }
+
+    h1 {
+
+      color: #bd872c;
+
+      font-size: clamp(2rem, 6vw, 3rem);
+
+      line-height: 1.2;
+
+    }
+
+    h2 {
+
+      color: #a87320;
+
+      margin-top: 0;
+
+    }
+
+    .reference {
+
+      font-style: italic;
+
+      color: #80602c;
+
+    }
+
+    .illustration {
+
+      max-width: 850px;
+
+      margin: 25px auto;
+
+      padding: 35px 20px;
+
+      border: 9px solid #e3ad43;
+
+      border-radius: 30px;
+
+      background: linear-gradient(145deg, #fff8e9, #f5dfae);
+
+      text-align: center;
+
+    }
+
+    .illustration .symbol {
+
+      font-size: clamp(4rem, 15vw, 7rem);
+
+      line-height: 1.4;
+
+    }
+
+    main {
+
+      max-width: 850px;
+
+      margin: auto;
+
+    }
+
+    section {
+
+      background: #fffdfb;
+
+      border: 2px solid #e3ad43;
+
+      border-radius: 30px;
+
+      padding: 25px;
+
+      margin: 30px 0;
+
+    }
+
+    .story-card,
+
+    .lesson {
+
+      background: #fff6e3;
+
+      border-radius: 18px;
+
+      padding: 18px;
+
+      margin: 18px 0;
+
+    }
+
+    .lesson {
+
+      background: #fff8e9;
+
+      border-left: 5px solid #d6a13e;
+
+    }
+
+    .question {
+
+      background: #fff8e9;
+
+      border-radius: 16px;
+
+      padding: 18px;
+
+      margin: 18px 0;
+
+    }
+
+    button {
+
+      border: none;
+
+      border-radius: 25px;
+
+      padding: 13px 22px;
+
+      margin: 8px 5px;
+
+      background: #bd872c;
+
+      color: white;
+
+      font-family: Georgia, serif;
+
+      font-size: 1rem;
+
+      cursor: pointer;
+
+    }
+
+    button:hover {
+
+      background: #95651c;
+
+    }
+
+    .answer-button {
+
+      display: block;
+
+      width: 100%;
+
+      text-align: left;
+
+      background: #f4e5c5;
+
+      color: #493719;
+
+      border: 1px solid #d8b66f;
+
+      border-radius: 14px;
+
+      margin: 10px 0;
+
+    }
+
+    .answer-button:hover {
+
+      background: #ead5a6;
+
+    }
+
+    .answer-button:disabled {
+
+      opacity: 1;
+
+      cursor: default;
+
+    }
+
+    .feedback {
+
+      min-height: 28px;
+
+      font-weight: bold;
+
+      margin-top: 12px;
+
+    }
+
+    .progress {
+
+      font-weight: bold;
+
+      color: #8b641f;
+
+    }
+
+    textarea {
+
+      width: 100%;
+
+      min-height: 120px;
+
+      padding: 14px;
+
+      border: 2px solid #d8b66f;
+
+      border-radius: 15px;
+
+      font-family: Georgia, serif;
+
+      font-size: 1rem;
+
+      color: #493719;
+
+      background: #fffefa;
+
+      resize: vertical;
+
+    }
+
+    .prayer {
+
+      background: #fff6e3;
+
+      border-radius: 20px;
+
+      padding: 22px;
+
+      font-style: italic;
+
+    }
+
+    .navigation {
+
+      text-align: center;
+
+      margin-top: 35px;
+
+    }
+
+    .navigation a {
+
+      display: inline-block;
+
+      background: #bd872c;
+
+      color: white;
+
+      text-decoration: none;
+
+      padding: 13px 20px;
+
+      margin: 8px;
+
+      border-radius: 25px;
+
+    }
+
+    .navigation a:hover {
+
+      background: #95651c;
+
+    }
+
+    footer {
+
+      text-align: center;
+
+      margin-top: 35px;
+
+      color: #80602c;
+
+      font-size: 0.9rem;
+
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      html {
+
+        scroll-behavior: auto;
+
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <header>
+
+    <h1>Les douze espions</h1>
+
+    <p class="reference">Entre peur et confiance</p>
+
+    <p>📖 Nombres 13–14</p>
+
+  </header>
+
+  <div class="illustration" role="img" aria-label="Illustration symbolique : une grappe de raisin, représentant le pays promis, et deux explorateurs">
+
+    <div class="symbol" aria-hidden="true">🍇 🏞️</div>
+
+    <h2>Un pays rempli de promesses</h2>
+
+    <p>Dieu avait promis à son peuple de le conduire vers un beau pays.</p>
+
+  </div>
+
+  <main id="contenu">
+
+    <section>
+
+      <h2>1. Une mission importante</h2>
+
+      <p>Après avoir quitté l'Égypte et traversé le désert, le peuple d'Israël arrive près du pays que Dieu lui a promis.</p>
+
+      <p>Dieu demande à Moïse d'envoyer des hommes explorer ce pays. Douze hommes sont choisis, un représentant de chaque tribu d'Israël.</p>
+
+      <p>Parmi eux se trouvent Josué et Caleb.</p>
+
+      <div class="story-card">
+
+        <p><strong>Leur mission :</strong> observer le pays, découvrir comment il est, regarder ses villes, ses habitants et rapporter ce qu'ils auront vu.</p>
+
+      </div>
+
+    </section>
+
+    <section>
+
+      <h2>2. La découverte du pays</h2>
+
+      <p>Les douze hommes partent explorer le pays pendant quarante jours.</p>
+
+      <p>Ils découvrent des terres fertiles, des récoltes magnifiques et des fruits impressionnants. Ils rapportent notamment une énorme grappe de raisin portée à deux au moyen d'une perche, ainsi que des grenades et des figues.</p>
+
+      <p>À leur retour, ils racontent à Moïse et au peuple tout ce qu'ils ont découvert.</p>
+
+      <div class="story-card">
+
+        <p>Ils reconnaissent que le pays est riche et fertile. Mais ils parlent aussi des villes fortifiées et des habitants puissants qu'ils ont rencontrés.</p>
+
+      </div>
+
+    </section>
+
+    <section>
+
+      <h2>3. Deux regards différents</h2>
+
+      <p>Les douze explorateurs ont vu le même pays, mais ils ne réagissent pas tous de la même manière.</p>
+
+      <div class="story-card">
+
+        <h3>Les dix explorateurs</h3>
+
+        <p>Dix hommes sont effrayés par la puissance des habitants et la grandeur des villes. Ils pensent qu'Israël ne pourra pas prendre possession du pays.</p>
+
+      </div>
+
+      <div class="story-card">
+
+        <h3>Josué et Caleb</h3>
+
+        <p>Josué et Caleb ne nient pas les difficultés. Ils savent que le défi est grand, mais ils encouragent le peuple à faire confiance à Dieu.</p>
+
+        <p>Caleb demande au peuple de monter et de prendre possession du pays, car ils peuvent le faire avec l'aide de Dieu.</p>
+
+      </div>
+
+      <p>Josué et Caleb rappellent que Dieu ne les a pas abandonnés et qu'il peut les accompagner dans cette mission.</p>
+
+    </section>
+
+    <section>
+
+      <h2>4. Le peuple se laisse gagner par la peur</h2>
+
+      <p>Malheureusement, beaucoup d'Israélites écoutent les paroles décourageantes des dix explorateurs.</p>
+
+      <p>Ils ont peur, se plaignent et regrettent même d'avoir quitté l'Égypte. Ils refusent de faire confiance à Dieu.</p>
+
+      <p>Josué et Caleb essaient encore de les encourager. Ils leur rappellent que le pays est bon et que Dieu est avec eux.</p>
+
+      <p>Mais le peuple ne veut pas les écouter.</p>
+
+      <div class="lesson">
+
+        <strong>Une leçon importante :</strong>
+
+        <p>La peur peut nous empêcher de voir les possibilités et de faire confiance. Cela ne signifie pas que nous ne devons jamais avoir peur. Cela signifie que nous pouvons demander à Dieu de nous aider à avancer malgré nos inquiétudes.</p>
+
+      </div>
+
+    </section>
+
+    <section>
+
+      <h2>5. Dieu répond à la désobéissance du peuple</h2>
+
+      <p>Dieu voit le manque de confiance du peuple. Moïse prie et demande à Dieu de pardonner aux Israélites.</p>
+
+      <p>Dieu pardonne, mais annonce aussi que cette génération, qui a refusé de lui faire confiance, ne connaîtra pas l'entrée dans le pays promis. Le peuple devra poursuivre son chemin dans le désert.</p>
+
+      <p>Josué et Caleb, qui ont gardé leur confiance en Dieu, recevront plus tard la possibilité d'entrer dans le pays.</p>
+
+      <p>Cette histoire nous rappelle que nos choix ont des conséquences et que la confiance en Dieu peut nous aider à rester fidèles même lorsque les difficultés semblent grandes.</p>
+
+    </section>
+
+    <section>
+
+      <h2>6. Ce que nous pouvons retenir</h2>
+
+      <div class="lesson">
+
+        <strong>Le courage :</strong>
+
+        <p>Être courageux ne veut pas dire ne jamais avoir peur. C'est aussi avancer avec confiance malgré ses inquiétudes.</p>
+
+      </div>
+
+      <div class="lesson">
+
+        <strong>La confiance :</strong>
+
+        <p>Josué et Caleb ont choisi de se souvenir des promesses de Dieu plutôt que de se laisser dominer par la peur.</p>
+
+      </div>
+
+      <div class="lesson">
+
+        <strong>La fidélité :</strong>
+
+        <p>Nous pouvons choisir de rester fidèles à ce qui est juste, même lorsque les autres pensent différemment.</p>
+
+      </div>
+
+      <div class="lesson">
+
+        <strong>L'espérance :</strong>
+
+        <p>Une difficulté ne signifie pas que tout est perdu. Nous pouvons chercher de l'aide et avancer étape par étape.</p>
+
+      </div>
+
+    </section>
+
+    <section>
+
+      <h2>7. Questions pour réfléchir</h2>
+
+      <p>Prends un moment pour réfléchir :</p>
+
+      <ul>
+
+        <li>Pourquoi les douze hommes ont-ils été envoyés explorer le pays ?</li>
+
+        <li>Qu'est-ce qui a fait peur aux dix explorateurs ?</li>
+
+        <li>Pourquoi Josué et Caleb avaient-ils un regard différent ?</li>
+
+        <li>Que peux-tu faire lorsque tu as peur devant une difficulté ?</li>
+
+      </ul>
+
+    </section>
+
+    <section>
+
+      <h2>8. Petit quiz</h2>
+
+      <p>Vérifie ce que tu as retenu de cette histoire !</p>
+
+      <p class="progress" id="progress" aria-live="polite">Question 1 sur 5</p>
+
+      <div id="quiz">
+
+        <div class="question">
+
+          <h3 id="question-text">Combien d'hommes Moïse a-t-il envoyés explorer le pays ?</h3>
+
+          <div id="answers">
+
+            <button class="answer-button" type="button" onclick="answer(0)">A. Six</button>
+
+            <button class="answer-button" type="button" onclick="answer(1)">B. Douze</button>
+
+            <button class="answer-button" type="button" onclick="answer(2)">C. Vingt</button>
+
+          </div>
+
+          <p class="feedback" id="feedback" aria-live="polite"></p>
+
+        </div>
+
+      </div>
+
+      <button id="next-button" type="button" onclick="nextQuestion()" hidden>Question suivante</button>
+
+      <p id="result" aria-live="polite"></p>
+
+      <button id="restart-button" type="button" onclick="restartQuiz()" hidden>Recommencer le quiz</button>
+
+    </section>
+
+    <section>
+
+      <h2>9. Mon moment de réflexion</h2>
+
+      <p>Y a-t-il une situation dans laquelle tu as peur ou tu manques de confiance ? Tu peux écrire ici ce que tu aimerais confier à Dieu.</p>
+
+      <label for="reflection"><strong>Mon petit moment personnel :</strong></label>
+
+      <textarea id="reflection" placeholder="J'aimerais confier à Dieu..."></textarea>
+
+      <p><small>Ton texte reste dans cette page pendant que tu l'utilises. Il n'est pas envoyé.</small></p>
+
+    </section>
+
+    <section>
+
+      <h2>10. Une prière</h2>
+
+      <div class="prayer">
+
+        <p>Seigneur,</p>
+
+        <p>Quand j'ai peur ou que les difficultés me semblent trop grandes, aide-moi à ne pas perdre courage.</p>
+
+        <p>Apprends-moi à te faire confiance, comme Josué et Caleb. Donne-moi la sagesse de faire les bons choix et la force d'avancer pas à pas.</p>
+
+        <p>Aide-moi à garder l'espérance et à ne pas me laisser décourager.</p>
+
+        <p>Amen. 🙏</p>
+
+      </div>
+
+    </section>
+
+    <div class="navigation">
+
+      <a href="personnages.html">Retour aux personnages</a>
+
+      <a href="univers.html">Retour à l'univers</a>
+
+    </div>
+
+  </main>
+
+  <footer>
+
+    <p>La Parole Vivante — Grandir dans la foi, apprendre et partager.</p>
+
+  </footer>
+
+  <script>
+
+    const questions = [
+
+      {
+
+        question: "Combien d'hommes Moïse a-t-il envoyés explorer le pays ?",
+
+        answers: ["Six", "Douze", "Vingt"],
+
+        correct: 1,
+
+        explanation: "Exact ! Douze hommes, un représentant de chaque tribu."
+
+      },
+
+      {
+
+        question: "Combien de jours les explorateurs ont-ils passé à parcourir le pays ?",
+
+        answers: ["Quarante jours", "Dix jours", "Sept jours"],
+
+        correct: 0,
+
+        explanation: "Bravo ! Ils ont exploré le pays pendant quarante jours."
+
+      },
+
+      {
+
+        question: "Quels sont les deux hommes qui ont encouragé le peuple à faire confiance à Dieu ?",
+
+        answers: ["Aaron et Moïse", "Josué et Caleb", "Jacob et Joseph"],
+
+        correct: 1,
+
+        explanation: "Oui ! Josué et Caleb ont gardé confiance en Dieu."
+
+      },
+
+      {
+
+        question: "Qu'ont rapporté les explorateurs pour montrer la richesse du pays ?",
+
+        answers: ["Une énorme grappe de raisin", "Des poissons", "Des pièces d'or"],
+
+        correct: 0,
+
+        explanation: "Exact ! Ils ont rapporté une énorme grappe de raisin, ainsi que des figues et des grenades."
+
+      },
+
+      {
+
+        question: "Quelle leçon Josué et Caleb nous enseignent-ils ?",
+
+        answers: [
+
+          "Ne jamais écouter personne",
+
+          "Faire confiance à Dieu même devant les difficultés",
+
+          "Ne jamais avoir peur"
+
+        ],
+
+        correct: 1,
+
+        explanation: "Très bien ! La confiance ne signifie pas ne jamais avoir peur, mais choisir de s'appuyer sur Dieu."
+
+      }
+
+    ];
+
+    let currentQuestion = 0;
+
+    let score = 0;
+
+    let answered = false;
+
+    function showQuestion() {
+
+      answered = false;
+
+      const q = questions[currentQuestion];
+
+      document.getElementById("progress").textContent =
+
+        "Question " + (currentQuestion + 1) + " sur " + questions.length;
+
+      document.getElementById("question-text").textContent = q.question;
+
+      document.getElementById("feedback").textContent = "";
+
+      document.getElementById("next-button").hidden = true;
+
+      const answers = document.getElementById("answers");
+
+      answers.innerHTML = "";
+
+      q.answers.forEach((answerText, index) => {
+
+        const button = document.createElement("button");
+
+        button.type = "button";
+
+        button.className = "answer-button";
+
+        button.textContent = String.fromCharCode(65 + index) + ". " + answerText;
+
+        button.addEventListener("click", () => answer(index));
+
+        answers.appendChild(button);
+
+      });
+
+    }
+
+    function answer(selected) {
+
+      if (answered) return;
+
+      answered = true;
+
+      const q = questions[currentQuestion];
+
+      const buttons = document.querySelectorAll(".answer-button");
+
+      const feedback = document.getElementById("feedback");
+
+      buttons.forEach(button => button.disabled = true);
+
+      if (selected === q.correct) {
+
+        score++;
+
+        feedback.textContent = "Bravo ! " + q.explanation;
+
+      } else {
+
+        feedback.textContent =
+
+          "Ce n'est pas la bonne réponse. " + q.explanation;
+
+      }
+
+      document.getElementById("next-button").hidden = false;
+
+      if (currentQuestion === questions.length - 1) {
+
+        document.getElementById("next-button").textContent = "Voir mon résultat";
+
+      }
+
+    }
+
+    function nextQuestion() {
+
+      if (!answered) return;
+
+      if (currentQuestion < questions.length - 1) {
+
+        currentQuestion++;
+
+        showQuestion();
+
+      } else {
+
+        document.getElementById("quiz").hidden = true;
+
+        document.getElementById("next-button").hidden = true;
+
+        document.getElementById("progress").textContent = "Quiz terminé !";
+
+        document.getElementById("result").textContent =
+
+          "Tu as obtenu " + score + " bonne(s) réponse(s) sur " +
+
+          questions.length + ". Continue à apprendre et à grandir !";
+
+        document.getElementById("restart-button").hidden = false;
+
+      }
+
+    }
+
+    function restartQuiz() {
+
+      currentQuestion = 0;
+
+      score = 0;
+
+      document.getElementById("quiz").hidden = false;
+
+      document.getElementById("result").textContent = "";
+
+      document.getElementById("restart-button").hidden = true;
+
+      document.getElementById("next-button").textContent = "Question suivante";
+
+      showQuestion();
+
+    }
+
+    showQuestion();
+
+  </script>
+
+</body>
+
+</html>
