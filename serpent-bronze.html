@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Découvre l'histoire du serpent de bronze dans le désert et la confiance en Dieu.">
+
+  <title>Le serpent de bronze - La Parole Vivante</title>
+
+  <style>
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+
+      margin: 0;
+
+      padding: 25px 15px 40px;
+
+      min-height: 100vh;
+
+      background: linear-gradient(180deg, #fffdf6, #f7ebc9);
+
+      color: #493719;
+
+      font-family: Georgia, serif;
+
+      line-height: 1.7;
+
+    }
+
+    a:focus-visible, button:focus-visible, textarea:focus-visible {
+
+      outline: 3px solid #8b5e16;
+
+      outline-offset: 4px;
+
+    }
+
+    .skip-link {
+
+      position: absolute;
+
+      left: -9999px;
+
+      top: 10px;
+
+      background: white;
+
+      padding: 12px;
+
+      z-index: 10;
+
+    }
+
+    .skip-link:focus { left: 10px; }
+
+    header {
+
+      max-width: 850px;
+
+      margin: auto;
+
+      text-align: center;
+
+    }
+
+    h1 {
+
+      color: #bd872c;
+
+      font-size: clamp(2rem, 6vw, 3rem);
+
+      line-height: 1.2;
+
+    }
+
+    h2 {
+
+      color: #a87320;
+
+      margin-top: 0;
+
+    }
+
+    h3 { color: #8b641f; }
+
+    .reference {
+
+      font-style: italic;
+
+      color: #80602c;
+
+    }
+
+    .illustration {
+
+      max-width: 850px;
+
+      margin: 25px auto;
+
+      padding: 35px 20px;
+
+      border: 9px solid #e3ad43;
+
+      border-radius: 30px;
+
+      background: linear-gradient(145deg, #fff8e9, #f5dfae);
+
+      text-align: center;
+
+    }
+
+    .symbol {
+
+      font-size: clamp(4rem, 15vw, 7rem);
+
+      line-height: 1.4;
+
+    }
+
+    main {
+
+      max-width: 850px;
+
+      margin: auto;
+
+    }
+
+    section {
+
+      background: #fffdfb;
+
+      border: 2px solid #e3ad43;
+
+      border-radius: 30px;
+
+      padding: 25px;
+
+      margin: 30px 0;
+
+    }
+
+    .story-card, .lesson {
+
+      background: #fff6e3;
+
+      border-radius: 18px;
+
+      padding: 18px;
+
+      margin: 18px 0;
+
+    }
+
+    .lesson {
+
+      background: #fff8e9;
+
+      border-left: 5px solid #d6a13e;
+
+    }
+
+    .question {
+
+      background: #fff8e9;
+
+      border-radius: 16px;
+
+      padding: 18px;
+
+      margin: 18px 0;
+
+    }
+
+    button {
+
+      border: none;
+
+      border-radius: 25px;
+
+      padding: 13px 22px;
+
+      margin: 8px 5px;
+
+      background: #bd872c;
+
+      color: white;
+
+      font-family: Georgia, serif;
+
+      font-size: 1rem;
+
+      cursor: pointer;
+
+    }
+
+    button:hover { background: #95651c; }
+
+    .answer-button {
+
+      display: block;
+
+      width: 100%;
+
+      text-align: left;
+
+      background: #f4e5c5;
+
+      color: #493719;
+
+      border: 1px solid #d8b66f;
+
+      border-radius: 14px;
+
+      margin: 10px 0;
+
+    }
+
+    .answer-button:hover { background: #ead5a6; }
+
+    .answer-button:disabled {
+
+      opacity: 1;
+
+      cursor: default;
+
+    }
+
+    .feedback {
+
+      min-height: 28px;
+
+      font-weight: bold;
+
+      margin-top: 12px;
+
+    }
+
+    .progress {
+
+      font-weight: bold;
+
+      color: #8b641f;
+
+    }
+
+    textarea {
+
+      width: 100%;
+
+      min-height: 120px;
+
+      padding: 14px;
+
+      border: 2px solid #d8b66f;
+
+      border-radius: 15px;
+
+      font-family: Georgia, serif;
+
+      font-size: 1rem;
+
+      color: #493719;
+
+      background: #fffefa;
+
+      resize: vertical;
+
+    }
+
+    .prayer {
+
+      background: #fff6e3;
+
+      border-radius: 20px;
+
+      padding: 22px;
+
+      font-style: italic;
+
+    }
+
+    .navigation {
+
+      text-align: center;
+
+      margin-top: 35px;
+
+    }
+
+    .navigation a {
+
+      display: inline-block;
+
+      background: #bd872c;
+
+      color: white;
+
+      text-decoration: none;
+
+      padding: 13px 20px;
+
+      margin: 8px;
+
+      border-radius: 25px;
+
+    }
+
+    .navigation a:hover { background: #95651c; }
+
+    footer {
+
+      text-align: center;
+
+      margin-top: 35px;
+
+      color: #80602c;
+
+      font-size: 0.9rem;
+
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      html { scroll-behavior: auto; }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <header>
+
+    <h1>Le serpent de bronze</h1>
+
+    <p class="reference">Regarder avec confiance</p>
+
+    <p>📖 Nombres 21:4-9</p>
+
+  </header>
+
+  <div class="illustration" role="img" aria-label="Illustration symbolique d'un serpent de bronze sur une perche dans le désert">
+
+    <div class="symbol" aria-hidden="true">🏜️ 🐍</div>
+
+    <h2>Un signe au milieu du désert</h2>
+
+    <p>Une histoire qui parle de reconnaissance, de prière et de confiance.</p>
+
+  </div>
+
+  <main id="contenu">
+
+    <section>
+
+      <h2>1. Un long chemin dans le désert</h2>
+
+      <p>Le peuple d'Israël continue son voyage vers le pays promis. Il quitte la montagne de Hor et prend la route qui contourne le pays d'Édom.</p>
+
+      <p>Le chemin est difficile et le peuple devient impatient.</p>
+
+      <p>Les Israélites se plaignent contre Dieu et contre Moïse. Ils expriment leur mécontentement à propos de la nourriture et de l'eau.</p>
+
+      <div class="story-card">
+
+        <p>Au lieu de se souvenir de l'aide reçue jusque-là, beaucoup se laissent envahir par les plaintes et le découragement.</p>
+
+      </div>
+
+    </section>
+
+    <section>
+
+      <h2>2. Une situation très grave</h2>
+
+      <p>Le récit biblique rapporte que Dieu envoie parmi le peuple des serpents venimeux. Ils mordent les Israélites et beaucoup meurent.</p>
+
+      <p>La situation devient très grave. Le peuple comprend alors la gravité de ses paroles et de son attitude.</p>
+
+      <p>Les Israélites viennent trouver Moïse et reconnaissent leur faute.</p>
+
+      <div class="lesson">
+
+        <strong>Un moment de prise de conscience :</strong>
+
+        <p>Reconnaître ses erreurs est une étape importante pour demander de l'aide et chercher à changer.</p>
+
+      </div>
+
+    </section>
+
+    <section>
+
+      <h2>3. Le peuple demande de l'aide</h2>
+
+      <p>Les Israélites disent à Moïse qu'ils ont péché en parlant contre Dieu et contre lui.</p>
+
+      <p>Ils lui demandent de prier afin que les serpents soient éloignés.</p>
+
+      <p>Moïse ne les abandonne pas. Il prie Dieu pour le peuple.</p>
+
+      <p>Cette attitude nous montre l'importance de la prière et de l'intercession : Moïse présente à Dieu la détresse des autres.</p>
+
+    </section>
+
+    <section>
+
+      <h2>4. Le serpent de bronze sur une perche</h2>
+
+      <p>Dieu donne alors une instruction particulière à Moïse : fabriquer un serpent et le placer sur une perche.</p>
+
+      <p>Dieu lui annonce que toute personne mordue qui regardera ce signe conservera la vie.</p>
+
+      <p>Moïse obéit. Il fabrique un serpent de bronze et le place sur une perche.</p>
+
+      <div class="story-card">
+
+        <p>Les personnes mordues qui regardent le serpent de bronze, comme Dieu l'a demandé, restent en vie.</p>
+
+      </div>
+
+      <p>Ce n'est pas le bronze qui possède un pouvoir magique. Dans le récit, c'est la réponse de Dieu et la confiance manifestée en suivant son instruction qui sont au cœur de cet événement.</p>
+
+    </section>
+
+    <section>
+
+      <h2>5. Un signe qui sera rappelé plus tard</h2>
+
+      <p>Bien plus tard, dans l'Évangile selon Jean, Jésus fait référence à cet événement.</p>
+
+      <p>En Jean 3:14-15, il compare le serpent élevé par Moïse dans le désert à sa propre élévation, afin que ceux qui croient en lui reçoivent la vie éternelle.</p>
+
+      <p>Cette référence donne à l'histoire une signification supplémentaire dans la foi chrétienne.</p>
+
+      <div class="lesson">
+
+        <strong>À retenir :</strong>
+
+        <p>Pour les chrétiens, ce récit annonce symboliquement le salut offert par Jésus. Le serpent de bronze n'est pas un objet à adorer : il est un signe dans une histoire où Dieu répond à la détresse de son peuple.</p>
+
+      </div>
+
+    </section>
+
+    <section>
+
+      <h2>6. Ce que nous pouvons retenir</h2>
+
+      <div class="lesson">
+
+        <strong>Reconnaître ses erreurs :</strong>
+
+        <p>Nous pouvons apprendre à reconnaître nos paroles et nos actes lorsqu'ils blessent ou font du mal.</p>
+
+      </div>
+
+      <div class="lesson">
+
+        <strong>Demander de l'aide :</strong>
+
+        <p>Comme le peuple a demandé à Moïse de prier, nous pouvons nous tourner vers Dieu et demander de l'aide lorsque nous traversons une épreuve.</p>
+
+      </div>
+
+      <div class="lesson">
+
+        <strong>Faire confiance :</strong>
+
+        <p>La confiance en Dieu nous invite à écouter sa parole et à avancer avec foi.</p>
+
+      </div>
+
+      <div class="lesson">
+
+        <strong>Prier pour les autres :</strong>
+
+        <p>Moïse a prié pour un peuple qui souffrait. Nous pouvons, nous aussi, penser aux personnes qui traversent des moments difficiles.</p>
+
+      </div>
+
+    </section>
+
+    <section>
+
+      <h2>7. Questions pour réfléchir</h2>
+
+      <ul>
+
+        <li>Pourquoi le peuple s'est-il plaint dans le désert ?</li>
+
+        <li>Que reconnaissent les Israélites après les morsures ?</li>
+
+        <li>Que demande Dieu à Moïse de fabriquer ?</li>
+
+        <li>Que devaient faire les personnes mordues ?</li>
+
+        <li>Que nous apprend cette histoire sur la confiance et la prière ?</li>
+
+      </ul>
+
+    </section>
+
+    <section>
+
+      <h2>8. Petit quiz</h2>
+
+      <p>Vérifie ce que tu as retenu de cette histoire !</p>
+
+      <p class="progress" id="progress" aria-live="polite">Question 1 sur 5</p>
+
+      <div id="quiz">
+
+        <div class="question">
+
+          <h3 id="question-text">Dans quel livre trouve-t-on cette histoire ?</h3>
+
+          <div id="answers"></div>
+
+          <p class="feedback" id="feedback" aria-live="polite"></p>
+
+        </div>
+
+      </div>
+
+      <button id="next-button" type="button" onclick="nextQuestion()" hidden>Question suivante</button>
+
+      <p id="result" aria-live="polite"></p>
+
+      <button id="restart-button" type="button" onclick="restartQuiz()" hidden>Recommencer le quiz</button>
+
+    </section>
+
+    <section>
+
+      <h2>9. Mon moment de réflexion</h2>
+
+      <p>Quand tu traverses une difficulté, comment peux-tu demander de l'aide et garder confiance ?</p>
+
+      <label for="reflection"><strong>Mon petit moment personnel :</strong></label>
+
+      <textarea id="reflection" placeholder="Aujourd'hui, je retiens que..."></textarea>
+
+      <p><small>Ton texte reste dans cette page pendant que tu l'utilises. Il n'est pas envoyé.</small></p>
+
+    </section>
+
+    <section>
+
+      <h2>10. Une prière</h2>
+
+      <div class="prayer">
+
+        <p>Seigneur,</p>
+
+        <p>Aide-moi à reconnaître mes erreurs et à avoir le courage de demander pardon lorsque cela est nécessaire.</p>
+
+        <p>Apprends-moi à te faire confiance dans les moments difficiles et à ne pas oublier les bienfaits que j'ai reçus.</p>
+
+        <p>Donne-moi aussi un cœur attentif aux personnes qui souffrent, afin que je puisse prier pour elles et leur apporter du soutien.</p>
+
+        <p>Merci pour ton amour et ton secours.</p>
+
+        <p>Amen. 🙏</p>
+
+      </div>
+
+    </section>
+
+    <div class="navigation">
+
+      <a href="personnages.html">Retour aux personnages</a>
+
+      <a href="univers.html">Retour à l'univers</a>
+
+    </div>
+
+  </main>
+
+  <footer>
+
+    <p>La Parole Vivante — Grandir dans la foi, apprendre et partager.</p>
+
+  </footer>
+
+  <script>
+
+    const questions = [
+
+      {
+
+        question: "Dans quel livre trouve-t-on cette histoire ?",
+
+        answers: ["Genèse", "Nombres", "Exode"],
+
+        correct: 1,
+
+        explanation: "Exact ! Cette histoire se trouve dans Nombres 21:4-9."
+
+      },
+
+      {
+
+        question: "Pourquoi le peuple s'est-il plaint ?",
+
+        answers: [
+
+          "Le chemin était difficile et il était impatient",
+
+          "Il voulait construire un palais",
+
+          "Il voulait retourner au bord de la mer"
+
+        ],
+
+        correct: 0,
+
+        explanation: "Bravo ! Le peuple était impatient pendant le voyage dans le désert."
+
+      },
+
+      {
+
+        question: "Que demande le peuple à Moïse ?",
+
+        answers: [
+
+          "De construire une ville",
+
+          "De choisir un nouveau roi",
+
+          "De prier Dieu pour lui"
+
+        ],
+
+        correct: 2,
+
+        explanation: "Oui ! Le peuple demande à Moïse de prier Dieu."
+
+      },
+
+      {
+
+        question: "Que place Moïse sur une perche ?",
+
+        answers: [
+
+          "Un serpent de bronze",
+
+          "Une colombe",
+
+          "Une branche d'olivier"
+
+        ],
+
+        correct: 0,
+
+        explanation: "Exact ! Moïse fabrique un serpent de bronze et le place sur une perche."
+
+      },
+
+      {
+
+        question: "Quelle leçon pouvons-nous retenir ?",
+
+        answers: [
+
+          "Ne jamais demander d'aide",
+
+          "Reconnaître ses erreurs et faire confiance à Dieu",
+
+          "Tout résoudre seul"
+
+        ],
+
+        correct: 1,
+
+        explanation: "Très bien ! Cette histoire nous invite à reconnaître nos erreurs et à nous tourner vers Dieu."
+
+      }
+
+    ];
+
+    let currentQuestion = 0;
+
+    let score = 0;
+
+    let answered = false;
+
+    function showQuestion() {
+
+      answered = false;
+
+      const q = questions[currentQuestion];
+
+      document.getElementById("progress").textContent =
+
+        "Question " + (currentQuestion + 1) + " sur " + questions.length;
+
+      document.getElementById("question-text").textContent = q.question;
+
+      document.getElementById("feedback").textContent = "";
+
+      document.getElementById("next-button").hidden = true;
+
+      const answers = document.getElementById("answers");
+
+      answers.innerHTML = "";
+
+      q.answers.forEach((answerText, index) => {
+
+        const button = document.createElement("button");
+
+        button.type = "button";
+
+        button.className = "answer-button";
+
+        button.textContent = String.fromCharCode(65 + index) + ". " + answerText;
+
+        button.addEventListener("click", () => answer(index));
+
+        answers.appendChild(button);
+
+      });
+
+    }
+
+    function answer(selected) {
+
+      if (answered) return;
+
+      answered = true;
+
+      const q = questions[currentQuestion];
+
+      const buttons = document.querySelectorAll(".answer-button");
+
+      const feedback = document.getElementById("feedback");
+
+      buttons.forEach(button => button.disabled = true);
+
+      if (selected === q.correct) {
+
+        score++;
+
+        feedback.textContent = "Bravo ! " + q.explanation;
+
+      } else {
+
+        feedback.textContent = "Ce n'est pas la bonne réponse. " + q.explanation;
+
+      }
+
+      document.getElementById("next-button").hidden = false;
+
+      if (currentQuestion === questions.length - 1) {
+
+        document.getElementById("next-button").textContent = "Voir mon résultat";
+
+      }
+
+    }
+
+    function nextQuestion() {
+
+      if (!answered) return;
+
+      if (currentQuestion < questions.length - 1) {
+
+        currentQuestion++;
+
+        showQuestion();
+
+      } else {
+
+        document.getElementById("quiz").hidden = true;
+
+        document.getElementById("next-button").hidden = true;
+
+        document.getElementById("progress").textContent = "Quiz terminé !";
+
+        document.getElementById("result").textContent =
+
+          "Tu as obtenu " + score + " bonne(s) réponse(s) sur " +
+
+          questions.length + ". Continue à apprendre et à grandir !";
+
+        document.getElementById("restart-button").hidden = false;
+
+      }
+
+    }
+
+    function restartQuiz() {
+
+      currentQuestion = 0;
+
+      score = 0;
+
+      document.getElementById("quiz").hidden = false;
+
+      document.getElementById("result").textContent = "";
+
+      document.getElementById("restart-button").hidden = true;
+
+      document.getElementById("next-button").textContent = "Question suivante";
+
+      showQuestion();
+
+    }
+
+    showQuestion();
+
+  </script>
+
+</body>
+
+</html>
