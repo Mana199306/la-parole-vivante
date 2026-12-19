@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Découvre l'histoire de Moïse au mont Sinaï et les Dix Commandements.">
+
+<title>Le mont Sinaï – La Parole Vivante</title>
+
+<style>
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+
+  margin: 0;
+
+  padding: 25px 15px 40px;
+
+  background: linear-gradient(180deg, #fffdf6, #f7ebc9);
+
+  color: #493719;
+
+  font-family: Georgia, serif;
+
+  line-height: 1.7;
+
+}
+
+.skip-link {
+
+  position: absolute;
+
+  left: -9999px;
+
+  top: 10px;
+
+  background: white;
+
+  padding: 12px;
+
+  z-index: 10;
+
+}
+
+.skip-link:focus { left: 10px; }
+
+header, main {
+
+  max-width: 850px;
+
+  margin: auto;
+
+}
+
+header { text-align: center; }
+
+h1 {
+
+  color: #bd872c;
+
+  font-size: clamp(2rem, 6vw, 3rem);
+
+  line-height: 1.2;
+
+}
+
+h2 {
+
+  color: #a87522;
+
+  margin-top: 0;
+
+}
+
+.hero {
+
+  margin: 25px auto;
+
+  padding: 30px 15px;
+
+  border: 9px solid #e3ad43;
+
+  border-radius: 28px;
+
+  background: linear-gradient(145deg, #fff9e9, #f4dfad);
+
+  text-align: center;
+
+}
+
+.hero-symbol {
+
+  font-size: clamp(4rem, 15vw, 7rem);
+
+  line-height: 1.4;
+
+}
+
+.hero p {
+
+  font-size: 1.1rem;
+
+  margin-bottom: 0;
+
+}
+
+section {
+
+  background: #fffdfb;
+
+  border: 2px solid #e3ad43;
+
+  border-radius: 30px;
+
+  padding: 25px;
+
+  margin: 30px auto;
+
+}
+
+.story-card {
+
+  background: #fff6e3;
+
+  border-radius: 20px;
+
+  padding: 18px;
+
+  margin: 18px 0;
+
+}
+
+.lesson {
+
+  background: #fff8e9;
+
+  border-left: 5px solid #d49b35;
+
+  border-radius: 12px;
+
+  padding: 15px 18px;
+
+  margin: 15px 0;
+
+}
+
+.commandment {
+
+  background: #fff6e3;
+
+  border: 1px solid #ead19b;
+
+  border-radius: 15px;
+
+  padding: 15px 18px;
+
+  margin: 12px 0;
+
+}
+
+.commandment strong {
+
+  color: #94651d;
+
+}
+
+.reference {
+
+  text-align: center;
+
+  font-style: italic;
+
+  color: #84652e;
+
+}
+
+button {
+
+  font-family: Georgia, serif;
+
+  font-size: 1rem;
+
+  background: #bd872c;
+
+  color: white;
+
+  border: none;
+
+  border-radius: 25px;
+
+  padding: 12px 20px;
+
+  margin: 8px 4px;
+
+  cursor: pointer;
+
+}
+
+button:hover { background: #94651d; }
+
+button:focus-visible,
+
+textarea:focus-visible {
+
+  outline: 3px solid #493719;
+
+  outline-offset: 4px;
+
+}
+
+.question {
+
+  background: #fff6e3;
+
+  border-radius: 18px;
+
+  padding: 18px;
+
+  margin: 18px 0;
+
+}
+
+.question label {
+
+  display: block;
+
+  margin: 10px 0;
+
+  cursor: pointer;
+
+}
+
+#quiz-result {
+
+  font-weight: bold;
+
+  margin-top: 15px;
+
+}
+
+textarea {
+
+  width: 100%;
+
+  min-height: 120px;
+
+  padding: 12px;
+
+  border: 2px solid #d9b66e;
+
+  border-radius: 12px;
+
+  font-family: Georgia, serif;
+
+  font-size: 1rem;
+
+  color: #493719;
+
+  background: #fffdf8;
+
+}
+
+.navigation {
+
+  text-align: center;
+
+  margin: 35px auto 10px;
+
+}
+
+footer {
+
+  text-align: center;
+
+  font-size: 0.9rem;
+
+  margin-top: 30px;
+
+  color: #806633;
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  html { scroll-behavior: auto; }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+<header>
+
+  <p>🌟 LA PAROLE VIVANTE 🌟</p>
+
+  <h1>Le mont Sinaï</h1>
+
+  <p><strong>Dieu donne ses commandements à Moïse</strong></p>
+
+  <div class="hero" role="img" aria-label="Illustration symbolique : une montagne, des nuages et deux tables de pierre">
+
+    <div class="hero-symbol" aria-hidden="true">⛰️ ☁️ 📜</div>
+
+    <p>Dieu enseigne à son peuple comment vivre ensemble.</p>
+
+  </div>
+
+  <p class="reference">Référence biblique : Exode 19–20</p>
+
+</header>
+
+<main id="contenu">
+
+<section>
+
+  <h2>📖 L'histoire biblique</h2>
+
+  <p>
+
+    Après avoir quitté l'Égypte et traversé le désert, les Israélites
+
+    arrivent près du mont Sinaï. Ils installent leur camp au pied
+
+    de cette montagne.
+
+  </p>
+
+  <div class="story-card">
+
+    <h2>⛰️ Dieu appelle son peuple</h2>
+
+    <p>
+
+      Dieu demande à Moïse de monter sur la montagne.
+
+      Il lui rappelle qu'il a libéré les Israélites de l'esclavage
+
+      en Égypte et qu'il veut faire alliance avec eux.
+
+    </p>
+
+    <p>
+
+      Le peuple doit se préparer à cette rencontre et écouter
+
+      attentivement les paroles de Dieu.
+
+    </p>
+
+  </div>
+
+  <div class="story-card">
+
+    <h2>🌩️ Une montagne impressionnante</h2>
+
+    <p>
+
+      Le mont Sinaï est couvert de nuages. Le tonnerre gronde,
+
+      des éclairs apparaissent et une sonnerie de trompette retentit.
+
+      La montagne tremble.
+
+    </p>
+
+    <p>
+
+      Le peuple reste au pied de la montagne, tandis que Moïse
+
+      monte à la rencontre de Dieu.
+
+    </p>
+
+  </div>
+
+  <div class="story-card">
+
+    <h2>📜 Dieu donne ses commandements</h2>
+
+    <p>
+
+      Dieu donne à Moïse des paroles et des règles pour guider
+
+      son peuple. Ces commandements enseignent notamment à aimer
+
+      Dieu, à respecter les parents et à traiter les autres avec justice.
+
+    </p>
+
+    <p>
+
+      Ils montrent comment construire une communauté où chacun
+
+      peut vivre dans le respect et la responsabilité.
+
+    </p>
+
+  </div>
+
+  <p>
+
+    Les commandements sont transmis au peuple par Moïse.
+
+    Ils deviennent une partie importante de l'alliance entre Dieu
+
+    et les Israélites.
+
+  </p>
+
+</section>
+
+<section>
+
+  <h2>📜 Les Dix Commandements</h2>
+
+  <p>
+
+    Voici une présentation simple des Dix Commandements d'Exode 20.
+
+    Les formulations peuvent varier légèrement selon les traductions
+
+    et les traditions chrétiennes.
+
+  </p>
+
+  <div class="commandment">
+
+    <strong>1. Tu n'auras pas d'autres dieux devant moi.</strong>
+
+    <p>Dieu demande à son peuple de lui rester fidèle.</p>
+
+  </div>
+
+  <div class="commandment">
+
+    <strong>2. Tu ne te feras pas d'idole.</strong>
+
+    <p>Le peuple ne doit pas fabriquer d'images pour les adorer à la place de Dieu.</p>
+
+  </div>
+
+  <div class="commandment">
+
+    <strong>3. Tu ne prononceras pas le nom de Dieu à tort.</strong>
+
+    <p>Le nom de Dieu doit être respecté et ne pas être utilisé pour tromper ou faire du mal.</p>
+
+  </div>
+
+  <div class="commandment">
+
+    <strong>4. Souviens-toi du jour du repos pour le sanctifier.</strong>
+
+    <p>Prends un temps consacré au repos et à Dieu.</p>
+
+  </div>
+
+  <div class="commandment">
+
+    <strong>5. Honore ton père et ta mère.</strong>
+
+    <p>Respecte tes parents et reconnais leur place dans ta vie. Cela ne signifie jamais devoir accepter la violence ou les mauvais traitements.</p>
+
+  </div>
+
+  <div class="commandment">
+
+    <strong>6. Tu ne commettras pas de meurtre.</strong>
+
+    <p>La vie humaine doit être respectée et protégée.</p>
+
+  </div>
+
+  <div class="commandment">
+
+    <strong>7. Tu ne commettras pas d'adultère.</strong>
+
+    <p>Respecte l'engagement et la fidélité dans le mariage.</p>
+
+  </div>
+
+  <div class="commandment">
+
+    <strong>8. Tu ne voleras pas.</strong>
+
+    <p>Respecte les biens des autres et ne prends pas ce qui ne t'appartient pas.</p>
+
+  </div>
+
+  <div class="commandment">
+
+    <strong>9. Tu ne porteras pas de faux témoignage contre ton prochain.</strong>
+
+    <p>Dis la vérité et ne cherche pas à accuser injustement quelqu'un.</p>
+
+  </div>
+
+  <div class="commandment">
+
+    <strong>10. Tu ne convoiteras pas ce qui appartient à ton prochain.</strong>
+
+    <p>Apprends à ne pas envier ce que les autres possèdent et à être reconnaissant pour ce que tu as.</p>
+
+  </div>
+
+</section>
+
+<section>
+
+  <h2>💛 Ce que cette histoire nous apprend</h2>
+
+  <div class="lesson">
+
+    <strong>1. Écoutons les enseignements de Dieu.</strong>
+
+    <p>Ses commandements donnent des repères pour notre manière de vivre.</p>
+
+  </div>
+
+  <div class="lesson">
+
+    <strong>2. Respectons la vie et les autres.</strong>
+
+    <p>La vérité, la justice et le respect sont essentiels dans nos relations.</p>
+
+  </div>
+
+  <div class="lesson">
+
+    <strong>3. Prenons le temps de nous reposer.</strong>
+
+    <p>Le repos est important pour notre équilibre et notre vie spirituelle.</p>
+
+  </div>
+
+  <div class="lesson">
+
+    <strong>4. Soyons responsables de nos choix.</strong>
+
+    <p>Nos paroles et nos actions ont des conséquences pour nous et pour les autres.</p>
+
+  </div>
+
+</section>
+
+<section>
+
+  <h2>🌱 Et dans notre vie aujourd'hui ?</h2>
+
+  <p>
+
+    Les Dix Commandements nous invitent à réfléchir à notre façon
+
+    de vivre : sommes-nous honnêtes ? Respectons-nous les autres ?
+
+    Prenons-nous soin de ceux qui nous entourent ?
+
+  </p>
+
+  <p>
+
+    Nous pouvons les mettre en pratique dans les gestes du quotidien :
+
+    dire la vérité, ne pas voler, respecter la vie, aider les autres
+
+    et prendre du temps pour nous reposer.
+
+  </p>
+
+  <p>
+
+    Ils nous rappellent que vivre ensemble demande de l'amour,
+
+    du respect et de la responsabilité.
+
+  </p>
+
+</section>
+
+<section>
+
+  <h2>🧠 À toi de jouer !</h2>
+
+  <p>Réponds aux cinq questions pour vérifier ce que tu as retenu.</p>
+
+  <form id="quiz">
+
+    <div class="question">
+
+      <p><strong>1. Sur quelle montagne Moïse reçoit-il les commandements ?</strong></p>
+
+      <label><input type="radio" name="q1" value="a"> Le mont Sinaï</label>
+
+      <label><input type="radio" name="q1" value="b"> Le mont des Oliviers</label>
+
+      <label><input type="radio" name="q1" value="c"> Le mont Carmel</label>
+
+    </div>
+
+    <div class="question">
+
+      <p><strong>2. Qui donne les commandements à Moïse ?</strong></p>
+
+      <label><input type="radio" name="q2" value="a"> Pharaon</label>
+
+      <label><input type="radio" name="q2" value="b"> Aaron</label>
+
+      <label><input type="radio" name="q2" value="c"> Dieu</label>
+
+    </div>
+
+    <div class="question">
+
+      <p><strong>3. Combien de commandements sont traditionnellement présentés ici ?</strong></p>
+
+      <label><input type="radio" name="q3" value="a"> Cinq</label>
+
+      <label><input type="radio" name="q3" value="b"> Dix</label>
+
+      <label><input type="radio" name="q3" value="c"> Vingt</label>
+
+    </div>
+
+    <div class="question">
+
+      <p><strong>4. Que nous enseigne le commandement de ne pas voler ?</strong></p>
+
+      <label><input type="radio" name="q4" value="a"> À prendre ce que l'on veut</label>
+
+      <label><input type="radio" name="q4" value="b"> À respecter les biens des autres</label>
+
+      <label><input type="radio" name="q4" value="c"> À ne jamais partager</label>
+
+    </div>
+
+    <div class="question">
+
+      <p><strong>5. Quel est l'un des grands enseignements des commandements ?</strong></p>
+
+      <label><input type="radio" name="q5" value="a"> Vivre avec respect et responsabilité</label>
+
+      <label><input type="radio" name="q5" value="b"> Penser seulement à soi</label>
+
+      <label><input type="radio" name="q5" value="c"> Ne jamais écouter les autres</label>
+
+    </div>
+
+    <button type="submit">Voir mes résultats</button>
+
+    <button type="button" id="restart">Recommencer</button>
+
+    <p id="quiz-result" aria-live="polite"></p>
+
+  </form>
+
+</section>
+
+<section>
+
+  <h2>💭 Un moment pour réfléchir</h2>
+
+  <p>Prends un instant pour réfléchir à ces questions :</p>
+
+  <ul>
+
+    <li>Pourquoi Dieu donne-t-il des commandements à son peuple ?</li>
+
+    <li>Quel commandement te semble particulièrement important dans ta vie quotidienne ?</li>
+
+    <li>Comment peux-tu montrer du respect envers les autres aujourd'hui ?</li>
+
+  </ul>
+
+  <label for="reflection"><strong>Mes pensées et mes réponses :</strong></label>
+
+  <textarea id="reflection" placeholder="Écris ici ce que tu as retenu de cette histoire..."></textarea>
+
+  <p><small>Ton texte reste dans cette page pendant que tu l'utilises. Il n'est pas envoyé.</small></p>
+
+</section>
+
+<section>
+
+  <h2>🙏 Une prière</h2>
+
+  <div class="lesson">
+
+    <p>Seigneur notre Dieu,</p>
+
+    <p>
+
+      Merci de nous enseigner comment vivre dans le respect,
+
+      la vérité et l'amour.
+
+    </p>
+
+    <p>
+
+      Aide-nous à respecter la vie, à être honnêtes dans nos paroles,
+
+      à prendre soin des autres et à faire les bons choix.
+
+    </p>
+
+    <p>
+
+      Donne-nous la sagesse de suivre tes enseignements chaque jour.
+
+    </p>
+
+    <p><strong>Amen.</strong></p>
+
+  </div>
+
+</section>
+
+<div class="navigation">
+
+  <a href="personnages.html">
+
+    <button type="button">Retour aux personnages</button>
+
+  </a>
+
+  <a href="univers.html">
+
+    <button type="button">Retour à l'univers</button>
+
+  </a>
+
+</div>
+
+</main>
+
+<footer>
+
+  <p>🌟 La Parole Vivante — Grandir dans la foi, découvrir et partager.</p>
+
+  <p>Histoire biblique : Exode 19–20</p>
+
+</footer>
+
+<script>
+
+const quiz = document.getElementById("quiz");
+
+const result = document.getElementById("quiz-result");
+
+const restart = document.getElementById("restart");
+
+const answers = {
+
+  q1: "a",
+
+  q2: "c",
+
+  q3: "b",
+
+  q4: "b",
+
+  q5: "a"
+
+};
+
+quiz.addEventListener("submit", function(event) {
+
+  event.preventDefault();
+
+  let score = 0;
+
+  let unanswered = 0;
+
+  for (const question in answers) {
+
+    const selected = quiz.querySelector(
+
+      'input[name="' + question + '"]:checked'
+
+    );
+
+    if (!selected) {
+
+      unanswered++;
+
+    } else if (selected.value === answers[question]) {
+
+      score++;
+
+    }
+
+  }
+
+  if (unanswered > 0) {
+
+    result.textContent = "Il reste " + unanswered +
+
+      " question(s) à compléter. Tu peux encore y arriver !";
+
+    return;
+
+  }
+
+  if (score === 5) {
+
+    result.textContent = "🌟 Bravo ! 5 bonnes réponses sur 5 !";
+
+  } else if (score >= 3) {
+
+    result.textContent = "👏 Très bien ! Tu as " + score +
+
+      " bonnes réponses sur 5. Continue à apprendre !";
+
+  } else {
+
+    result.textContent = "💛 Tu as " + score +
+
+      " bonne(s) réponse(s) sur 5. Relis l'histoire et réessaie !";
+
+  }
+
+});
+
+restart.addEventListener("click", function() {
+
+  quiz.reset();
+
+  result.textContent = "";
+
+});
+
+</script>
+
+</body>
+
+</html>
