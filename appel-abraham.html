@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Découvre l'appel d'Abraham et la promesse de Dieu dans Genèse 12.">
+
+<title>L'appel d'Abraham - La Parole Vivante</title>
+
+<style>
+
+* {
+
+  box-sizing: border-box;
+
+}
+
+body {
+
+  margin: 0;
+
+  padding: 25px 15px 40px;
+
+  font-family: Georgia, serif;
+
+  color: #493719;
+
+  background: linear-gradient(180deg, #fffdf6, #f7ebc9);
+
+  line-height: 1.7;
+
+}
+
+.skip-link {
+
+  position: absolute;
+
+  left: -9999px;
+
+  top: 10px;
+
+  background: white;
+
+  padding: 12px;
+
+  z-index: 10;
+
+}
+
+.skip-link:focus {
+
+  left: 10px;
+
+}
+
+header {
+
+  max-width: 850px;
+
+  margin: auto;
+
+  text-align: center;
+
+}
+
+h1 {
+
+  color: #bd872c;
+
+  font-size: clamp(2rem, 7vw, 3rem);
+
+  margin-bottom: 5px;
+
+}
+
+.subtitle {
+
+  font-style: italic;
+
+  color: #806438;
+
+}
+
+.illustration {
+
+  max-width: 850px;
+
+  min-height: 250px;
+
+  margin: 25px auto;
+
+  border: 9px solid #d9ad56;
+
+  border-radius: 28px;
+
+  background: linear-gradient(180deg, #fce9bd, #dba65d);
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  padding: 20px;
+
+  text-align: center;
+
+}
+
+.illustration .emoji {
+
+  font-size: clamp(5rem, 20vw, 9rem);
+
+  line-height: 1.2;
+
+}
+
+.illustration p {
+
+  font-size: 1.1rem;
+
+  font-weight: bold;
+
+  margin-bottom: 0;
+
+}
+
+main {
+
+  max-width: 850px;
+
+  margin: auto;
+
+}
+
+section {
+
+  background: #fffdfb;
+
+  border: 2px solid #e3ad43;
+
+  border-radius: 30px;
+
+  padding: 25px;
+
+  margin: 30px 0;
+
+}
+
+h2 {
+
+  color: #a87525;
+
+  margin-top: 0;
+
+}
+
+h3 {
+
+  color: #956622;
+
+}
+
+.story-card {
+
+  background: #fff6e3;
+
+  border-radius: 18px;
+
+  padding: 18px;
+
+  margin: 18px 0;
+
+}
+
+.lesson {
+
+  background: #fff8e9;
+
+  border-left: 5px solid #d9a441;
+
+  padding: 15px;
+
+  margin: 15px 0;
+
+  border-radius: 8px;
+
+}
+
+.question {
+
+  padding: 17px 0;
+
+  border-bottom: 1px solid #ead9b7;
+
+}
+
+.question:last-child {
+
+  border-bottom: none;
+
+}
+
+label.answer {
+
+  display: block;
+
+  padding: 9px;
+
+  margin: 7px 0;
+
+  border-radius: 10px;
+
+  background: #fff8e9;
+
+  cursor: pointer;
+
+}
+
+label.answer:focus-within {
+
+  outline: 3px solid #bd872c;
+
+}
+
+input[type="radio"] {
+
+  margin-right: 8px;
+
+  accent-color: #a87525;
+
+}
+
+button, .nav-button {
+
+  display: inline-block;
+
+  border: none;
+
+  border-radius: 25px;
+
+  padding: 13px 22px;
+
+  margin: 8px 5px;
+
+  background: #b98735;
+
+  color: white;
+
+  font-family: Georgia, serif;
+
+  font-size: 1rem;
+
+  text-decoration: none;
+
+  cursor: pointer;
+
+}
+
+button:hover, .nav-button:hover {
+
+  background: #91621e;
+
+}
+
+button:focus-visible, a:focus-visible {
+
+  outline: 3px solid #493719;
+
+  outline-offset: 4px;
+
+}
+
+#resultat {
+
+  margin-top: 20px;
+
+  font-weight: bold;
+
+  padding: 15px;
+
+  background: #fff6e3;
+
+  border-radius: 12px;
+
+}
+
+textarea {
+
+  width: 100%;
+
+  min-height: 120px;
+
+  padding: 13px;
+
+  border: 2px solid #d9bd82;
+
+  border-radius: 12px;
+
+  font-family: Georgia, serif;
+
+  font-size: 1rem;
+
+  color: #493719;
+
+  background: #fffdfb;
+
+}
+
+.prayer {
+
+  font-style: italic;
+
+  background: #fff6e3;
+
+  border-radius: 18px;
+
+  padding: 20px;
+
+}
+
+.navigation {
+
+  text-align: center;
+
+  margin: 35px auto 10px;
+
+}
+
+@media (max-width: 600px) {
+
+  body {
+
+    padding: 20px 12px 35px;
+
+  }
+
+  section {
+
+    padding: 19px;
+
+  }
+
+  .illustration {
+
+    min-height: 210px;
+
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  *, *::before, *::after {
+
+    scroll-behavior: auto !important;
+
+    animation: none !important;
+
+    transition: none !important;
+
+  }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+<header>
+
+  <h1>L'appel d'Abraham</h1>
+
+  <p class="subtitle">Une grande aventure commence avec Dieu</p>
+
+  <p><strong>Référence biblique : Genèse 12:1-9</strong></p>
+
+</header>
+
+<div class="illustration" role="img" aria-label="Illustration symbolique d'un voyageur et de son chameau dans un paysage désertique">
+
+  <div class="emoji" aria-hidden="true">🐪🌅</div>
+
+  <p>Abraham se met en route</p>
+
+</div>
+
+<main id="contenu">
+
+<section>
+
+<h2>📖 Découvrons l'histoire</h2>
+
+<div class="story-card">
+
+<h3>Dieu appelle Abraham</h3>
+
+<p>Abraham vivait à Haran. Un jour, Dieu lui adressa une parole et lui demanda de quitter son pays, sa famille et la maison de son père pour aller vers le pays qu'il lui montrerait.</p>
+
+<p>Dieu lui fit une grande promesse : il ferait de lui une grande nation, le bénirait et rendrait son nom grand.</p>
+
+</div>
+
+<div class="story-card">
+
+<h3>Abraham fait confiance à Dieu</h3>
+
+<p>Abraham avait soixante-quinze ans lorsqu'il quitta Haran, comme le raconte le texte biblique.</p>
+
+<p>Il partit avec Saraï, sa femme, Lot, son neveu, leurs biens et les personnes qui les accompagnaient.</p>
+
+<p>Il ne connaissait pas encore toute la destination de son voyage, mais il choisit de faire confiance à Dieu.</p>
+
+</div>
+
+<div class="story-card">
+
+<h3>Le voyage vers Canaan</h3>
+
+<p>Abraham traversa le pays de Canaan jusqu'à Sichem, près du chêne de Moré.</p>
+
+<p>Dieu lui apparut et lui annonça qu'il donnerait ce pays à sa descendance.</p>
+
+</div>
+
+<div class="story-card">
+
+<h3>Abraham construit un autel</h3>
+
+<p>Abraham construisit un autel à Dieu à l'endroit où celui-ci lui était apparu.</p>
+
+<p>Il poursuivit ensuite son voyage et construisit un autre autel pour invoquer le nom du Seigneur.</p>
+
+</div>
+
+<p><strong>À retenir :</strong> Abraham nous montre ce que signifie avancer avec confiance, même lorsque nous ne connaissons pas encore tout le chemin.</p>
+
+</section>
+
+<section>
+
+<h2>💛 Les enseignements à retenir</h2>
+
+<div class="lesson">
+
+<strong>1. Écouter l'appel de Dieu.</strong>
+
+<p>Nous pouvons prendre le temps d'écouter Dieu et de chercher sa direction dans notre vie.</p>
+
+</div>
+
+<div class="lesson">
+
+<strong>2. Faire confiance.</strong>
+
+<p>Comme Abraham, nous pouvons avancer avec confiance même lorsque nous ne connaissons pas tout ce qui nous attend.</p>
+
+</div>
+
+<div class="lesson">
+
+<strong>3. Être courageux.</strong>
+
+<p>Changer ses habitudes et entreprendre un nouveau chemin peut demander du courage.</p>
+
+</div>
+
+<div class="lesson">
+
+<strong>4. Se souvenir des promesses de Dieu.</strong>
+
+<p>Abraham a reçu une promesse importante. Son histoire nous invite à garder confiance en Dieu.</p>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>🧠 Testons nos connaissances</h2>
+
+<p>Réponds aux cinq questions pour voir ce que tu as retenu de l'histoire.</p>
+
+<form id="quiz">
+
+<div class="question">
+
+<p><strong>1. Qui a appelé Abraham ?</strong></p>
+
+<label class="answer"><input type="radio" name="q1" value="a"> Moïse</label>
+
+<label class="answer"><input type="radio" name="q1" value="b"> Dieu</label>
+
+<label class="answer"><input type="radio" name="q1" value="c"> Noé</label>
+
+</div>
+
+<div class="question">
+
+<p><strong>2. Que devait faire Abraham ?</strong></p>
+
+<label class="answer"><input type="radio" name="q2" value="a"> Construire une arche</label>
+
+<label class="answer"><input type="radio" name="q2" value="b"> Devenir roi d'Égypte</label>
+
+<label class="answer"><input type="radio" name="q2" value="c"> Quitter son pays pour aller vers le pays que Dieu lui montrerait</label>
+
+</div>
+
+<div class="question">
+
+<p><strong>3. Qui accompagna Abraham ?</strong></p>
+
+<label class="answer"><input type="radio" name="q3" value="a"> Saraï et Lot</label>
+
+<label class="answer"><input type="radio" name="q3" value="b"> David et Goliath</label>
+
+<label class="answer"><input type="radio" name="q3" value="c"> Adam et Ève</label>
+
+</div>
+
+<div class="question">
+
+<p><strong>4. Quel âge avait Abraham lorsqu'il quitta Haran ?</strong></p>
+
+<label class="answer"><input type="radio" name="q4" value="a"> 40 ans</label>
+
+<label class="answer"><input type="radio" name="q4" value="b"> 75 ans</label>
+
+<label class="answer"><input type="radio" name="q4" value="c"> 100 ans</label>
+
+</div>
+
+<div class="question">
+
+<p><strong>5. Quelle leçon pouvons-nous retenir de son histoire ?</strong></p>
+
+<label class="answer"><input type="radio" name="q5" value="a"> Il ne faut jamais changer ses habitudes</label>
+
+<label class="answer"><input type="radio" name="q5" value="b"> Il faut tout faire seul</label>
+
+<label class="answer"><input type="radio" name="q5" value="c"> Nous pouvons faire confiance à Dieu et avancer avec courage</label>
+
+</div>
+
+<button type="submit">Voir mon résultat</button>
+
+<button type="button" id="restart">Recommencer</button>
+
+</form>
+
+<div id="resultat" role="status" aria-live="polite"></div>
+
+</section>
+
+<section>
+
+<h2>🌱 Un moment pour réfléchir</h2>
+
+<p>Abraham a accepté de partir vers un pays qu'il ne connaissait pas encore.</p>
+
+<p>Et toi, est-ce facile pour toi de faire confiance lorsque tu ne sais pas ce qui va arriver ?</p>
+
+<p>Dans quelle situation pourrais-tu avoir besoin de courage et de confiance en Dieu ?</p>
+
+<label for="reflection"><strong>Écris ta réflexion :</strong></label>
+
+<textarea id="reflection" placeholder="Je réfléchis à ce que l'histoire d'Abraham m'apprend..."></textarea>
+
+</section>
+
+<section>
+
+<h2>🙏 Une prière</h2>
+
+<div class="prayer">
+
+<p>Seigneur notre Dieu,</p>
+
+<p>Merci pour l'histoire d'Abraham et pour son exemple de confiance.</p>
+
+<p>Aide-nous à écouter ta parole, à avancer avec courage et à ne pas avoir peur lorsque le chemin est nouveau.</p>
+
+<p>Apprends-nous à te faire confiance chaque jour et à garder l'espérance dans notre cœur.</p>
+
+<p>Guide nos pas et accompagne nos projets.</p>
+
+<p>Amen.</p>
+
+</div>
+
+</section>
+
+<div class="navigation">
+
+<a class="nav-button" href="personnages.html">← Retour aux personnages</a>
+
+<a class="nav-button" href="univers.html">← Retour à l'univers</a>
+
+</div>
+
+</main>
+
+<script>
+
+const quiz = document.getElementById("quiz");
+
+const resultat = document.getElementById("resultat");
+
+const bonnesReponses = {
+
+  q1: "b",
+
+  q2: "c",
+
+  q3: "a",
+
+  q4: "b",
+
+  q5: "c"
+
+};
+
+quiz.addEventListener("submit", function(event) {
+
+  event.preventDefault();
+
+  let score = 0;
+
+  let repondu = 0;
+
+  for (const question in bonnesReponses) {
+
+    const choix = quiz.querySelector(
+
+      'input[name="' + question + '"]:checked'
+
+    );
+
+    if (choix) {
+
+      repondu++;
+
+      if (choix.value === bonnesReponses[question]) {
+
+        score++;
+
+      }
+
+    }
+
+  }
+
+  if (repondu < 5) {
+
+    resultat.textContent =
+
+      "Tu as répondu à " + repondu +
+
+      " question(s) sur 5. Réponds à toutes les questions pour découvrir ton résultat.";
+
+    return;
+
+  }
+
+  let message = "";
+
+  if (score === 5) {
+
+    message = "Bravo ! Tu as tout compris ! 🌟";
+
+  } else if (score >= 3) {
+
+    message = "Très bien ! Continue à apprendre ! 💛";
+
+  } else {
+
+    message = "Continue tes efforts ! Relis l'histoire et réessaie ! 🌱";
+
+  }
+
+  resultat.textContent =
+
+    "Ton résultat : " + score + " / 5. " + message;
+
+});
+
+document.getElementById("restart").addEventListener("click", function() {
+
+  quiz.reset();
+
+  resultat.textContent = "";
+
+});
+
+</script>
+
+</body>
+
+</html>
