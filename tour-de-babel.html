@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Découvre l'histoire de la tour de Babel et les enseignements de Genèse 11.">
+
+<title>La tour de Babel - La Parole Vivante</title>
+
+<style>
+
+* {
+
+  box-sizing: border-box;
+
+}
+
+body {
+
+  margin: 0;
+
+  padding: 25px 15px 40px;
+
+  font-family: Georgia, serif;
+
+  color: #493719;
+
+  background: linear-gradient(180deg, #fffdf6, #f7ebc9);
+
+  line-height: 1.7;
+
+}
+
+.skip-link {
+
+  position: absolute;
+
+  left: -9999px;
+
+  top: 10px;
+
+  background: white;
+
+  padding: 12px;
+
+  z-index: 10;
+
+}
+
+.skip-link:focus {
+
+  left: 10px;
+
+}
+
+header {
+
+  max-width: 850px;
+
+  margin: auto;
+
+  text-align: center;
+
+}
+
+h1 {
+
+  color: #bd872c;
+
+  font-size: clamp(2rem, 7vw, 3rem);
+
+  margin-bottom: 5px;
+
+}
+
+.subtitle {
+
+  font-style: italic;
+
+  color: #806438;
+
+}
+
+.illustration {
+
+  max-width: 850px;
+
+  margin: 25px auto;
+
+  min-height: 250px;
+
+  border: 9px solid #d9ad56;
+
+  border-radius: 28px;
+
+  background: linear-gradient(180deg, #fce9bd, #dba65d);
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  padding: 20px;
+
+  text-align: center;
+
+}
+
+.illustration .emoji {
+
+  font-size: clamp(5rem, 20vw, 9rem);
+
+  line-height: 1.2;
+
+}
+
+.illustration p {
+
+  font-size: 1.1rem;
+
+  font-weight: bold;
+
+  margin-bottom: 0;
+
+}
+
+main {
+
+  max-width: 850px;
+
+  margin: auto;
+
+}
+
+section {
+
+  background: #fffdfb;
+
+  border: 2px solid #e3ad43;
+
+  border-radius: 30px;
+
+  padding: 25px;
+
+  margin: 30px 0;
+
+}
+
+h2 {
+
+  color: #a87525;
+
+  margin-top: 0;
+
+}
+
+h3 {
+
+  color: #956622;
+
+}
+
+.story-card {
+
+  background: #fff6e3;
+
+  border-radius: 18px;
+
+  padding: 18px;
+
+  margin: 18px 0;
+
+}
+
+.lesson {
+
+  background: #fff8e9;
+
+  border-left: 5px solid #d9a441;
+
+  padding: 15px;
+
+  margin: 15px 0;
+
+  border-radius: 8px;
+
+}
+
+.question {
+
+  padding: 17px 0;
+
+  border-bottom: 1px solid #ead9b7;
+
+}
+
+.question:last-child {
+
+  border-bottom: none;
+
+}
+
+label.answer {
+
+  display: block;
+
+  padding: 9px;
+
+  margin: 7px 0;
+
+  border-radius: 10px;
+
+  background: #fff8e9;
+
+  cursor: pointer;
+
+}
+
+label.answer:focus-within {
+
+  outline: 3px solid #bd872c;
+
+}
+
+input[type="radio"] {
+
+  margin-right: 8px;
+
+  accent-color: #a87525;
+
+}
+
+button, .nav-button {
+
+  display: inline-block;
+
+  border: none;
+
+  border-radius: 25px;
+
+  padding: 13px 22px;
+
+  margin: 8px 5px;
+
+  background: #b98735;
+
+  color: white;
+
+  font-family: Georgia, serif;
+
+  font-size: 1rem;
+
+  text-decoration: none;
+
+  cursor: pointer;
+
+}
+
+button:hover, .nav-button:hover {
+
+  background: #91621e;
+
+}
+
+button:focus-visible, a:focus-visible {
+
+  outline: 3px solid #493719;
+
+  outline-offset: 4px;
+
+}
+
+#resultat {
+
+  margin-top: 20px;
+
+  font-weight: bold;
+
+  padding: 15px;
+
+  background: #fff6e3;
+
+  border-radius: 12px;
+
+}
+
+textarea {
+
+  width: 100%;
+
+  min-height: 120px;
+
+  padding: 13px;
+
+  border: 2px solid #d9bd82;
+
+  border-radius: 12px;
+
+  font-family: Georgia, serif;
+
+  font-size: 1rem;
+
+  color: #493719;
+
+  background: #fffdfb;
+
+}
+
+.prayer {
+
+  font-style: italic;
+
+  background: #fff6e3;
+
+  border-radius: 18px;
+
+  padding: 20px;
+
+}
+
+.navigation {
+
+  text-align: center;
+
+  margin: 35px auto 10px;
+
+}
+
+@media (max-width: 600px) {
+
+  body {
+
+    padding: 20px 12px 35px;
+
+  }
+
+  section {
+
+    padding: 19px;
+
+  }
+
+  .illustration {
+
+    min-height: 210px;
+
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  *, *::before, *::after {
+
+    scroll-behavior: auto !important;
+
+    animation: none !important;
+
+    transition: none !important;
+
+  }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+<header>
+
+  <h1>La tour de Babel</h1>
+
+  <p class="subtitle">Quand les hommes voulurent atteindre le ciel</p>
+
+  <p><strong>Référence biblique : Genèse 11:1-9</strong></p>
+
+</header>
+
+<div class="illustration" role="img" aria-label="Illustration symbolique d'une grande tour de briques construite vers le ciel">
+
+  <div class="emoji" aria-hidden="true">🏗️🏛️</div>
+
+  <p>La tour de Babel</p>
+
+</div>
+
+<main id="contenu">
+
+<section>
+
+<h2>📖 Découvrons l'histoire</h2>
+
+<div class="story-card">
+
+<h3>Un seul langage</h3>
+
+<p>Après le déluge, les hommes parlaient tous la même langue. Ils voyageaient ensemble et s'installèrent dans une plaine du pays de Schinear.</p>
+
+</div>
+
+<div class="story-card">
+
+<h3>Un grand projet</h3>
+
+<p>Les hommes décidèrent de construire une ville et une tour dont le sommet toucherait le ciel. Ils voulaient se faire un nom et ne pas être dispersés sur toute la terre.</p>
+
+<p>Ils fabriquèrent des briques et les utilisèrent pour bâtir leur ville et leur tour.</p>
+
+</div>
+
+<div class="story-card">
+
+<h3>Dieu intervient</h3>
+
+<p>Dieu vit leur projet. Il constata que les hommes parlaient tous la même langue et qu'ils étaient unis dans leur entreprise.</p>
+
+<p>Alors, il confondit leur langage : les hommes ne se comprenaient plus les uns les autres.</p>
+
+</div>
+
+<div class="story-card">
+
+<h3>La dispersion</h3>
+
+<p>La construction de la ville s'arrêta. Les hommes furent dispersés sur toute la terre et la ville reçut le nom de Babel, car c'est là que Dieu avait confondu leur langage.</p>
+
+</div>
+
+<p><strong>À retenir :</strong> Cette histoire nous invite à réfléchir à l'orgueil humain, à nos intentions et à la place de Dieu dans nos projets.</p>
+
+</section>
+
+<section>
+
+<h2>💛 Les enseignements à retenir</h2>
+
+<div class="lesson">
+
+<strong>1. L'humilité est importante.</strong>
+
+<p>Nous ne devons pas chercher à être plus grands que les autres ni agir uniquement pour notre propre gloire.</p>
+
+</div>
+
+<div class="lesson">
+
+<strong>2. Nos intentions comptent.</strong>
+
+<p>Avant de réaliser un projet, demandons-nous pourquoi nous le faisons et si nos intentions sont bonnes.</p>
+
+</div>
+
+<div class="lesson">
+
+<strong>3. L'unité doit servir le bien.</strong>
+
+<p>Être unis est une force précieuse lorsque nous travaillons ensemble avec amour, respect et de bonnes intentions.</p>
+
+</div>
+
+<div class="lesson">
+
+<strong>4. Dieu connaît nos cœurs.</strong>
+
+<p>Nous pouvons lui confier nos projets et lui demander de nous guider.</p>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>🧠 Testons nos connaissances</h2>
+
+<p>Réponds aux cinq questions pour voir ce que tu as retenu de l'histoire.</p>
+
+<form id="quiz">
+
+<div class="question">
+
+<p><strong>1. Quelle langue les hommes parlaient-ils au début de l'histoire ?</strong></p>
+
+<label class="answer"><input type="radio" name="q1" value="a"> Plusieurs langues différentes</label>
+
+<label class="answer"><input type="radio" name="q1" value="b"> Une seule langue</label>
+
+<label class="answer"><input type="radio" name="q1" value="c"> Aucune langue</label>
+
+</div>
+
+<div class="question">
+
+<p><strong>2. Que voulaient construire les hommes ?</strong></p>
+
+<label class="answer"><input type="radio" name="q2" value="a"> Un bateau</label>
+
+<label class="answer"><input type="radio" name="q2" value="b"> Un temple dans le désert</label>
+
+<label class="answer"><input type="radio" name="q2" value="c"> Une ville et une grande tour</label>
+
+</div>
+
+<div class="question">
+
+<p><strong>3. Pourquoi voulaient-ils construire cette tour ?</strong></p>
+
+<label class="answer"><input type="radio" name="q3" value="a"> Pour se faire un nom et éviter d'être dispersés</label>
+
+<label class="answer"><input type="radio" name="q3" value="b"> Pour protéger les animaux</label>
+
+<label class="answer"><input type="radio" name="q3" value="c"> Pour construire une arche</label>
+
+</div>
+
+<div class="question">
+
+<p><strong>4. Que fit Dieu ?</strong></p>
+
+<label class="answer"><input type="radio" name="q4" value="a"> Il leur donna des ailes</label>
+
+<label class="answer"><input type="radio" name="q4" value="b"> Il confondit leur langage</label>
+
+<label class="answer"><input type="radio" name="q4" value="c"> Il leur donna des briques</label>
+
+</div>
+
+<div class="question">
+
+<p><strong>5. Quelle leçon pouvons-nous retenir ?</strong></p>
+
+<label class="answer"><input type="radio" name="q5" value="a"> L'orgueil est toujours une bonne chose</label>
+
+<label class="answer"><input type="radio" name="q5" value="b"> Il faut toujours vouloir être supérieur</label>
+
+<label class="answer"><input type="radio" name="q5" value="c"> L'humilité et les bonnes intentions sont importantes</label>
+
+</div>
+
+<button type="submit">Voir mon résultat</button>
+
+<button type="button" id="restart">Recommencer</button>
+
+</form>
+
+<div id="resultat" role="status" aria-live="polite"></div>
+
+</section>
+
+<section>
+
+<h2>🌱 Un moment pour réfléchir</h2>
+
+<p>Et toi, lorsque tu réalises quelque chose, est-ce pour aider les autres ou seulement pour être admiré ?</p>
+
+<p>Comment peux-tu montrer de l'humilité et de l'amour dans tes actions quotidiennes ?</p>
+
+<label for="reflection"><strong>Écris ta réflexion :</strong></label>
+
+<textarea id="reflection" placeholder="Je réfléchis à ce que cette histoire m'apprend..."></textarea>
+
+</section>
+
+<section>
+
+<h2>🙏 Une prière</h2>
+
+<div class="prayer">
+
+<p>Seigneur notre Dieu,</p>
+
+<p>Apprends-nous à rester humbles et à ne pas laisser l'orgueil diriger nos vies.</p>
+
+<p>Aide-nous à réaliser de belles choses avec de bonnes intentions, à respecter les autres et à travailler ensemble dans l'amour.</p>
+
+<p>Guide nos projets et apprends-nous à rechercher ce qui est juste et bon.</p>
+
+<p>Amen.</p>
+
+</div>
+
+</section>
+
+<div class="navigation">
+
+<a class="nav-button" href="personnages.html">← Retour aux personnages</a>
+
+<a class="nav-button" href="univers.html">← Retour à l'univers</a>
+
+</div>
+
+</main>
+
+<script>
+
+const quiz = document.getElementById("quiz");
+
+const resultat = document.getElementById("resultat");
+
+const bonnesReponses = {
+
+  q1: "b",
+
+  q2: "c",
+
+  q3: "a",
+
+  q4: "b",
+
+  q5: "c"
+
+};
+
+quiz.addEventListener("submit", function(event) {
+
+  event.preventDefault();
+
+  let score = 0;
+
+  let repondu = 0;
+
+  for (const question in bonnesReponses) {
+
+    const choix = quiz.querySelector(
+
+      'input[name="' + question + '"]:checked'
+
+    );
+
+    if (choix) {
+
+      repondu++;
+
+      if (choix.value === bonnesReponses[question]) {
+
+        score++;
+
+      }
+
+    }
+
+  }
+
+  if (repondu < 5) {
+
+    resultat.textContent =
+
+      "Tu as répondu à " + repondu +
+
+      " question(s) sur 5. Réponds à toutes les questions pour découvrir ton résultat.";
+
+    return;
+
+  }
+
+  let message = "";
+
+  if (score === 5) {
+
+    message = "Bravo ! Tu as tout compris ! 🌟";
+
+  } else if (score >= 3) {
+
+    message = "Très bien ! Continue à apprendre ! 💛";
+
+  } else {
+
+    message = "Continue tes efforts ! Relis l'histoire et réessaie ! 🌱";
+
+  }
+
+  resultat.textContent =
+
+    "Ton résultat : " + score + " / 5. " + message;
+
+});
+
+document.getElementById("restart").addEventListener("click", function() {
+
+  quiz.reset();
+
+  resultat.textContent = "";
+
+});
+
+</script>
+
+</body>
+
+</html>
