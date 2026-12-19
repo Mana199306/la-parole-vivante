@@ -1,234 +1,296 @@
-
-
 <!DOCTYPE html>
 
 <html lang="fr">
 
 <head>
 
-<meta charset="UTF-8">
+  <meta charset="UTF-8">
 
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Jésus-Christ - La Parole Vivante</title>
+  <meta name="description" content="Découvre l'histoire de Jésus, son amour, ses enseignements et les leçons de sa vie.">
 
-<style>
+  <title>Jésus - La Parole Vivante</title>
 
-body {
+  <style>
 
-  margin: 0;
+    * {
 
-  padding: 20px 12px;
+      box-sizing: border-box;
 
-  font-family: Georgia, serif;
+    }
 
-  color: #493719;
+    body {
 
-  text-align: center;
+      margin: 0;
 
-  background: linear-gradient(180deg, #fffdf5, #f5e8c8, #fffdf5);
+      padding: 20px;
 
-  line-height: 1.7;
+      font-family: Georgia, serif;
 
-}
+      color: #493719;
 
-h1, h2, h3 {
+      background: linear-gradient(180deg, #fffaf0, #f5e7c9);
 
-  color: #b8862d;
+      line-height: 1.7;
 
-}
+    }
 
-h1 {
+    main {
 
-  font-size: 34px;
+      max-width: 850px;
 
-}
+      margin: auto;
 
-.portrait {
+    }
 
-  width: 100%;
+    h1, h2 {
 
-  max-width: 340px;
+      color: #9b7027;
 
-  height: auto;
+      text-align: center;
 
-  border-radius: 18px;
+    }
 
-  border: 3px solid #d9ad52;
+    h1 {
 
-  box-shadow: 0 5px 15px #8b713c30;
+      margin-bottom: 10px;
 
-  margin: 15px auto;
+    }
 
-}
+    .intro {
 
-.introduction {
+      text-align: center;
 
-  max-width: 850px;
+      margin-bottom: 25px;
 
-  margin: 15px auto 25px;
+    }
 
-}
+    .portrait {
 
-.carte, .lecons, .questions, .priere, .quiz {
+      display: block;
 
-  max-width: 850px;
+      width: 100%;
 
-  margin: 25px auto;
+      max-width: 320px;
 
-  padding: 22px;
+      height: auto;
 
-  background: rgba(255,255,255,0.88);
+      margin: 20px auto 30px;
 
-  border: 1px solid #d9ad52;
+      border: 3px solid #d4af62;
 
-  border-radius: 18px;
+      border-radius: 18px;
 
-  box-shadow: 0 4px 12px #8b713c18;
+      box-shadow: 0 5px 15px rgba(120, 85, 30, 0.15);
 
-  text-align: left;
+    }
 
-}
+    section {
 
-button, .retour {
+      margin: 22px 0;
 
-  display: inline-block;
+      padding: 22px;
 
-  background: linear-gradient(135deg, #ffe6a1, #d9ad52);
+      background: rgba(255, 255, 255, 0.72);
 
-  color: #493719;
+      border: 1px solid #dfc58e;
 
-  border: 0;
+      border-radius: 16px;
 
-  border-radius: 14px;
+      box-shadow: 0 4px 12px rgba(120, 85, 30, 0.08);
 
-  padding: 14px 20px;
+    }
 
-  margin: 8px;
+    section h2 {
 
-  font-size: 17px;
+      margin-top: 0;
 
-  font-weight: bold;
+    }
 
-  text-decoration: none;
+    .quiz-question {
 
-  cursor: pointer;
+      font-weight: bold;
 
-  font-family: Georgia, serif;
+      margin-bottom: 15px;
 
-}
+    }
 
-button:hover, .retour:hover {
+    .answer {
 
-  filter: brightness(1.04);
+      display: block;
 
-}
+      width: 100%;
 
-.question {
+      margin: 10px 0;
 
-  margin: 20px 0;
+      padding: 13px;
 
-  padding: 15px;
+      color: #493719;
 
-  background: #fffaf0;
+      background: #f6e8c7;
 
-  border-radius: 12px;
+      border: 1px solid #c8a45d;
 
-  border: 1px solid #ead39c;
+      border-radius: 10px;
 
-}
+      font-size: 16px;
 
-.reponse {
+      font-family: inherit;
 
-  display: block;
+      text-align: left;
 
-  width: 100%;
+      cursor: pointer;
 
-  text-align: left;
+      transition: background 0.2s;
 
-  margin: 8px 0;
+    }
 
-  background: #fff0cc;
+    .answer:hover:not(:disabled) {
 
-  border: 1px solid #d9ad52;
+      background: #ead5a5;
 
-  font-size: 16px;
+    }
 
-}
+    .answer:disabled {
 
-.reponse:disabled {
+      cursor: default;
 
-  opacity: 0.85;
+      opacity: 1;
 
-  cursor: default;
+    }
 
-}
+    .answer.correct {
 
-.feedback {
+      background: #dcebd5;
 
-  font-weight: bold;
+      border-color: #6c985d;
 
-  margin-top: 10px;
+    }
 
-}
+    .answer.incorrect {
 
-#resultat {
+      background: #f4dada;
 
-  font-size: 20px;
+      border-color: #bd7777;
 
-  font-weight: bold;
+    }
 
-  color: #8a641c;
+    #feedback {
 
-  margin-top: 20px;
+      margin-top: 15px;
 
-}
+      font-weight: bold;
 
-.navigation {
+    }
 
-  max-width: 850px;
+    #score {
 
-  margin: 35px auto 15px;
+      text-align: center;
 
-  padding: 15px;
+      font-weight: bold;
 
-  text-align: center;
+      color: #9b7027;
 
-}
+      margin-top: 15px;
 
-@media (max-width: 480px) {
+    }
 
-  h1 {
+    .quiz-controls {
 
-    font-size: 29px;
+      display: flex;
 
-  }
+      justify-content: center;
 
-  .carte, .lecons, .questions, .priere, .quiz {
+      gap: 12px;
 
-    padding: 17px;
+      flex-wrap: wrap;
 
-  }
+      margin-top: 20px;
 
-  button, .retour {
+    }
 
-    font-size: 16px;
+    .gold-button {
 
-  }
+      display: inline-block;
 
-}
+      padding: 12px 20px;
 
-</style>
+      background: #f6e8c7;
+
+      color: #493719;
+
+      border: 1px solid #c8a45d;
+
+      border-radius: 10px;
+
+      text-decoration: none;
+
+      font-family: inherit;
+
+      font-size: 16px;
+
+      cursor: pointer;
+
+    }
+
+    .gold-button:hover {
+
+      background: #ead5a5;
+
+    }
+
+    .navigation {
+
+      display: flex;
+
+      justify-content: center;
+
+      gap: 15px;
+
+      flex-wrap: wrap;
+
+      margin: 35px 0 15px;
+
+    }
+
+    .hidden {
+
+      display: none;
+
+    }
+
+    @media (max-width: 600px) {
+
+      body {
+
+        padding: 14px;
+
+      }
+
+      section {
+
+        padding: 17px;
+
+      }
+
+    }
+
+  </style>
 
 </head>
 
 <body>
 
-<header>
+<main>
 
-  <h1>Jésus-Christ</h1>
+  <h1>Jésus</h1>
 
-  <p><strong>Le Fils de Dieu, le Sauveur du monde</strong></p>
+  <p class="intro">
+
+    Le Fils de Dieu, notre Sauveur, venu nous révéler l'amour de Dieu.
+
+  </p>
 
   <img
 
@@ -236,557 +298,525 @@ button:hover, .retour:hover {
 
     src="E9E07FC5-11FD-47B5-BE02-45B46E59B0AF.jpg"
 
-    alt="Portrait de Jésus-Christ"
-
-    loading="lazy"
+    alt="Portrait de Jésus"
 
   >
 
-  <div class="introduction">
+  <section>
+
+    <h2>L'histoire de Jésus</h2>
 
     <p>
 
-      Jésus est au cœur de la foi chrétienne.
+      Jésus est né à Bethléhem. Sa mère, Marie, et Joseph l'ont accueilli
 
-      Par ses paroles, ses miracles, son amour,
+      dans une humble étable, car il n'y avait pas de place pour eux dans
 
-      sa mort et sa résurrection, il nous révèle
+      l'hôtellerie. Des bergers sont venus le voir après avoir reçu
 
-      l'amour de Dieu et nous appelle à marcher
-
-      sur le chemin de la vérité.
+      l'annonce d'un ange.
 
     </p>
 
-  </div>
+    <p>
 
-</header>
+      Jésus a grandi à Nazareth. Dès son enfance, il aimait écouter
 
-<section class="carte">
+      et enseigner la Parole de Dieu. À l'âge adulte, il a commencé
 
-  <h2>📖 L'histoire de Jésus-Christ</h2>
+      son ministère après avoir été baptisé par Jean-Baptiste.
 
-  <h3>1. La naissance de Jésus</h3>
+    </p>
 
-  <p>
+    <p>
 
-    Jésus est né à Bethléem. Sa mère, Marie, et Joseph
+      Jésus a parcouru de nombreux villages pour annoncer le Royaume
 
-    étaient venus dans cette ville pour le recensement.
+      de Dieu. Il enseignait avec sagesse, racontait des paraboles
 
-    Jésus fut couché dans une mangeoire, car il n'y avait
+      et invitait les hommes et les femmes à aimer Dieu et leur prochain.
 
-    pas de place pour eux dans la salle d'hébergement.
+    </p>
 
-  </p>
+    <p>
 
-  <p>
+      Il a guéri des malades, rendu la vue à des aveugles, accueilli
 
-    Des anges annoncèrent sa naissance à des bergers,
+      les personnes rejetées et nourri une foule avec cinq pains
 
-    qui vinrent ensuite voir l'enfant.
+      et deux poissons. Il a montré la compassion et la puissance de Dieu.
 
-  </p>
+    </p>
 
-  <p><strong>Références bibliques :</strong> Matthieu 1:18-25 ; Luc 2:1-20.</p>
+    <p>
 
-  <h3>2. Jésus grandit à Nazareth</h3>
+      Jésus a choisi douze disciples pour l'accompagner et apprendre
 
-  <p>
+      de lui. Il leur enseignait à servir les autres, à pardonner
 
-    Jésus grandit auprès de Marie et Joseph.
+      et à vivre dans la foi.
 
-    À douze ans, il se rendit avec eux à Jérusalem
+    </p>
 
-    pour la fête de la Pâque. Après l'avoir cherché,
+    <p>
 
-    ses parents le retrouvèrent dans le Temple,
+      Mais certains chefs religieux se sont opposés à lui. Jésus
 
-    au milieu des enseignants.
+      a été arrêté, condamné et crucifié. Il a donné sa vie par amour
 
-  </p>
+      pour le monde.
 
-  <p>
+    </p>
 
-    Jésus grandissait en sagesse, en stature
+    <p>
 
-    et en grâce devant Dieu et devant les hommes.
+      Le troisième jour, le tombeau a été trouvé vide : Jésus était
 
-  </p>
+      ressuscité ! Il est apparu à ses disciples et leur a donné
 
-  <p><strong>Référence biblique :</strong> Luc 2:41-52.</p>
+      la mission d'annoncer la Bonne Nouvelle.
 
-  <h3>3. Jésus est baptisé et commence sa mission</h3>
+    </p>
 
-  <p>
+    <p>
 
-    Jésus vint auprès de Jean-Baptiste pour être baptisé
+      L'histoire de Jésus nous révèle l'amour de Dieu, le pardon,
 
-    dans le Jourdain. Après son baptême, l'Esprit de Dieu
+      l'espérance et la promesse de la vie éternelle.
 
-    descendit sur lui comme une colombe et une voix du ciel
+    </p>
 
-    déclara qu'il était le Fils bien-aimé de Dieu.
+    <p>
 
-  </p>
+      <strong>Références bibliques :</strong>
 
-  <p>
+      Matthieu 1–28 ; Marc 1–16 ; Luc 1–24 ; Jean 1–21.
 
-    Jésus commença ensuite à annoncer la Bonne Nouvelle
+    </p>
 
-    du royaume de Dieu et à appeler des disciples
+  </section>
 
-    à le suivre.
+  <section>
 
-  </p>
+    <h2>Ce que nous retenons</h2>
 
-  <p><strong>Références bibliques :</strong> Matthieu 3:13-17 ; Marc 1:14-20.</p>
+    <p>
 
-  <h3>4. Jésus enseigne l'amour et le pardon</h3>
+      Jésus nous a montré comment aimer Dieu et aimer notre prochain.
 
-  <p>
+      Il a accueilli les personnes rejetées, pardonné, guéri les malades
 
-    Jésus enseignait aux foules à aimer Dieu et leur prochain.
+      et enseigné la vérité.
 
-    Il demanda aussi d'aimer ses ennemis, de pardonner
+    </p>
 
-    et de ne pas juger les autres avec hypocrisie.
+    <p>
 
-  </p>
+      Sa mort et sa résurrection sont au cœur de la foi chrétienne.
 
-  <p>
+      Elles nous rappellent que l'amour de Dieu est plus fort que
 
-    Dans son enseignement, il rappela que nous devons traiter
+      le péché et la mort.
 
-    les autres comme nous aimerions être traités.
+    </p>
 
-  </p>
+    <p>
 
-  <p><strong>Références bibliques :</strong> Matthieu 5:43-48 ; 6:14-15 ; 7:12.</p>
+      Jésus nous appelle à suivre son exemple, à aimer, à pardonner,
 
-  <h3>5. Jésus accomplit des miracles</h3>
+      à servir et à garder confiance en Dieu.
 
-  <p>
+    </p>
 
-    Jésus accomplit de nombreux miracles.
+  </section>
 
-    Il guérit des malades, rendit la vue à des aveugles,
+  <section id="quiz">
 
-    calma une tempête et nourrit une foule avec
+    <h2>Quiz : connais-tu l'histoire de Jésus ?</h2>
 
-    cinq pains et deux poissons.
+    <p id="progress"></p>
 
-  </p>
+    <p id="question" class="quiz-question"></p>
 
-  <p>
+    <div id="answers"></div>
 
-    Ces signes témoignaient de sa compassion,
+    <p id="feedback" aria-live="polite"></p>
 
-    de son autorité et de la puissance de Dieu.
+    <p id="score" aria-live="polite"></p>
 
-  </p>
+    <div class="quiz-controls">
 
-  <p><strong>Références bibliques :</strong> Marc 4:35-41 ; Jean 6:1-14 ; Marc 10:46-52.</p>
+      <button id="nextButton" class="gold-button hidden" type="button">
 
-  <h3>6. Jésus accueille les personnes rejetées</h3>
+        Question suivante
 
-  <p>
+      </button>
 
-    Jésus allait vers les personnes que beaucoup évitaient.
+      <button id="restartButton" class="gold-button hidden" type="button">
 
-    Il parlait avec les personnes méprisées,
+        Recommencer le quiz
 
-    accueillait les enfants et prenait soin des personnes
+      </button>
 
-    souffrantes.
+    </div>
 
-  </p>
+  </section>
 
-  <p>
+  <section>
 
-    Il montrait que chaque personne a de la valeur
+    <h2>Les leçons à retenir</h2>
 
-    et mérite d'être traitée avec amour et dignité.
+    <ul>
 
-  </p>
+      <li>Aimer Dieu de tout son cœur.</li>
 
-  <p><strong>Références bibliques :</strong> Marc 10:13-16 ; Luc 19:1-10 ; Jean 4:1-30.</p>
+      <li>Aimer son prochain comme soi-même.</li>
 
-  <h3>7. Jésus partage son dernier repas avec ses disciples</h3>
+      <li>Pardonner, même lorsque cela est difficile.</li>
 
-  <p>
+      <li>Aider les personnes dans le besoin.</li>
 
-    Avant son arrestation, Jésus partagea un repas
+      <li>Rester humble et servir les autres.</li>
 
-    avec ses disciples. Il prit du pain et une coupe,
+      <li>Garder la foi et l'espérance en Dieu.</li>
 
-    leur donna des instructions et leur montra
+      <li>Suivre les enseignements de Jésus dans sa vie quotidienne.</li>
 
-    l'importance de se souvenir de lui.
+    </ul>
 
-  </p>
+  </section>
 
-  <p>
+  <section>
 
-    Il leur lava aussi les pieds pour leur enseigner
+    <h2>Les questions à se poser</h2>
 
-    l'humilité et le service.
+    <ul>
 
-  </p>
+      <li>Est-ce que je prends du temps pour Dieu chaque jour ?</li>
 
-  <p><strong>Références bibliques :</strong> Luc 22:14-20 ; Jean 13:1-17.</p>
+      <li>Est-ce que je traite les autres avec amour et respect ?</li>
 
-  <h3>8. Jésus meurt sur la croix</h3>
+      <li>Est-ce que je sais pardonner à ceux qui m'ont blessé ?</li>
 
-  <p>
+      <li>Comment puis-je aider une personne qui en a besoin ?</li>
 
-    Jésus fut arrêté, condamné et crucifié.
+      <li>Est-ce que mes paroles et mes actions ressemblent à celles de Jésus ?</li>
 
-    Il donna sa vie sur la croix. Sa mort est au centre
+      <li>Est-ce que je garde confiance en Dieu dans les moments difficiles ?</li>
 
-    du message chrétien : par lui, Dieu offre
+    </ul>
 
-    le pardon et la réconciliation.
+  </section>
 
-  </p>
+  <section>
 
-  <p><strong>Références bibliques :</strong> Matthieu 27:27-56 ; Luc 23:32-49.</p>
+    <h2>Une prière</h2>
 
-  <h3>9. Jésus ressuscite</h3>
+    <p>
 
-  <p>
+      Seigneur Jésus,
 
-    Le premier jour de la semaine, des femmes se rendirent
+    </p>
 
-    au tombeau et découvrirent qu'il était vide.
+    <p>
 
-    Des anges leur annoncèrent que Jésus était ressuscité.
+      Merci pour ton amour, pour tes enseignements et pour le sacrifice
 
-  </p>
+      que tu as fait pour nous.
 
-  <p>
+    </p>
 
-    Jésus apparut ensuite à ses disciples.
+    <p>
 
-    La résurrection est au cœur de l'espérance chrétienne :
+      Apprends-moi à aimer comme tu aimes, à pardonner comme tu pardonnes
 
-    elle proclame que la mort n'a pas eu le dernier mot.
+      et à aider ceux qui en ont besoin.
 
-  </p>
+    </p>
 
-  <p><strong>Références bibliques :</strong> Matthieu 28:1-10 ; Luc 24:1-12 ; 1 Corinthiens 15:3-8.</p>
+    <p>
 
-  <h3>10. Jésus monte au ciel</h3>
+      Guide mes pas chaque jour. Donne-moi la force de faire le bien,
 
-  <p>
+      la sagesse de suivre ta Parole et la foi de ne jamais perdre espoir.
 
-    Après sa résurrection, Jésus passa du temps avec ses disciples
+    </p>
 
-    et leur donna la mission d'annoncer la Bonne Nouvelle.
+    <p>
 
-    Puis il fut élevé au ciel sous leurs yeux.
+      Merci pour ta résurrection et pour l'espérance que tu nous donnes.
 
-  </p>
+    </p>
 
-  <p><strong>Références bibliques :</strong> Matthieu 28:16-20 ; Actes 1:1-11.</p>
+    <p>
 
-</section>
+      Amen.
 
-<section class="lecons">
+    </p>
 
-  <h2>🌿 Ce que nous retenons</h2>
+  </section>
 
-  <ul>
+  <nav class="navigation" aria-label="Navigation">
 
-    <li>Dieu nous aime et nous appelle à aimer notre prochain.</li>
+    <a class="gold-button" href="personnages.html">
 
-    <li>Le pardon permet de ne pas laisser la haine diriger notre cœur.</li>
+      ← Retour aux personnages
 
-    <li>L'humilité nous apprend à servir plutôt qu'à dominer.</li>
+    </a>
 
-    <li>Chaque personne mérite le respect et la dignité.</li>
+    <a class="gold-button" href="univers.html">
 
-    <li>La foi nous aide à garder l'espérance dans les épreuves.</li>
+      ← Retour à l'univers
 
-    <li>La résurrection de Jésus est au cœur de l'espérance chrétienne.</li>
+    </a>
 
-    <li>Nous sommes appelés à mettre en pratique les enseignements de Jésus.</li>
+  </nav>
 
-  </ul>
-
-</section>
-
-<section class="quiz">
-
-  <h2>🎯 Le quiz de Jésus</h2>
-
-  <p>Réponds aux cinq questions pour vérifier ce que tu as appris !</p>
-
-  <div class="question quiz-question" data-answer="1">
-
-    <p><strong>1. Dans quelle ville Jésus est-il né ?</strong></p>
-
-    <button class="reponse" data-choice="0">Nazareth</button>
-
-    <button class="reponse" data-choice="1">Bethléem</button>
-
-    <button class="reponse" data-choice="2">Jérusalem</button>
-
-    <p class="feedback" aria-live="polite"></p>
-
-  </div>
-
-  <div class="question quiz-question" data-answer="2">
-
-    <p><strong>2. Qui a baptisé Jésus ?</strong></p>
-
-    <button class="reponse" data-choice="0">Pierre</button>
-
-    <button class="reponse" data-choice="1">Paul</button>
-
-    <button class="reponse" data-choice="2">Jean-Baptiste</button>
-
-    <p class="feedback" aria-live="polite"></p>
-
-  </div>
-
-  <div class="question quiz-question" data-answer="0">
-
-    <p><strong>3. Que nous enseigne Jésus au sujet des autres ?</strong></p>
-
-    <button class="reponse" data-choice="0">À aimer et à pardonner</button>
-
-    <button class="reponse" data-choice="1">À mépriser les autres</button>
-
-    <button class="reponse" data-choice="2">À nous venger</button>
-
-    <p class="feedback" aria-live="polite"></p>
-
-  </div>
-
-  <div class="question quiz-question" data-answer="1">
-
-    <p><strong>4. Qu'est-il arrivé à Jésus après sa mort sur la croix ?</strong></p>
-
-    <button class="reponse" data-choice="0">Il est resté dans le tombeau</button>
-
-    <button class="reponse" data-choice="1">Il est ressuscité</button>
-
-    <button class="reponse" data-choice="2">Il est retourné à Nazareth</button>
-
-    <p class="feedback" aria-live="polite"></p>
-
-  </div>
-
-  <div class="question quiz-question" data-answer="2">
-
-    <p><strong>5. Quel geste Jésus a-t-il fait pour enseigner l'humilité à ses disciples ?</strong></p>
-
-    <button class="reponse" data-choice="0">Il leur a demandé de devenir rois</button>
-
-    <button class="reponse" data-choice="1">Il leur a demandé de se séparer</button>
-
-    <button class="reponse" data-choice="2">Il leur a lavé les pieds</button>
-
-    <p class="feedback" aria-live="polite"></p>
-
-  </div>
-
-  <p id="resultat" aria-live="polite">Score : 0 / 5</p>
-
-  <div style="text-align:center;">
-
-    <button type="button" id="recommencer">Recommencer le quiz</button>
-
-  </div>
-
-</section>
-
-<section class="lecons">
-
-  <h2>💛 Les leçons à retenir</h2>
-
-  <p><strong>L'amour :</strong> Jésus nous apprend à aimer notre prochain, même lorsque cela demande des efforts.</p>
-
-  <p><strong>Le pardon :</strong> nous pouvons choisir de pardonner et de rechercher la paix plutôt que la vengeance.</p>
-
-  <p><strong>L'humilité :</strong> Jésus a lavé les pieds de ses disciples pour montrer que servir les autres est une grande qualité.</p>
-
-  <p><strong>La compassion :</strong> Jésus prenait le temps d'écouter, d'accueillir et d'aider les personnes qui souffraient.</p>
-
-  <p><strong>L'espérance :</strong> la résurrection de Jésus nous rappelle que la mort n'a pas le dernier mot dans la foi chrétienne.</p>
-
-  <p><strong>La mission :</strong> Jésus invite ses disciples à partager la Bonne Nouvelle et à mettre ses enseignements en pratique.</p>
-
-</section>
-
-<section class="questions">
-
-  <h2>🤔 Les questions à se poser</h2>
-
-  <ol>
-
-    <li>Est-ce que j'aime les autres comme Jésus nous l'enseigne ?</li>
-
-    <li>Est-ce que je sais pardonner lorsque quelqu'un me fait du mal ?</li>
-
-    <li>Est-ce que je respecte chaque personne, même si elle est différente de moi ?</li>
-
-    <li>Est-ce que je prends le temps d'aider les personnes qui en ont besoin ?</li>
-
-    <li>Est-ce que je mets en pratique les paroles de Jésus dans ma vie ?</li>
-
-    <li>Qu'est-ce que l'histoire de Jésus change dans ma manière de vivre ?</li>
-
-  </ol>
-
-</section>
-
-<section class="priere">
-
-  <h2>🙏 Une prière</h2>
-
-  <p>Seigneur Jésus,</p>
-
-  <p>
-
-    Merci pour ton amour, pour tes enseignements
-
-    et pour le sacrifice que tu as accompli pour nous.
-
-    Merci de nous montrer le chemin de la vérité,
-
-    de la paix et du pardon.
-
-  </p>
-
-  <p>
-
-    Apprends-moi à aimer mon prochain, à pardonner,
-
-    à respecter chaque personne et à aider ceux
-
-    qui traversent des moments difficiles.
-
-  </p>
-
-  <p>
-
-    Donne-moi un cœur humble, rempli de foi,
-
-    de compassion et d'espérance.
-
-    Aide-moi à mettre tes paroles en pratique
-
-    chaque jour de ma vie.
-
-  </p>
-
-  <p>Amen.</p>
-
-</section>
-
-<section class="navigation">
-
-  <a class="retour" href="personnages.html">← Retour aux personnages</a>
-
-  <a class="retour" href="univers.html">← Retour à l'univers</a>
-
-</section>
+</main>
 
 <script>
 
-let score = 0;
+  const questions = [
 
-let reponsesDonnees = 0;
+    {
 
-const questionsQuiz = document.querySelectorAll(".quiz-question");
+      question: "Dans quelle ville Jésus est-il né ?",
 
-const resultat = document.getElementById("resultat");
+      answers: ["Nazareth", "Bethléhem", "Jérusalem"],
 
-questionsQuiz.forEach((question) => {
+      correct: 1,
 
-  const boutons = question.querySelectorAll(".reponse");
+      explanation: "Jésus est né à Bethléhem, comme l'annonçaient les Écritures."
 
-  const bonneReponse = Number(question.dataset.answer);
+    },
 
-  const feedback = question.querySelector(".feedback");
+    {
 
-  boutons.forEach((bouton) => {
+      question: "Qui a baptisé Jésus ?",
 
-    bouton.addEventListener("click", () => {
+      answers: ["Pierre", "Jean-Baptiste", "Paul"],
 
-      if (question.dataset.done === "true") return;
+      correct: 1,
 
-      question.dataset.done = "true";
+      explanation: "Jean-Baptiste a baptisé Jésus dans le Jourdain."
 
-      reponsesDonnees++;
+    },
 
-      const choix = Number(bouton.dataset.choice);
+    {
 
-      if (choix === bonneReponse) {
+      question: "Combien de disciples Jésus a-t-il choisis comme apôtres ?",
 
-        score++;
+      answers: ["Douze", "Sept", "Dix"],
 
-        feedback.textContent = "Bonne réponse ! Bravo ! 🌟";
+      correct: 0,
 
-      } else {
+      explanation: "Jésus a choisi douze apôtres pour l'accompagner."
 
-        feedback.textContent = "Ce n'est pas la bonne réponse. Continue d'apprendre ! 🌿";
+    },
 
-      }
+    {
 
-      boutons.forEach((b) => {
+      question: "Quel miracle Jésus a-t-il accompli avec cinq pains et deux poissons ?",
 
-        b.disabled = true;
+      answers: [
 
-      });
+        "Il a marché sur l'eau",
 
-      resultat.textContent = "Score : " + score + " / 5";
+        "Il a calmé la tempête",
 
-      if (reponsesDonnees === questionsQuiz.length) {
+        "Il a nourri une foule"
 
-        resultat.textContent =
+      ],
 
-          "Ton résultat : " + score + " / 5. " +
+      correct: 2,
 
-          (score === 5
+      explanation: "Jésus a multiplié les cinq pains et les deux poissons pour nourrir la foule."
 
-            ? "Excellent ! Tu as tout compris ! ❤️"
+    },
 
-            : "Bravo pour ta participation ! Tu peux recommencer pour progresser. 🌿");
+    {
+
+      question: "Que s'est-il passé le troisième jour après la mort de Jésus ?",
+
+      answers: [
+
+        "Jésus est ressuscité",
+
+        "Jésus est retourné à Nazareth",
+
+        "Les disciples ont quitté Jérusalem"
+
+      ],
+
+      correct: 0,
+
+      explanation: "Le troisième jour, Jésus est ressuscité : le tombeau était vide."
+
+    }
+
+  ];
+
+  let currentQuestion = 0;
+
+  let score = 0;
+
+  let answered = false;
+
+  const progress = document.getElementById("progress");
+
+  const questionElement = document.getElementById("question");
+
+  const answersElement = document.getElementById("answers");
+
+  const feedback = document.getElementById("feedback");
+
+  const scoreElement = document.getElementById("score");
+
+  const nextButton = document.getElementById("nextButton");
+
+  const restartButton = document.getElementById("restartButton");
+
+  function displayQuestion() {
+
+    answered = false;
+
+    const q = questions[currentQuestion];
+
+    progress.textContent =
+
+      "Question " + (currentQuestion + 1) + " sur " + questions.length;
+
+    questionElement.textContent = q.question;
+
+    answersElement.innerHTML = "";
+
+    feedback.textContent = "";
+
+    scoreElement.textContent = "Score : " + score + " / " + questions.length;
+
+    nextButton.classList.add("hidden");
+
+    restartButton.classList.add("hidden");
+
+    q.answers.forEach((answer, index) => {
+
+      const button = document.createElement("button");
+
+      button.type = "button";
+
+      button.className = "answer";
+
+      button.textContent = answer;
+
+      button.addEventListener("click", () => checkAnswer(index, button));
+
+      answersElement.appendChild(button);
+
+    });
+
+  }
+
+  function checkAnswer(selected, selectedButton) {
+
+    if (answered) return;
+
+    answered = true;
+
+    const q = questions[currentQuestion];
+
+    const buttons = answersElement.querySelectorAll("button");
+
+    buttons.forEach((button, index) => {
+
+      button.disabled = true;
+
+      if (index === q.correct) {
+
+        button.classList.add("correct");
 
       }
 
     });
 
+    if (selected === q.correct) {
+
+      score++;
+
+      feedback.textContent = "Bonne réponse ! " + q.explanation;
+
+    } else {
+
+      selectedButton.classList.add("incorrect");
+
+      feedback.textContent = "Ce n'est pas la bonne réponse. " + q.explanation;
+
+    }
+
+    scoreElement.textContent = "Score : " + score + " / " + questions.length;
+
+    if (currentQuestion < questions.length - 1) {
+
+      nextButton.classList.remove("hidden");
+
+    } else {
+
+      finishQuiz();
+
+    }
+
+  }
+
+  function finishQuiz() {
+
+    questionElement.textContent = "Quiz terminé !";
+
+    progress.textContent = "Tu as terminé les 5 questions.";
+
+    let message = "";
+
+    if (score === 5) {
+
+      message = "Bravo ! Tu as tout juste !";
+
+    } else if (score >= 3) {
+
+      message = "Très bien ! Continue à découvrir la Parole de Dieu.";
+
+    } else {
+
+      message = "Continue à apprendre ! Tu peux relire l'histoire et recommencer.";
+
+    }
+
+    feedback.textContent = message;
+
+    restartButton.classList.remove("hidden");
+
+  }
+
+  nextButton.addEventListener("click", () => {
+
+    if (currentQuestion < questions.length - 1) {
+
+      currentQuestion++;
+
+      displayQuestion();
+
+    }
+
   });
 
-});
+  restartButton.addEventListener("click", () => {
 
-document.getElementById("recommencer").addEventListener("click", () => {
+    currentQuestion = 0;
 
-  score = 0;
+    score = 0;
 
-  reponsesDonnees = 0;
-
-  questionsQuiz.forEach((question) => {
-
-    question.dataset.done = "false";
-
-    question.querySelector(".feedback").textContent = "";
-
-    question.querySelectorAll(".reponse").forEach((bouton) => {
-
-      bouton.disabled = false;
-
-    });
+    displayQuestion();
 
   });
 
-  resultat.textContent = "Score : 0 / 5";
-
-});
+  displayQuestion();
 
 </script>
 
