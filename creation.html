@@ -1,5 +1,3 @@
-
-
 <!DOCTYPE html>
 
 <html lang="fr">
@@ -10,21 +8,37 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+  <meta name="description" content="Découvre les sept jours de la création du monde racontés dans la Bible.">
+
   <title>La création du monde - La Parole Vivante</title>
 
   <style>
+
+    * {
+
+      box-sizing: border-box;
+
+    }
+
+    html {
+
+      scroll-behavior: smooth;
+
+    }
 
     body {
 
       margin: 0;
 
-      padding: 20px;
+      padding: 25px 15px 45px;
 
       min-height: 100vh;
 
-      box-sizing: border-box;
+      background:
 
-      background: linear-gradient(#071a38, #142e52);
+        radial-gradient(circle at top, #263f69 0%, transparent 45%),
+
+        linear-gradient(180deg, #071a38, #142e52);
 
       color: white;
 
@@ -32,142 +46,379 @@
 
       text-align: center;
 
+      line-height: 1.75;
+
+    }
+
+    .skip-link {
+
+      position: absolute;
+
+      top: -100px;
+
+      left: 15px;
+
+      padding: 12px;
+
+      background: #ffe6a1;
+
+      color: #071a38;
+
+      border-radius: 10px;
+
+      z-index: 10;
+
+    }
+
+    .skip-link:focus {
+
+      top: 15px;
+
+    }
+
+    header {
+
+      max-width: 850px;
+
+      margin: 20px auto 45px;
+
     }
 
     h1 {
 
       color: #ffe6a1;
 
-      font-size: 30px;
+      font-size: clamp(2rem, 7vw, 3.2rem);
+
+      line-height: 1.25;
+
+      text-shadow: 0 0 18px #ffe6a155;
 
     }
 
-    h2 {
+    .subtitle {
 
-      color: #ffe6a1;
+      color: #f5e8c7;
 
-      font-size: 23px;
-
-    }
-
-    p {
-
-      font-size: 18px;
-
-      line-height: 1.7;
+      font-size: clamp(1.05rem, 4vw, 1.25rem);
 
     }
 
-    .intro, .day {
+    main {
 
-      max-width: 500px;
+      max-width: 850px;
 
-      margin: 22px auto;
+      margin: auto;
 
-      padding: 20px;
+    }
+
+    .intro,
+
+    .day {
+
+      margin: 30px auto;
+
+      padding: 28px 24px;
 
       border: 1px solid #d9bd7a;
 
-      border-radius: 18px;
+      border-radius: 25px;
 
-      background: #ffffff12;
+      background: linear-gradient(145deg, #ffffff18, #ffffff08);
+
+      box-shadow: 0 8px 25px #00000020;
+
+    }
+
+    .intro h2,
+
+    .day h2 {
+
+      color: #ffe6a1;
+
+      font-size: clamp(1.35rem, 5vw, 1.7rem);
+
+      line-height: 1.4;
+
+    }
+
+    .day {
+
+      max-width: 750px;
 
     }
 
     .symbol {
 
-      font-size: 42px;
+      margin: 8px 0 15px;
 
-      margin: 10px;
+      font-size: 3.5rem;
 
     }
 
-    a {
+    .day p,
+
+    .intro p {
+
+      font-size: 1.08rem;
+
+    }
+
+    .reference {
 
       color: #ffe6a1;
 
-      text-decoration: none;
-
-      font-size: 18px;
+      font-style: italic;
 
     }
+
+    .lesson {
+
+      color: #f5e8c7;
+
+      padding-top: 12px;
+
+      border-top: 1px solid #d9bd7a66;
+
+    }
+
     button {
 
-  background: linear-gradient(135deg, #ffe6a1, #d9ad52);
+      display: inline-block;
 
-  color: #071a38;
+      margin: 8px;
 
-  border: 2px solid #fff0c2;
+      padding: 13px 21px;
 
-  border-radius: 14px;
+      border: 2px solid #fff0c2;
 
-  padding: 14px 20px;
+      border-radius: 15px;
 
-  margin: 8px;
+      background: linear-gradient(135deg, #ffe6a1, #d9ad52);
 
-  font-size: 17px;
+      color: #071a38;
 
-  font-weight: bold;
+      font-family: Georgia, serif;
 
-  cursor: pointer;
+      font-size: 1rem;
 
-}
-.progression {
+      font-weight: bold;
 
-  width: 85%;
+      cursor: pointer;
 
-  max-width: 400px;
+    }
 
-  height: 14px;
+    button:hover:not(:disabled) {
 
-  margin: 15px auto;
+      background: #fff4d1;
 
-  background: #ffffff30;
+      transform: translateY(-2px);
 
-  border-radius: 20px;
+    }
 
-  overflow: hidden;
+    button:focus-visible,
 
-}
+    a:focus-visible {
 
-#barre-progression {
+      outline: 3px solid white;
 
-  width: 25%;
+      outline-offset: 5px;
 
-  height: 100%;
+    }
 
-  background: linear-gradient(90deg, #d9ad52, #fff0c2);
+    button:disabled {
 
-  border-radius: 20px;
+      opacity: 0.7;
 
-  transition: width 0.4s ease;
+      cursor: default;
 
-}
+    }
 
-@keyframes celebration {
+    .progression {
 
-  0% { transform: scale(0.5); opacity: 0; }
+      width: 90%;
 
-  60% { transform: scale(1.2); opacity: 1; }
+      max-width: 450px;
 
-  100% { transform: scale(1); opacity: 1; }
+      height: 15px;
 
-}
+      margin: 20px auto;
 
-.celebration {
+      overflow: hidden;
 
-  font-size: 42px;
+      border-radius: 20px;
 
-  animation: celebration 0.8s ease;
+      background: #ffffff30;
 
-}
+    }
 
+    #barre-progression {
+
+      width: 0%;
+
+      height: 100%;
+
+      border-radius: 20px;
+
+      background: linear-gradient(90deg, #d9ad52, #fff0c2);
+
+      transition: width 0.4s ease;
+
+    }
+
+    #progression-texte {
+
+      color: #ffe6a1;
+
+      font-weight: bold;
+
+    }
+
+    #resultat {
+
+      min-height: 55px;
+
+      margin-top: 20px;
+
+      font-size: 1.05rem;
+
+      font-weight: bold;
+
+    }
+
+    #score {
+
+      color: #ffe6a1;
+
+      font-size: 1.2rem;
+
+      font-weight: bold;
+
+    }
+
+    .celebration {
+
+      font-size: 3rem;
+
+      animation: celebration 0.8s ease;
+
+    }
+
+    @keyframes celebration {
+
+      0% {
+
+        transform: scale(0.5);
+
+        opacity: 0;
+
+      }
+
+      60% {
+
+        transform: scale(1.2);
+
+        opacity: 1;
+
+      }
+
+      100% {
+
+        transform: scale(1);
+
+        opacity: 1;
+
+      }
+
+    }
+
+    .prayer {
+
+      color: #fff0c2;
+
+      font-style: italic;
+
+    }
 
     .back {
 
       display: inline-block;
 
-      margin: 30px 0;
+      margin: 35px 8px 10px;
+
+      padding: 13px 24px;
+
+      border: 1px solid #d9bd7a;
+
+      border-radius: 30px;
+
+      color: #ffe6a1;
+
+      font-size: 1.05rem;
+
+      text-decoration: none;
+
+    }
+
+    .back:hover {
+
+      background: #ffffff18;
+
+    }
+
+    footer {
+
+      margin-top: 35px;
+
+      color: #cbd4e5;
+
+      font-size: 0.9rem;
+
+    }
+
+    @media (max-width: 600px) {
+
+      .intro,
+
+      .day {
+
+        padding: 23px 18px;
+
+      }
+
+      .symbol {
+
+        font-size: 3rem;
+
+      }
+
+      button {
+
+        max-width: 100%;
+
+      }
+
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      html {
+
+        scroll-behavior: auto;
+
+      }
+
+      *,
+
+      *::before,
+
+      *::after {
+
+        animation: none !important;
+
+        transition: none !important;
+
+      }
 
     }
 
@@ -177,150 +428,457 @@
 
 <body>
 
-  <h1>🌍 La création du monde</h1>
+  <a class="skip-link" href="#contenu">
 
-  <div class="intro">
+    Aller au contenu principal
 
-    <p>Au commencement, Dieu créa le ciel et la terre.</p>
+  </a>
 
-    <p>Découvrons ensemble les sept jours de la création, racontés dans la Bible.</p>
+  <header>
 
-    <p><em>Genèse, chapitre 1 et Genèse 2:1-3</em></p>
+    <h1>🌍 La création du monde</h1>
 
-  </div>
+    <p class="subtitle">
 
-  <div class="day">
+      Une magnifique histoire racontée dans la Parole de Dieu.
 
-    <div class="symbol">💡</div>
+    </p>
 
-    <h2>Jour 1 : La lumière</h2>
+  </header>
 
-    <p>Dieu dit : « Que la lumière soit ! » Et la lumière fut.</p>
+  <main id="contenu">
 
-    <p>Dieu sépara la lumière des ténèbres. Il appela la lumière jour et les ténèbres nuit.</p>
+    <section class="intro">
 
-  </div>
+      <div class="symbol">🌌✨</div>
 
-  <div class="day">
+      <h2>Au commencement...</h2>
 
-    <div class="symbol">☁️</div>
+      <p>
 
-    <h2>Jour 2 : Le ciel</h2>
+        Au commencement, Dieu créa le ciel et la terre.
 
-    <p>Dieu fit une étendue pour séparer les eaux d'en haut des eaux d'en bas.</p>
+      </p>
 
-    <p>Il appela cette étendue le ciel.</p>
+      <p>
 
-  </div>
+        La terre était informe et vide, et les ténèbres
 
-  <div class="day">
+        couvraient l'abîme. Puis Dieu commença son œuvre
 
-    <div class="symbol">🌱</div>
+        merveilleuse de création.
 
-    <h2>Jour 3 : La terre et les plantes</h2>
+      </p>
 
-    <p>Dieu rassembla les eaux et fit apparaître la terre ferme.</p>
+      <p>
 
-    <p>Il fit pousser l'herbe, les plantes et les arbres portant des fruits.</p>
+        Découvrons ensemble les sept jours de la création.
 
-  </div>
+      </p>
 
-  <div class="day">
+      <p class="reference">
 
-    <div class="symbol">☀️🌙</div>
+        Genèse, chapitre 1 et Genèse 2:1-3
 
-    <h2>Jour 4 : Les lumières du ciel</h2>
+      </p>
 
-    <p>Dieu plaça les grands luminaires dans le ciel : le soleil pour éclairer le jour et la lune pour éclairer la nuit.</p>
+    </section>
 
-    <p>Il fit aussi les étoiles.</p>
+    <section class="day">
 
-  </div>
+      <div class="symbol">💡</div>
 
-  <div class="day">
+      <h2>Jour 1 : La lumière</h2>
 
-    <div class="symbol">🐟🕊️</div>
+      <p>
 
-    <h2>Jour 5 : Les animaux de l'eau et du ciel</h2>
+        Dieu dit : « Que la lumière soit ! »
 
-    <p>Dieu créa les grands animaux marins et tous les êtres vivants qui peuplent les eaux.</p>
+        Et la lumière fut.
 
-    <p>Il créa aussi les oiseaux qui volent dans le ciel.</p>
+      </p>
 
-  </div>
+      <p>
 
-  <div class="day">
+        Dieu sépara la lumière des ténèbres.
 
-    <div class="symbol">🦁👨‍👩‍👧</div>
+        Il appela la lumière jour et les ténèbres nuit.
 
-    <h2>Jour 6 : Les animaux terrestres et les humains</h2>
+      </p>
 
-    <p>Dieu créa les animaux qui vivent sur la terre.</p>
+      <p class="lesson">
 
-    <p>Il créa l'être humain à son image, homme et femme.</p>
+        ❤️ À retenir : Dieu fait briller la lumière
 
-    <p>Dieu leur confia la responsabilité de prendre soin de sa création.</p>
+        dans les ténèbres.
 
-  </div>
+      </p>
 
-  <div class="day">
+    </section>
 
-    <div class="symbol">✨🙏</div>
+    <section class="day">
 
-    <h2>Jour 7 : Le repos</h2>
+      <div class="symbol">☁️</div>
 
-    <p>Dieu acheva son œuvre. Le septième jour, il se reposa de toute l'œuvre qu'il avait faite.</p>
+      <h2>Jour 2 : Le ciel</h2>
 
-    <p>Il bénit ce jour et le sanctifia.</p>
+      <p>
 
-  </div>
+        Dieu fit une étendue pour séparer les eaux
 
-  <div class="intro">
+        d'en haut des eaux d'en bas.
 
-    <h2>❤️ À retenir</h2>
+      </p>
 
-    <p>Dieu est le Créateur de toutes choses. La création est un cadeau précieux dont nous devons prendre soin.</p>
+      <p>
 
-    <p><strong>Et toi, comment peux-tu prendre soin de la création de Dieu ?</strong></p>
+        Il appela cette étendue le ciel.
 
-  </div>
+      </p>
 
+      <p class="lesson">
 
-  <div class="intro" id="quiz">
+        ❤️ À retenir : Dieu prépare un monde
 
-    <h2>🎮 Le défi des 7 jours</h2>
+        rempli de merveilles.
 
-    <p>Voyons ce que tu as découvert dans l'histoire de la création !</p>
-    
-<div class="progression">
+      </p>
 
-  <div id="barre-progression"></div>
+    </section>
 
-</div>
+    <section class="day">
 
-<p id="progression-texte" aria-live="polite">Question 1 sur 4</p>
+      <div class="symbol">🌱🌳</div>
 
-    <div id="question">
+      <h2>Jour 3 : La terre et les plantes</h2>
 
-      <h3>Question 1</h3>
+      <p>
 
-      <p>Qu'est-ce que Dieu a créé le premier jour ?</p>
+        Dieu rassembla les eaux et fit apparaître
 
-      <button type="button" onclick="repondre(0)">La lumière</button>
+        la terre ferme.
 
-      <button type="button" onclick="repondre(1)">Les animaux</button>
+      </p>
 
-      <button type="button" onclick="repondre(2)">Les étoiles</button>
+      <p>
 
-    </div>
+        Il fit pousser l'herbe, les plantes et les arbres
 
-    <p id="resultat" aria-live="polite"></p>
+        portant des fruits.
 
-    <button type="button" id="suivant" onclick="questionSuivante()" hidden>Question suivante</button>
+      </p>
 
-    <p id="score" aria-live="polite"></p>
+      <p class="lesson">
 
-  </div>
+        ❤️ À retenir : La nature est un cadeau précieux
+
+        dont nous devons prendre soin.
+
+      </p>
+
+    </section>
+
+    <section class="day">
+
+      <div class="symbol">☀️🌙⭐</div>
+
+      <h2>Jour 4 : Les lumières du ciel</h2>
+
+      <p>
+
+        Dieu plaça les grands luminaires dans le ciel :
+
+        le soleil pour éclairer le jour et la lune
+
+        pour éclairer la nuit.
+
+      </p>
+
+      <p>
+
+        Il fit aussi les étoiles.
+
+      </p>
+
+      <p class="lesson">
+
+        ❤️ À retenir : Le ciel nous rappelle
+
+        la grandeur de la création de Dieu.
+
+      </p>
+
+    </section>
+
+    <section class="day">
+
+      <div class="symbol">🐟🕊️</div>
+
+      <h2>Jour 5 : Les animaux de l'eau et du ciel</h2>
+
+      <p>
+
+        Dieu créa les grands animaux marins
+
+        et tous les êtres vivants qui peuplent les eaux.
+
+      </p>
+
+      <p>
+
+        Il créa aussi les oiseaux qui volent dans le ciel.
+
+      </p>
+
+      <p class="lesson">
+
+        ❤️ À retenir : Chaque être vivant a sa place
+
+        dans la création.
+
+      </p>
+
+    </section>
+
+    <section class="day">
+
+      <div class="symbol">🦁🐘👨‍👩‍👧</div>
+
+      <h2>Jour 6 : Les animaux terrestres et les humains</h2>
+
+      <p>
+
+        Dieu créa les animaux qui vivent sur la terre :
+
+        les animaux domestiques, les reptiles
+
+        et les animaux sauvages.
+
+      </p>
+
+      <p>
+
+        Puis Dieu créa l'être humain à son image,
+
+        homme et femme.
+
+      </p>
+
+      <p>
+
+        Dieu leur confia la responsabilité de prendre
+
+        soin de sa création.
+
+      </p>
+
+      <p class="lesson">
+
+        ❤️ À retenir : Chaque être humain est précieux
+
+        et appelé à prendre soin du monde qui l'entoure.
+
+      </p>
+
+    </section>
+
+    <section class="day">
+
+      <div class="symbol">✨🙏</div>
+
+      <h2>Jour 7 : Le repos</h2>
+
+      <p>
+
+        Dieu acheva son œuvre.
+
+        Le septième jour, il se reposa de toute
+
+        l'œuvre qu'il avait faite.
+
+      </p>
+
+      <p>
+
+        Il bénit ce jour et le sanctifia.
+
+      </p>
+
+      <p class="lesson">
+
+        ❤️ À retenir : Le repos est important.
+
+        Prenons aussi le temps de remercier Dieu.
+
+      </p>
+
+    </section>
+
+    <section class="intro">
+
+      <div class="symbol">❤️🌍</div>
+
+      <h2>Ce que nous apprenons</h2>
+
+      <p>
+
+        Dieu est le Créateur de toutes choses.
+
+        La création est un cadeau précieux.
+
+      </p>
+
+      <p>
+
+        Nous pouvons montrer notre reconnaissance
+
+        en respectant la nature, en protégeant les animaux,
+
+        en prenant soin de notre planète et en aimant
+
+        les autres.
+
+      </p>
+
+      <h2>Et toi ?</h2>
+
+      <p>
+
+        Comment peux-tu prendre soin de la création de Dieu
+
+        chaque jour ?
+
+      </p>
+
+    </section>
+
+    <section class="intro" id="quiz">
+
+      <div class="symbol">🎮</div>
+
+      <h2>Le défi des 7 jours</h2>
+
+      <p>
+
+        Voyons ce que tu as découvert dans l'histoire
+
+        de la création !
+
+      </p>
+
+      <div class="progression"
+
+           role="progressbar"
+
+           aria-label="Progression du défi"
+
+           aria-valuemin="0"
+
+           aria-valuemax="4"
+
+           aria-valuenow="0"
+
+           id="progression">
+
+        <div id="barre-progression"></div>
+
+      </div>
+
+      <p id="progression-texte" aria-live="polite">
+
+        Question 1 sur 4
+
+      </p>
+
+      <div id="question">
+
+        <h3>Question 1</h3>
+
+        <p>Qu'est-ce que Dieu a créé le premier jour ?</p>
+
+        <div id="choix">
+
+          <button type="button" data-index="0">La lumière</button>
+
+          <button type="button" data-index="1">Les animaux</button>
+
+          <button type="button" data-index="2">Les étoiles</button>
+
+        </div>
+
+      </div>
+
+      <p id="resultat" aria-live="polite"></p>
+
+      <button type="button" id="suivant" hidden>
+
+        Question suivante
+
+      </button>
+
+      <p id="score" aria-live="polite"></p>
+
+      <button type="button" id="recommencer" hidden>
+
+        🔄 Recommencer le défi
+
+      </button>
+
+    </section>
+
+    <section class="intro">
+
+      <div class="symbol">🙏</div>
+
+      <h2>Une petite prière</h2>
+
+      <p class="prayer">
+
+        Seigneur Dieu,
+
+        merci pour la beauté de ta création,
+
+        pour la lumière, la terre, les plantes,
+
+        les animaux et tous les êtres humains.
+
+      </p>
+
+      <p class="prayer">
+
+        Aide-nous à prendre soin de ce que tu nous as confié,
+
+        à respecter la nature et à aimer les autres.
+
+      </p>
+
+      <p class="prayer">
+
+        Merci pour toutes tes merveilles.
+
+        Amen.
+
+      </p>
+
+    </section>
+
+    <a class="back" href="univers.html">
+
+      ← Retour à l'univers biblique
+
+    </a>
+
+  </main>
+
+  <footer>
+
+    <p>
+
+      La Parole Vivante — Découvrir, apprendre et grandir dans la foi.
+
+    </p>
+
+  </footer>
 
   <script>
 
@@ -334,7 +892,7 @@
 
         bonne: 0,
 
-        explication: "Dieu dit : Que la lumière soit !"
+        explication: "Dieu dit : « Que la lumière soit ! »"
 
       },
 
@@ -342,11 +900,21 @@
 
         question: "Qu'est-ce qui apparaît le troisième jour ?",
 
-        choix: ["Les oiseaux", "La terre ferme et les plantes", "Le soleil"],
+        choix: [
+
+          "Les oiseaux",
+
+          "La terre ferme et les plantes",
+
+          "Le soleil"
+
+        ],
 
         bonne: 1,
 
-        explication: "Dieu rassemble les eaux, fait apparaître la terre et fait pousser les plantes."
+        explication:
+
+          "Dieu rassemble les eaux, fait apparaître la terre et fait pousser les plantes."
 
       },
 
@@ -354,11 +922,21 @@
 
         question: "Quels animaux Dieu crée-t-il le cinquième jour ?",
 
-        choix: ["Les poissons et les oiseaux", "Les lions et les chevaux", "Les moutons et les chèvres"],
+        choix: [
+
+          "Les poissons et les oiseaux",
+
+          "Les lions et les chevaux",
+
+          "Les moutons et les chèvres"
+
+        ],
 
         bonne: 0,
 
-        explication: "Le cinquième jour, Dieu crée les êtres vivants des eaux et les oiseaux."
+        explication:
+
+          "Le cinquième jour, Dieu crée les êtres vivants des eaux et les oiseaux."
 
       },
 
@@ -366,11 +944,21 @@
 
         question: "Que fait Dieu le septième jour ?",
 
-        choix: ["Il crée les étoiles", "Il crée les animaux", "Il se repose"],
+        choix: [
+
+          "Il crée les étoiles",
+
+          "Il crée les animaux",
+
+          "Il se repose"
+
+        ],
 
         bonne: 2,
 
-        explication: "Dieu achève son œuvre et se repose le septième jour."
+        explication:
+
+          "Dieu achève son œuvre et se repose le septième jour."
 
       }
 
@@ -382,37 +970,67 @@
 
     let repondu = false;
 
+    const questionElement = document.getElementById("question");
+
+    const choixElement = document.getElementById("choix");
+
+    const resultatElement = document.getElementById("resultat");
+
+    const suivantButton = document.getElementById("suivant");
+
+    const recommencerButton = document.getElementById("recommencer");
+
+    const barre = document.getElementById("barre-progression");
+
+    const progression = document.getElementById("progression");
+
+    const progressionTexte = document.getElementById("progression-texte");
+
+    const scoreElement = document.getElementById("score");
+
     function afficherQuestion() {
 
       const q = questions[numero];
-      
-      document.getElementById("barre-progression").style.width =
-
-  ((numero + 1) / questions.length * 100) + "%";
-
-document.getElementById("progression-texte").textContent =
-
-  "Question " + (numero + 1) + " sur " + questions.length;
 
       repondu = false;
 
-      document.getElementById("question").innerHTML =
+      questionElement.querySelector("h3").textContent =
 
-        "<h3>Question " + (numero + 1) + " sur " + questions.length + "</h3>" +
+        "Question " + (numero + 1) + " sur " + questions.length;
 
-        "<p>" + q.question + "</p>" +
+      questionElement.querySelector("p").textContent = q.question;
 
-        q.choix.map((choix, i) =>
+      choixElement.replaceChildren();
 
-          '<button type="button" onclick="repondre(' + i + ')">' +
+      q.choix.forEach((choix, index) => {
 
-          choix + "</button>"
+        const bouton = document.createElement("button");
 
-        ).join("");
+        bouton.type = "button";
 
-      document.getElementById("resultat").textContent = "";
+        bouton.textContent = choix;
 
-      document.getElementById("suivant").hidden = true;
+        bouton.addEventListener("click", () => repondre(index));
+
+        choixElement.appendChild(bouton);
+
+      });
+
+      barre.style.width =
+
+        (numero / questions.length * 100) + "%";
+
+      progression.setAttribute("aria-valuenow", numero);
+
+      progressionTexte.textContent =
+
+        "Question " + (numero + 1) + " sur " + questions.length;
+
+      resultatElement.textContent = "";
+
+      suivantButton.hidden = true;
+
+      scoreElement.textContent = "";
 
     }
 
@@ -424,29 +1042,47 @@ document.getElementById("progression-texte").textContent =
 
       const q = questions[numero];
 
-      const resultat = document.getElementById("resultat");
+      const boutons = choixElement.querySelectorAll("button");
+
+      boutons.forEach((bouton, i) => {
+
+        bouton.disabled = true;
+
+        if (i === q.bonne) {
+
+          bouton.textContent = "✓ " + q.choix[i];
+
+        }
+
+      });
 
       if (index === q.bonne) {
 
         points++;
 
-        resultat.style.color= "#7CFC98";
-        
-        resultat.textContent = "Bravo ! Bonne réponse ! " + q.explication;
+        resultatElement.style.color = "#7CFC98";
+
+        resultatElement.textContent =
+
+          "Bravo ! Bonne réponse ! " + q.explication;
 
       } else {
 
-        resultat.style.color= "#ff7777";
-        
-        resultat.textContent = "Ce n'est pas la bonne réponse. " +
+        resultatElement.style.color = "#ffaaaa";
 
-          "La bonne réponse était : " + q.choix[q.bonne] +
+        resultatElement.textContent =
 
-          ". " + q.explication;
+          "Ce n'est pas la bonne réponse. " +
+
+          "La bonne réponse était : " +
+
+          q.choix[q.bonne] + ". " + q.explication;
 
       }
 
-      document.getElementById("suivant").hidden = false;
+      suivantButton.hidden = false;
+
+      suivantButton.focus();
 
     }
 
@@ -458,36 +1094,101 @@ document.getElementById("progression-texte").textContent =
 
         afficherQuestion();
 
+        choixElement.querySelector("button").focus();
+
       } else {
 
-        document.getElementById("question").innerHTML =
+        barre.style.width = "100%";
 
-     '<div class="celebration">✨🎉🌟</div>' +
+        progression.setAttribute(
 
-          "<h3>🎉 Défi terminé !</h3>" +
+          "aria-valuenow",
 
-          "<p>Tu as obtenu " + points + " bonne(s) réponse(s) sur " +
+          questions.length
 
-          questions.length + ".</p>" +
+        );
 
-          "<p>Merci d'avoir découvert la création avec nous !</p>";
+        progressionTexte.textContent = "Défi terminé !";
 
-        document.getElementById("resultat").textContent =
+        questionElement.replaceChildren();
+
+        const celebration = document.createElement("div");
+
+        celebration.className = "celebration";
+
+        celebration.textContent = "✨🎉🌟";
+
+        const titre = document.createElement("h3");
+
+        titre.textContent = "Bravo ! Défi terminé !";
+
+        const message = document.createElement("p");
+
+        message.textContent =
+
+          "Tu as obtenu " + points + " bonne(s) réponse(s) sur " +
+
+          questions.length + ".";
+
+        const merci = document.createElement("p");
+
+        merci.textContent =
+
+          "Merci d'avoir découvert la création avec nous !";
+
+        questionElement.append(
+
+          celebration,
+
+          titre,
+
+          message,
+
+          merci
+
+        );
+
+        resultatElement.textContent =
 
           "Chaque découverte est une belle occasion d'apprendre.";
 
-        document.getElementById("suivant").hidden = true;
-
-        document.getElementById("score").textContent =
+        scoreElement.textContent =
 
           "Ton score : " + points + " / " + questions.length;
+
+        suivantButton.hidden = true;
+
+        recommencerButton.hidden = false;
+
+        recommencerButton.focus();
 
       }
 
     }
 
+    function recommencer() {
+
+      numero = 0;
+
+      points = 0;
+
+      repondu = false;
+
+      recommencerButton.hidden = true;
+
+      afficherQuestion();
+
+      choixElement.querySelector("button").focus();
+
+    }
+
+    suivantButton.addEventListener("click", questionSuivante);
+
+    recommencerButton.addEventListener("click", recommencer);
+
+    afficherQuestion();
+
   </script>
-  <a class="back" href="univers.html">← Retour à l'univers biblique</a>
 
 </body>
 
