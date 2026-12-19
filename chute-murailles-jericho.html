@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Découvre l'histoire biblique de la chute des murailles de Jéricho avec un récit, des leçons, un quiz et une prière.">
+
+  <title>La chute des murailles de Jéricho – La Parole Vivante</title>
+
+  <style>
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+
+      margin: 0;
+
+      padding: 25px 15px 40px;
+
+      font-family: Georgia, serif;
+
+      color: #493719;
+
+      background: linear-gradient(180deg, #fffdf6, #f7ebc9);
+
+      line-height: 1.7;
+
+    }
+
+    a { color: #805719; }
+
+    a:focus-visible, button:focus-visible,
+
+    textarea:focus-visible {
+
+      outline: 3px solid #6b4b13;
+
+      outline-offset: 4px;
+
+    }
+
+    .skip-link {
+
+      position: absolute;
+
+      left: -9999px;
+
+      top: 10px;
+
+      background: white;
+
+      padding: 12px;
+
+      z-index: 10;
+
+    }
+
+    .skip-link:focus { left: 10px; }
+
+    header, main {
+
+      max-width: 850px;
+
+      margin: auto;
+
+    }
+
+    header { text-align: center; }
+
+    h1 {
+
+      color: #bd872c;
+
+      font-size: clamp(2rem, 6vw, 3rem);
+
+      line-height: 1.2;
+
+    }
+
+    h2 { color: #a87520; }
+
+    .subtitle { font-style: italic; }
+
+    .hero {
+
+      margin: 25px auto;
+
+      padding: 30px 15px;
+
+      border: 9px solid #e3ad43;
+
+      border-radius: 28px;
+
+      background: linear-gradient(145deg, #fff8e9, #f4dfad);
+
+      text-align: center;
+
+    }
+
+    .hero-symbol {
+
+      font-size: clamp(4rem, 15vw, 7rem);
+
+      line-height: 1.4;
+
+    }
+
+    .hero p { margin-bottom: 0; }
+
+    section {
+
+      margin: 30px 0;
+
+      padding: 25px;
+
+      background: #fffdfb;
+
+      border: 2px solid #e3ad43;
+
+      border-radius: 30px;
+
+    }
+
+    .story-card, .lesson {
+
+      margin: 18px 0;
+
+      padding: 18px;
+
+      border-radius: 18px;
+
+      background: #fff6e3;
+
+    }
+
+    .lesson { background: #fff8e9; }
+
+    .verse {
+
+      padding: 15px;
+
+      border-left: 4px solid #bd872c;
+
+      background: #fff8e9;
+
+      font-style: italic;
+
+    }
+
+    .question {
+
+      margin: 20px 0;
+
+      padding: 18px;
+
+      border-radius: 18px;
+
+      background: #fff6e3;
+
+    }
+
+    .question label {
+
+      display: block;
+
+      margin: 10px 0;
+
+      cursor: pointer;
+
+    }
+
+    button {
+
+      display: inline-block;
+
+      margin: 10px 5px 5px 0;
+
+      padding: 12px 20px;
+
+      border: 0;
+
+      border-radius: 25px;
+
+      background: #bd872c;
+
+      color: white;
+
+      font-family: Georgia, serif;
+
+      font-size: 1rem;
+
+      cursor: pointer;
+
+    }
+
+    button:hover { background: #94651b; }
+
+    button:disabled {
+
+      opacity: 0.6;
+
+      cursor: not-allowed;
+
+    }
+
+    #quiz-result, #quiz-progress {
+
+      font-weight: bold;
+
+      margin-top: 15px;
+
+    }
+
+    textarea {
+
+      width: 100%;
+
+      min-height: 120px;
+
+      padding: 12px;
+
+      border: 2px solid #d8b56f;
+
+      border-radius: 12px;
+
+      font: inherit;
+
+      color: #493719;
+
+      background: white;
+
+    }
+
+    .navigation {
+
+      text-align: center;
+
+      margin: 35px 0 10px;
+
+    }
+
+    .navigation a {
+
+      display: inline-block;
+
+      margin: 8px;
+
+      padding: 12px 20px;
+
+      border-radius: 25px;
+
+      background: #bd872c;
+
+      color: white;
+
+      text-decoration: none;
+
+    }
+
+    .navigation a:hover { background: #94651b; }
+
+    footer {
+
+      text-align: center;
+
+      margin-top: 35px;
+
+      font-size: 0.9rem;
+
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      html { scroll-behavior: auto; }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <header>
+
+    <p>✨ LA PAROLE VIVANTE ✨</p>
+
+    <h1>La chute des murailles de Jéricho</h1>
+
+    <p class="subtitle">Une histoire de foi, d'obéissance et de confiance en Dieu</p>
+
+    <div class="hero" role="img" aria-label="Illustration symbolique : une ville fortifiée, des trompettes et des murs qui tombent">
+
+      <div class="hero-symbol" aria-hidden="true">🏰 📯</div>
+
+      <h2>Dieu ouvre un chemin là où tout semble impossible</h2>
+
+      <p>Découvrons ensemble l'histoire de Jéricho.</p>
+
+    </div>
+
+  </header>
+
+  <main id="contenu">
+
+    <section>
+
+      <h2>📖 Où se trouve cette histoire dans la Bible ?</h2>
+
+      <p><strong>Référence :</strong> Josué 5:13 à 6:27.</p>
+
+      <p>Après avoir traversé le Jourdain, le peuple d'Israël se trouve devant Jéricho, une ville protégée par de grandes murailles.</p>
+
+      <p>Dieu va montrer à Josué que la victoire ne dépend pas seulement de la force humaine, mais aussi de la confiance et de l'obéissance à sa parole.</p>
+
+    </section>
+
+    <section>
+
+      <h2>📜 L'histoire racontée</h2>
+
+      <div class="story-card">
+
+        <h3>1. Josué rencontre le chef de l'armée de l'Éternel</h3>
+
+        <p>Alors que Josué se trouve près de Jéricho, il aperçoit un homme debout devant lui, une épée à la main.</p>
+
+        <p>Josué lui demande s'il est pour eux ou pour leurs adversaires. L'homme se présente comme le chef de l'armée de l'Éternel.</p>
+
+        <p>Josué se prosterne et reçoit des instructions. Il comprend qu'il se trouve devant une rencontre sainte.</p>
+
+      </div>
+
+      <div class="story-card">
+
+        <h3>2. Dieu donne ses instructions</h3>
+
+        <p>Les portes de Jéricho sont fermées à cause des Israélites. Personne ne peut entrer ni sortir.</p>
+
+        <p>Dieu explique à Josué comment la ville sera livrée entre leurs mains.</p>
+
+        <p>Les hommes armés doivent marcher autour de la ville. Sept prêtres porteront sept trompettes devant l'arche de l'alliance. Le peuple suivra, en gardant le silence pendant les marches.</p>
+
+      </div>
+
+      <div class="story-card">
+
+        <h3>3. Le peuple obéit pendant six jours</h3>
+
+        <p>Josué transmet les instructions au peuple.</p>
+
+        <p>Chaque jour, les hommes armés marchent autour de Jéricho une fois. Les sept prêtres sonnent de leurs trompettes et l'arche de l'alliance suit le cortège.</p>
+
+        <p>Le peuple garde le silence, comme Josué le lui a demandé. Cela se répète pendant six jours.</p>
+
+      </div>
+
+      <div class="story-card">
+
+        <h3>4. Le septième jour : les trompettes retentissent</h3>
+
+        <p>Le septième jour, le peuple se lève tôt. Cette fois, il fait le tour de la ville sept fois.</p>
+
+        <p>À la septième marche, les prêtres sonnent longuement des trompettes. Josué demande au peuple de pousser un grand cri.</p>
+
+        <p>Alors, les murailles de Jéricho s'écroulent et les Israélites entrent dans la ville.</p>
+
+      </div>
+
+      <div class="story-card">
+
+        <h3>5. Rahab et sa famille sont épargnées</h3>
+
+        <p>Josué avait donné des instructions pour protéger Rahab et les membres de sa famille, conformément à la promesse faite par les deux espions.</p>
+
+        <p>Rahab et sa famille sont mises à l'abri. Elle avait accueilli les espions et les avait aidés.</p>
+
+        <p>La Bible raconte ensuite que Rahab a vécu parmi le peuple d'Israël.</p>
+
+      </div>
+
+      <div class="story-card">
+
+        <h3>6. La ville est prise</h3>
+
+        <p>La ville est détruite selon les instructions données dans le récit biblique. Josué prononce également une parole solennelle concernant la reconstruction de Jéricho.</p>
+
+        <p>La réputation de Josué se répand dans le pays, car l'Éternel est avec lui.</p>
+
+      </div>
+
+    </section>
+
+    <section>
+
+      <h2>💛 Ce que cette histoire nous enseigne</h2>
+
+      <div class="lesson">
+
+        <h3>La confiance</h3>
+
+        <p>Josué et le peuple ont appris à faire confiance à Dieu, même lorsque ses instructions pouvaient sembler surprenantes.</p>
+
+      </div>
+
+      <div class="lesson">
+
+        <h3>L'obéissance</h3>
+
+        <p>Le peuple a suivi les instructions reçues avec patience et persévérance.</p>
+
+      </div>
+
+      <div class="lesson">
+
+        <h3>La patience</h3>
+
+        <p>Les Israélites ont marché pendant plusieurs jours avant de voir les murailles tomber. Tout ne s'est pas passé immédiatement.</p>
+
+      </div>
+
+      <div class="lesson">
+
+        <h3>La fidélité à une promesse</h3>
+
+        <p>Rahab et sa famille ont été protégées, conformément à la promesse faite par les espions.</p>
+
+      </div>
+
+      <p><strong>À retenir :</strong> cette histoire nous invite à faire confiance à Dieu, à écouter sa parole et à persévérer. Elle ne signifie pas que toutes nos difficultés disparaîtront de manière miraculeuse ou immédiate.</p>
+
+    </section>
+
+    <section>
+
+      <h2>🧠 Petit quiz : as-tu bien compris ?</h2>
+
+      <p>Réponds aux cinq questions pour vérifier ce que tu as retenu.</p>
+
+      <form id="quiz-form">
+
+        <div class="question">
+
+          <p><strong>1. Quelle ville Josué devait-il affronter ?</strong></p>
+
+          <label><input type="radio" name="q1" value="a"> Jérusalem</label>
+
+          <label><input type="radio" name="q1" value="b"> Jéricho</label>
+
+          <label><input type="radio" name="q1" value="c"> Bethléem</label>
+
+        </div>
+
+        <div class="question">
+
+          <p><strong>2. Combien de prêtres portaient des trompettes ?</strong></p>
+
+          <label><input type="radio" name="q2" value="a"> Trois</label>
+
+          <label><input type="radio" name="q2" value="b"> Douze</label>
+
+          <label><input type="radio" name="q2" value="c"> Sept</label>
+
+        </div>
+
+        <div class="question">
+
+          <p><strong>3. Pendant combien de jours le peuple fit-il une marche autour de la ville une fois par jour ?</strong></p>
+
+          <label><input type="radio" name="q3" value="a"> Six jours</label>
+
+          <label><input type="radio" name="q3" value="b"> Deux jours</label>
+
+          <label><input type="radio" name="q3" value="c"> Dix jours</label>
+
+        </div>
+
+        <div class="question">
+
+          <p><strong>4. Que s'est-il passé le septième jour ?</strong></p>
+
+          <label><input type="radio" name="q4" value="a"> Le peuple est retourné au Jourdain</label>
+
+          <label><input type="radio" name="q4" value="b"> Le peuple a fait sept tours et poussé un grand cri</label>
+
+          <label><input type="radio" name="q4" value="c"> Les prêtres ont arrêté de sonner</label>
+
+        </div>
+
+        <div class="question">
+
+          <p><strong>5. Qui a été épargnée avec sa famille ?</strong></p>
+
+          <label><input type="radio" name="q5" value="a"> Rebecca</label>
+
+          <label><input type="radio" name="q5" value="b"> Esther</label>
+
+          <label><input type="radio" name="q5" value="c"> Rahab</label>
+
+        </div>
+
+        <button type="submit" id="submit-quiz">Vérifier mes réponses</button>
+
+        <button type="button" id="restart-quiz">Recommencer</button>
+
+      </form>
+
+      <p id="quiz-progress" aria-live="polite"></p>
+
+      <p id="quiz-result" aria-live="polite"></p>
+
+    </section>
+
+    <section>
+
+      <h2>🌱 Un moment pour réfléchir</h2>
+
+      <p>Prends un instant pour réfléchir à cette histoire.</p>
+
+      <ul>
+
+        <li>Pourquoi Josué a-t-il dû faire confiance à Dieu ?</li>
+
+        <li>Qu'est-ce que la patience peut nous apprendre ?</li>
+
+        <li>Comment pouvons-nous tenir nos promesses envers les autres ?</li>
+
+        <li>Quelle leçon retiens-tu de l'histoire de Rahab ?</li>
+
+      </ul>
+
+      <label for="reflection"><strong>Écris ici ce que tu as retenu :</strong></label>
+
+      <textarea id="reflection" placeholder="Ma réflexion..."></textarea>
+
+      <p><small>Ton texte reste dans cette page pendant que tu l'utilises. Il n'est pas envoyé.</small></p>
+
+    </section>
+
+    <section>
+
+      <h2>🙏 Une prière</h2>
+
+      <p>Seigneur notre Dieu,</p>
+
+      <p>Merci pour cette histoire qui nous rappelle l'importance de la confiance, de la patience et de l'obéissance.</p>
+
+      <p>Aide-nous à écouter ta parole, à garder courage lorsque les difficultés semblent grandes et à respecter nos promesses.</p>
+
+      <p>Apprends-nous aussi à accueillir et à protéger les autres avec bonté.</p>
+
+      <p>Amen.</p>
+
+    </section>
+
+    <div class="navigation">
+
+      <a href="personnages.html">← Retour aux personnages</a>
+
+      <a href="univers.html">Retour à l'univers →</a>
+
+    </div>
+
+  </main>
+
+  <footer>
+
+    <p>✨ La Parole Vivante – Découvrir, comprendre et partager la Bible ✨</p>
+
+  </footer>
+
+  <script>
+
+    (function () {
+
+      const form = document.getElementById("quiz-form");
+
+      const result = document.getElementById("quiz-result");
+
+      const progress = document.getElementById("quiz-progress");
+
+      const submit = document.getElementById("submit-quiz");
+
+      const restart = document.getElementById("restart-quiz");
+
+      const answers = {
+
+        q1: "b",
+
+        q2: "c",
+
+        q3: "a",
+
+        q4: "b",
+
+        q5: "c"
+
+      };
+
+      form.addEventListener("submit", function (event) {
+
+        event.preventDefault();
+
+        let score = 0;
+
+        let answered = 0;
+
+        for (const question in answers) {
+
+          const selected = form.querySelector(
+
+            'input[name="' + question + '"]:checked'
+
+          );
+
+          if (selected) {
+
+            answered++;
+
+            if (selected.value === answers[question]) score++;
+
+          }
+
+        }
+
+        if (answered < 5) {
+
+          progress.textContent = "Tu as répondu à " + answered +
+
+            " question(s) sur 5. Réponds à toutes les questions pour terminer.";
+
+          result.textContent = "";
+
+          return;
+
+        }
+
+        progress.textContent = "Quiz terminé : 5 réponses données sur 5.";
+
+        result.textContent = "Ton résultat : " + score +
+
+          " bonne(s) réponse(s) sur 5. " +
+
+          (score === 5
+
+            ? "Bravo ! Tu as tout retenu ! 🌟"
+
+            : score >= 3
+
+              ? "Très bien ! Continue à découvrir la Bible ! 💛"
+
+              : "Continue à apprendre, tu peux recommencer ! 🌱");
+
+        submit.disabled = true;
+
+        form.querySelectorAll('input[type="radio"]').forEach(function (input) {
+
+          input.disabled = true;
+
+        });
+
+      });
+
+      restart.addEventListener("click", function () {
+
+        form.reset();
+
+        form.querySelectorAll('input[type="radio"]').forEach(function (input) {
+
+          input.disabled = false;
+
+        });
+
+        submit.disabled = false;
+
+        progress.textContent = "";
+
+        result.textContent = "";
+
+      });
+
+    })();
+
+  </script>
+
+</body>
+
+</html>
