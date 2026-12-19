@@ -12,11 +12,7 @@
 
 <style>
 
-* {
-
-  box-sizing: border-box;
-
-}
+* { box-sizing: border-box; }
 
 body {
 
@@ -34,31 +30,11 @@ body {
 
 }
 
-.container {
+.container { max-width: 850px; margin: auto; }
 
-  max-width: 850px;
+h1, h2 { color: #9b7027; }
 
-  margin: auto;
-
-}
-
-h1, h2 {
-
-  color: #9b7027;
-
-}
-
-h1 {
-
-  font-size: 2.3em;
-
-}
-
-h2 {
-
-  margin-top: 20px;
-
-}
+h1 { font-size: 2.3em; }
 
 .portrait {
 
@@ -76,13 +52,7 @@ h2 {
 
 }
 
-.intro {
-
-  font-size: 1.1em;
-
-  line-height: 1.7;
-
-}
+.intro { font-size: 1.1em; line-height: 1.7; }
 
 .section {
 
@@ -102,13 +72,7 @@ h2 {
 
 }
 
-.section h2 {
-
-  text-align: center;
-
-  margin-top: 5px;
-
-}
+.section h2 { text-align: center; margin-top: 5px; }
 
 .reference {
 
@@ -156,19 +120,9 @@ h2 {
 
 }
 
-.answer:hover {
+.answer:hover { background: #ecd39c; }
 
-  background: #ecd39c;
-
-}
-
-.answer:disabled {
-
-  cursor: default;
-
-  opacity: 1;
-
-}
+.answer:disabled { cursor: default; opacity: 1; }
 
 #feedback {
 
@@ -206,19 +160,9 @@ h2 {
 
 }
 
-.gold-button:hover {
+.gold-button:hover { background: #98702e; }
 
-  background: #98702e;
-
-}
-
-.navigation {
-
-  margin-top: 35px;
-
-  padding-bottom: 20px;
-
-}
+.navigation { margin-top: 35px; padding-bottom: 20px; }
 
 </style>
 
@@ -288,7 +232,7 @@ Après la mort de Saül, David fut reconnu comme roi. Il régna d'abord sur Juda
 
 <p class="reference">2 Samuel 2:1–4 ; 5:1–10</p>
 
-<h3>5. David et son erreur</h3>
+<h3>5. David reconnaît son erreur</h3>
 
 <p>
 
@@ -296,7 +240,7 @@ David commit une grave faute avec Bethsabée et fit placer son mari, Urie, dans 
 
 </p>
 
-<p class="reference">2 Samuel 11–12</p>
+<p class="reference">2 Samuel 11–12 ; Psaume 51</p>
 
 <h3>6. Un homme qui louait Dieu</h3>
 
@@ -442,15 +386,7 @@ const questions = [
 
 question: "Quel était le métier de David lorsqu'il était jeune ?",
 
-answers: [
-
-"Soldat",
-
-"Berger",
-
-"Marchand"
-
-],
+answers: ["Soldat", "Berger", "Marchand"],
 
 correct: 1,
 
@@ -462,15 +398,7 @@ explanation: "David gardait les troupeaux de son père. (1 Samuel 16:11)"
 
 question: "Qui David a-t-il affronté avec sa fronde ?",
 
-answers: [
-
-"Goliath",
-
-"Pharaon",
-
-"Samson"
-
-],
+answers: ["Goliath", "Pharaon", "Samson"],
 
 correct: 0,
 
@@ -482,15 +410,7 @@ explanation: "David affronta le géant Goliath avec une fronde et une pierre. (1
 
 question: "Qui était le grand ami de David ?",
 
-answers: [
-
-"Moïse",
-
-"Salomon",
-
-"Jonathan"
-
-],
+answers: ["Moïse", "Salomon", "Jonathan"],
 
 correct: 2,
 
@@ -502,15 +422,7 @@ explanation: "Jonathan et David étaient liés par une profonde amitié. (1 Samu
 
 question: "Quelle ville David a-t-il établie comme capitale de son royaume ?",
 
-answers: [
-
-"Jérusalem",
-
-"Bethléem",
-
-"Jéricho"
-
-],
+answers: ["Jérusalem", "Bethléem", "Jéricho"],
 
 correct: 0,
 
@@ -590,9 +502,11 @@ function checkAnswer(index) {
 
   const q = questions[currentQuestion];
 
-  const buttons = document.querySelectorAll(".answer");
+  document.querySelectorAll(".answer").forEach(button => {
 
-  buttons.forEach(button => button.disabled = true);
+    button.disabled = true;
+
+  });
 
   if (index === q.correct) {
 
