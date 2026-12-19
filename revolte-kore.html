@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Découvre l'histoire de la révolte de Koré et les leçons bibliques sur l'orgueil, l'humilité et la responsabilité.">
+
+  <title>La révolte de Koré - La Parole Vivante</title>
+
+  <style>
+
+    * {
+
+      box-sizing: border-box;
+
+    }
+
+    html {
+
+      scroll-behavior: smooth;
+
+    }
+
+    body {
+
+      margin: 0;
+
+      padding: 25px 15px 40px;
+
+      min-height: 100vh;
+
+      background: linear-gradient(180deg, #fffdf6, #f7ebc9);
+
+      color: #493719;
+
+      font-family: Georgia, serif;
+
+      line-height: 1.7;
+
+    }
+
+    a:focus-visible,
+
+    button:focus-visible,
+
+    textarea:focus-visible {
+
+      outline: 3px solid #8b5e16;
+
+      outline-offset: 4px;
+
+    }
+
+    .skip-link {
+
+      position: absolute;
+
+      left: -9999px;
+
+      top: 10px;
+
+      background: white;
+
+      padding: 12px;
+
+      z-index: 10;
+
+    }
+
+    .skip-link:focus {
+
+      left: 10px;
+
+    }
+
+    header {
+
+      max-width: 850px;
+
+      margin: auto;
+
+      text-align: center;
+
+    }
+
+    h1 {
+
+      color: #bd872c;
+
+      font-size: clamp(2rem, 6vw, 3rem);
+
+      line-height: 1.2;
+
+    }
+
+    h2 {
+
+      color: #a87320;
+
+      margin-top: 0;
+
+    }
+
+    h3 {
+
+      color: #8b641f;
+
+    }
+
+    .reference {
+
+      font-style: italic;
+
+      color: #80602c;
+
+    }
+
+    .illustration {
+
+      max-width: 850px;
+
+      margin: 25px auto;
+
+      padding: 35px 20px;
+
+      border: 9px solid #e3ad43;
+
+      border-radius: 30px;
+
+      background: linear-gradient(145deg, #fff8e9, #f5dfae);
+
+      text-align: center;
+
+    }
+
+    .illustration .symbol {
+
+      font-size: clamp(4rem, 15vw, 7rem);
+
+      line-height: 1.4;
+
+    }
+
+    main {
+
+      max-width: 850px;
+
+      margin: auto;
+
+    }
+
+    section {
+
+      background: #fffdfb;
+
+      border: 2px solid #e3ad43;
+
+      border-radius: 30px;
+
+      padding: 25px;
+
+      margin: 30px 0;
+
+    }
+
+    .story-card,
+
+    .lesson {
+
+      background: #fff6e3;
+
+      border-radius: 18px;
+
+      padding: 18px;
+
+      margin: 18px 0;
+
+    }
+
+    .lesson {
+
+      background: #fff8e9;
+
+      border-left: 5px solid #d6a13e;
+
+    }
+
+    .question {
+
+      background: #fff8e9;
+
+      border-radius: 16px;
+
+      padding: 18px;
+
+      margin: 18px 0;
+
+    }
+
+    button {
+
+      border: none;
+
+      border-radius: 25px;
+
+      padding: 13px 22px;
+
+      margin: 8px 5px;
+
+      background: #bd872c;
+
+      color: white;
+
+      font-family: Georgia, serif;
+
+      font-size: 1rem;
+
+      cursor: pointer;
+
+    }
+
+    button:hover {
+
+      background: #95651c;
+
+    }
+
+    .answer-button {
+
+      display: block;
+
+      width: 100%;
+
+      text-align: left;
+
+      background: #f4e5c5;
+
+      color: #493719;
+
+      border: 1px solid #d8b66f;
+
+      border-radius: 14px;
+
+      margin: 10px 0;
+
+    }
+
+    .answer-button:hover {
+
+      background: #ead5a6;
+
+    }
+
+    .answer-button:disabled {
+
+      opacity: 1;
+
+      cursor: default;
+
+    }
+
+    .feedback {
+
+      min-height: 28px;
+
+      font-weight: bold;
+
+      margin-top: 12px;
+
+    }
+
+    .progress {
+
+      font-weight: bold;
+
+      color: #8b641f;
+
+    }
+
+    textarea {
+
+      width: 100%;
+
+      min-height: 120px;
+
+      padding: 14px;
+
+      border: 2px solid #d8b66f;
+
+      border-radius: 15px;
+
+      font-family: Georgia, serif;
+
+      font-size: 1rem;
+
+      color: #493719;
+
+      background: #fffefa;
+
+      resize: vertical;
+
+    }
+
+    .prayer {
+
+      background: #fff6e3;
+
+      border-radius: 20px;
+
+      padding: 22px;
+
+      font-style: italic;
+
+    }
+
+    .navigation {
+
+      text-align: center;
+
+      margin-top: 35px;
+
+    }
+
+    .navigation a {
+
+      display: inline-block;
+
+      background: #bd872c;
+
+      color: white;
+
+      text-decoration: none;
+
+      padding: 13px 20px;
+
+      margin: 8px;
+
+      border-radius: 25px;
+
+    }
+
+    .navigation a:hover {
+
+      background: #95651c;
+
+    }
+
+    footer {
+
+      text-align: center;
+
+      margin-top: 35px;
+
+      color: #80602c;
+
+      font-size: 0.9rem;
+
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      html {
+
+        scroll-behavior: auto;
+
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <header>
+
+    <h1>La révolte de Koré</h1>
+
+    <p class="reference">Quand l'orgueil divise le peuple</p>
+
+    <p>📖 Nombres 16</p>
+
+  </header>
+
+  <div class="illustration" role="img" aria-label="Illustration symbolique d'un désert et d'une tente représentant le campement des Israélites">
+
+    <div class="symbol" aria-hidden="true">🏜️ ⛺</div>
+
+    <h2>Une dispute au milieu du peuple</h2>
+
+    <p>Dans le désert, une révolte vient troubler la communauté d'Israël.</p>
+
+  </div>
+
+  <main id="contenu">
+
+    <section>
+
+      <h2>1. Une contestation contre Moïse et Aaron</h2>
+
+      <p>Le peuple d'Israël poursuit son chemin dans le désert. Mais une grande dispute éclate dans le camp.</p>
+
+      <p>Koré, un Lévite, rassemble autour de lui plusieurs hommes. Dathan et Abiram, ainsi que d'autres responsables du peuple, se joignent à cette contestation.</p>
+
+      <p>Ils reprochent à Moïse et à Aaron de prendre trop de place dans la direction du peuple et dans le service devant Dieu.</p>
+
+      <div class="story-card">
+
+        <p>Koré et ses compagnons affirment que toute la communauté est sainte et demandent pourquoi Moïse et Aaron se placent au-dessus des autres.</p>
+
+      </div>
+
+    </section>
+
+    <section>
+
+      <h2>2. Moïse réagit avec humilité</h2>
+
+      <p>En entendant ces accusations, Moïse se jette face contre terre.</p>
+
+      <p>Il ne cherche pas simplement à gagner une dispute. Il veut que Dieu montre ce qui est juste et qui est appelé à accomplir le service qu'il a confié.</p>
+
+      <p>Moïse rappelle à Koré que les Lévites ont déjà reçu une responsabilité particulière dans le service de la tente de la Rencontre.</p>
+
+      <div class="lesson">
+
+        <strong>Une leçon :</strong>
+
+        <p>Une responsabilité est un service à accomplir, pas un moyen de se croire supérieur aux autres.</p>
+
+      </div>
+
+    </section>
+
+    <section>
+
+      <h2>3. Une épreuve pour reconnaître les responsabilités</h2>
+
+      <p>Moïse demande à Koré et à ses compagnons de se présenter devant Dieu avec des encensoirs, des récipients utilisés pour le service religieux.</p>
+
+      <p>Aaron doit lui aussi se présenter avec son encensoir.</p>
+
+      <p>Moïse demande à Dieu de faire connaître son choix et de montrer que cette contestation ne vient pas de lui-même.</p>
+
+      <p>La situation devient très grave. Dieu avertit Moïse et Aaron du danger qui menace la communauté. Moïse et Aaron intercèdent pour que tout le peuple ne soit pas détruit à cause de la faute de quelques-uns.</p>
+
+    </section>
+
+    <section>
+
+      <h2>4. Un événement terrible</h2>
+
+      <p>Moïse demande au peuple de s'éloigner des tentes de Koré, Dathan et Abiram.</p>
+
+      <p>Le récit biblique rapporte alors un événement extraordinaire et terrible : la terre s'ouvre et engloutit Dathan, Abiram, leurs familles et leurs biens. Koré et ceux qui avaient pris part à la révolte connaissent également un jugement terrible.</p>
+
+      <p>Le texte raconte aussi qu'un feu venant de Dieu consume les deux cent cinquante hommes qui présentaient l'encens.</p>
+
+      <div class="lesson">
+
+        <strong>À comprendre avec sérieux :</strong>
+
+        <p>Ce récit décrit un jugement particulier rapporté dans la Bible. Il ne faut pas en conclure que chaque malheur ou chaque difficulté vécue aujourd'hui est une punition de Dieu.</p>
+
+      </div>
+
+    </section>
+
+    <section>
+
+      <h2>5. Dieu rappelle le service d'Aaron</h2>
+
+      <p>Après cet événement, le peuple continue à se plaindre contre Moïse et Aaron.</p>
+
+      <p>Dans Nombres 17, Dieu demande à Moïse de prendre un bâton pour chaque tribu et d'y inscrire le nom de son responsable. Le bâton d'Aaron représente la tribu de Lévi.</p>
+
+      <p>Les bâtons sont déposés devant Dieu. Le lendemain, le bâton d'Aaron a bourgeonné, produit des fleurs et des amandes.</p>
+
+      <p>Ce signe confirme la responsabilité particulière confiée à Aaron dans le service sacerdotal.</p>
+
+      <div class="story-card">
+
+        <p>Le bâton fleuri est ensuite conservé comme signe destiné à rappeler au peuple cet événement.</p>
+
+      </div>
+
+    </section>
+
+    <section>
+
+      <h2>6. Ce que nous pouvons retenir</h2>
+
+      <div class="lesson">
+
+        <strong>L'humilité :</strong>
+
+        <p>Nous n'avons pas besoin de nous croire supérieurs pour avoir de la valeur.</p>
+
+      </div>
+
+      <div class="lesson">
+
+        <strong>Le respect :</strong>
+
+        <p>Nous pouvons exprimer un désaccord sans chercher à humilier ou détruire les autres.</p>
+
+      </div>
+
+      <div class="lesson">
+
+        <strong>La responsabilité :</strong>
+
+        <p>Une mission confiée demande du sérieux, du respect et un esprit de service.</p>
+
+      </div>
+
+      <div class="lesson">
+
+        <strong>La paix :</strong>
+
+        <p>Les disputes et les rivalités peuvent diviser une communauté. Chercher la vérité et le dialogue est important.</p>
+
+      </div>
+
+    </section>
+
+    <section>
+
+      <h2>7. Questions pour réfléchir</h2>
+
+      <ul>
+
+        <li>Qui était Koré ?</li>
+
+        <li>Pourquoi s'est-il opposé à Moïse et Aaron ?</li>
+
+        <li>Comment Moïse a-t-il réagi à cette contestation ?</li>
+
+        <li>Que nous apprend le bâton fleuri d'Aaron ?</li>
+
+        <li>Comment pouvons-nous éviter les rivalités dans notre vie quotidienne ?</li>
+
+      </ul>
+
+    </section>
+
+    <section>
+
+      <h2>8. Petit quiz</h2>
+
+      <p>Vérifie ce que tu as retenu de cette histoire !</p>
+
+      <p class="progress" id="progress" aria-live="polite">Question 1 sur 5</p>
+
+      <div id="quiz">
+
+        <div class="question">
+
+          <h3 id="question-text">Contre qui Koré s'est-il révolté ?</h3>
+
+          <div id="answers">
+
+            <button class="answer-button" type="button">A. Josué et Caleb</button>
+
+            <button class="answer-button" type="button">B. Moïse et Aaron</button>
+
+            <button class="answer-button" type="button">C. Abraham et Isaac</button>
+
+          </div>
+
+          <p class="feedback" id="feedback" aria-live="polite"></p>
+
+        </div>
+
+      </div>
+
+      <button id="next-button" type="button" onclick="nextQuestion()" hidden>Question suivante</button>
+
+      <p id="result" aria-live="polite"></p>
+
+      <button id="restart-button" type="button" onclick="restartQuiz()" hidden>Recommencer le quiz</button>
+
+    </section>
+
+    <section>
+
+      <h2>9. Mon moment de réflexion</h2>
+
+      <p>As-tu déjà vécu une dispute ou une situation de rivalité ? Qu'aurais-tu pu faire pour favoriser la paix ?</p>
+
+      <label for="reflection"><strong>Mon petit moment personnel :</strong></label>
+
+      <textarea id="reflection" placeholder="Aujourd'hui, je retiens que..."></textarea>
+
+      <p><small>Ton texte reste dans cette page pendant que tu l'utilises. Il n'est pas envoyé.</small></p>
+
+    </section>
+
+    <section>
+
+      <h2>10. Une prière</h2>
+
+      <div class="prayer">
+
+        <p>Seigneur,</p>
+
+        <p>Aide-moi à garder un cœur humble et à ne pas chercher à être supérieur aux autres.</p>
+
+        <p>Apprends-moi à respecter les responsabilités de chacun, à écouter avec sagesse et à rechercher la paix lorsque des disputes apparaissent.</p>
+
+        <p>Donne-moi un cœur sincère, prêt à servir et à faire ce qui est juste.</p>
+
+        <p>Amen. 🙏</p>
+
+      </div>
+
+    </section>
+
+    <div class="navigation">
+
+      <a href="personnages.html">Retour aux personnages</a>
+
+      <a href="univers.html">Retour à l'univers</a>
+
+    </div>
+
+  </main>
+
+  <footer>
+
+    <p>La Parole Vivante — Grandir dans la foi, apprendre et partager.</p>
+
+  </footer>
+
+  <script>
+
+    const questions = [
+
+      {
+
+        question: "Contre qui Koré s'est-il révolté ?",
+
+        answers: ["Josué et Caleb", "Moïse et Aaron", "Abraham et Isaac"],
+
+        correct: 1,
+
+        explanation: "Exact ! Koré a contesté l'autorité de Moïse et d'Aaron."
+
+      },
+
+      {
+
+        question: "Que reprochait Koré à Moïse et Aaron ?",
+
+        answers: [
+
+          "De prendre trop de place dans la direction du peuple",
+
+          "De ne pas connaître le désert",
+
+          "De vouloir retourner en Égypte"
+
+        ],
+
+        correct: 0,
+
+        explanation: "Oui ! Koré contestait leur rôle et leur responsabilité."
+
+      },
+
+      {
+
+        question: "Comment Moïse a-t-il réagi au début ?",
+
+        answers: [
+
+          "Il a quitté le camp",
+
+          "Il s'est jeté face contre terre",
+
+          "Il a immédiatement combattu Koré"
+
+        ],
+
+        correct: 1,
+
+        explanation: "Bravo ! Moïse s'est jeté face contre terre et a recherché la réponse de Dieu."
+
+      },
+
+      {
+
+        question: "Qu'est-il arrivé au bâton d'Aaron dans Nombres 17 ?",
+
+        answers: [
+
+          "Il a disparu",
+
+          "Il s'est transformé en pierre",
+
+          "Il a bourgeonné et produit des amandes"
+
+        ],
+
+        correct: 2,
+
+        explanation: "Exact ! Le bâton d'Aaron a produit des bourgeons, des fleurs et des amandes."
+
+      },
+
+      {
+
+        question: "Quelle leçon pouvons-nous retenir ?",
+
+        answers: [
+
+          "Il faut toujours vouloir être le premier",
+
+          "L'humilité et le respect sont importants",
+
+          "Il ne faut jamais poser de questions"
+
+        ],
+
+        correct: 1,
+
+        explanation: "Très bien ! L'humilité, le respect et le service sont essentiels."
+
+      }
+
+    ];
+
+    let currentQuestion = 0;
+
+    let score = 0;
+
+    let answered = false;
+
+    function showQuestion() {
+
+      answered = false;
+
+      const q = questions[currentQuestion];
+
+      document.getElementById("progress").textContent =
+
+        "Question " + (currentQuestion + 1) + " sur " + questions.length;
+
+      document.getElementById("question-text").textContent = q.question;
+
+      document.getElementById("feedback").textContent = "";
+
+      document.getElementById("next-button").hidden = true;
+
+      const answers = document.getElementById("answers");
+
+      answers.innerHTML = "";
+
+      q.answers.forEach((answerText, index) => {
+
+        const button = document.createElement("button");
+
+        button.type = "button";
+
+        button.className = "answer-button";
+
+        button.textContent = String.fromCharCode(65 + index) + ". " + answerText;
+
+        button.addEventListener("click", () => answer(index));
+
+        answers.appendChild(button);
+
+      });
+
+    }
+
+    function answer(selected) {
+
+      if (answered) return;
+
+      answered = true;
+
+      const q = questions[currentQuestion];
+
+      const buttons = document.querySelectorAll(".answer-button");
+
+      const feedback = document.getElementById("feedback");
+
+      buttons.forEach(button => button.disabled = true);
+
+      if (selected === q.correct) {
+
+        score++;
+
+        feedback.textContent = "Bravo ! " + q.explanation;
+
+      } else {
+
+        feedback.textContent =
+
+          "Ce n'est pas la bonne réponse. " + q.explanation;
+
+      }
+
+      document.getElementById("next-button").hidden = false;
+
+      if (currentQuestion === questions.length - 1) {
+
+        document.getElementById("next-button").textContent = "Voir mon résultat";
+
+      }
+
+    }
+
+    function nextQuestion() {
+
+      if (!answered) return;
+
+      if (currentQuestion < questions.length - 1) {
+
+        currentQuestion++;
+
+        showQuestion();
+
+      } else {
+
+        document.getElementById("quiz").hidden = true;
+
+        document.getElementById("next-button").hidden = true;
+
+        document.getElementById("progress").textContent = "Quiz terminé !";
+
+        document.getElementById("result").textContent =
+
+          "Tu as obtenu " + score + " bonne(s) réponse(s) sur " +
+
+          questions.length + ". Continue à apprendre et à grandir !";
+
+        document.getElementById("restart-button").hidden = false;
+
+      }
+
+    }
+
+    function restartQuiz() {
+
+      currentQuestion = 0;
+
+      score = 0;
+
+      document.getElementById("quiz").hidden = false;
+
+      document.getElementById("result").textContent = "";
+
+      document.getElementById("restart-button").hidden = true;
+
+      document.getElementById("next-button").textContent = "Question suivante";
+
+      showQuestion();
+
+    }
+
+    showQuestion();
+
+  </script>
+
+</body>
+
+</html>
