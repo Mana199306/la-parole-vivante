@@ -12,11 +12,17 @@
 
 <style>
 
+* {
+
+  box-sizing: border-box;
+
+}
+
 body {
 
   margin: 0;
 
-  padding: 20px;
+  padding: 25px 15px 40px;
 
   font-family: Georgia, serif;
 
@@ -24,7 +30,65 @@ body {
 
   text-align: center;
 
-  background: linear-gradient(to bottom, #fffaf0, #f5e7c9);
+  background: linear-gradient(180deg, #fffdf6, #f7ebc9);
+
+  line-height: 1.7;
+
+}
+
+header {
+
+  max-width: 850px;
+
+  margin: 20px auto 65px;
+
+}
+
+h1 {
+
+  color: #bd872c;
+
+  font-size: clamp(2.2rem, 7vw, 3.5rem);
+
+  line-height: 1.2;
+
+  margin-bottom: 25px;
+
+}
+
+.subtitle {
+
+  font-size: clamp(1.15rem, 4vw, 1.6rem);
+
+  margin-bottom: 20px;
+
+}
+
+.reference {
+
+  font-size: clamp(1.1rem, 4vw, 1.5rem);
+
+  font-weight: bold;
+
+}
+
+.portrait {
+
+  display: block;
+
+  width: 260px;
+
+  height: 260px;
+
+  max-width: 75vw;
+
+  object-fit: cover;
+
+  border-radius: 50%;
+
+  border: 9px solid #dfb34f;
+
+  margin: 35px auto;
 
 }
 
@@ -36,127 +100,327 @@ main {
 
 }
 
-h1, h2 {
-
-  color: #9b7027;
-
-}
-
-h1 {
-
-  font-size: 2.2em;
-
-}
-
-.portrait {
-
-  width: 100%;
-
-  max-width: 320px;
-
-  border-radius: 18px;
-
-  border: 4px solid #d4af62;
-
-  margin: 15px auto 25px;
-
-}
-
 section {
 
-  background: rgba(255,255,255,0.72);
+  background: #fffdfb;
 
-  border: 1px solid #dfc58e;
+  border: 2px solid #e3ad43;
 
-  border-radius: 16px;
+  border-radius: 35px;
 
-  padding: 20px;
+  padding: 35px;
 
-  margin: 22px 0;
+  margin: 35px 0;
 
-  box-shadow: 0 3px 10px rgba(120,90,35,0.08);
-
-}
-
-button {
-
-  font-family: Georgia, serif;
-
-  font-size: 1em;
-
-  cursor: pointer;
-
-  border-radius: 12px;
-
-  padding: 12px 18px;
-
-  margin: 7px;
-
-  border: 1px solid #c8a45d;
-
-  background: #f6e8c7;
-
-  color: #493719;
+  text-align: left;
 
 }
 
-button:hover {
+h2 {
 
-  background: #ead5a5;
+  color: #bd872c;
 
-}
+  text-align: center;
 
-.main-button {
+  font-size: clamp(1.7rem, 5vw, 2.3rem);
 
-  background: #b68a3b;
+  margin: 5px 0 25px;
 
-  color: white;
-
-  border: none;
+  line-height: 1.35;
 
 }
 
-#feedback {
+h3 {
+
+  color: #9f7127;
+
+  font-size: 1.45rem;
+
+  margin-top: 25px;
+
+}
+
+p, li {
+
+  font-size: clamp(1.1rem, 3.8vw, 1.4rem);
+
+}
+
+.story-part {
+
+  background: #fffaf0;
+
+  border: 1.5px solid #efd69e;
+
+  border-radius: 22px;
+
+  padding: 22px;
+
+  margin: 25px 0;
+
+}
+
+.story-part h3 {
+
+  margin-top: 0;
+
+}
+
+.bible {
 
   font-weight: bold;
 
-  margin: 15px 0;
+  color: #9b7029;
 
 }
 
-.navigation {
+.quiz-intro {
 
-  margin-top: 30px;
+  text-align: left;
 
-}
-
-.navigation a {
-
-  display: inline-block;
-
-  text-decoration: none;
-
-  background: #b68a3b;
-
-  color: white;
-
-  padding: 12px 18px;
-
-  border-radius: 12px;
-
-  margin: 7px;
+  margin-bottom: 25px;
 
 }
 
-#answers button {
+.question-card {
+
+  background: #fffaf0;
+
+  border: 2px solid #efd69e;
+
+  border-radius: 28px;
+
+  padding: 25px;
+
+  margin: 25px 0;
+
+}
+
+.question-card h3 {
+
+  color: #493719;
+
+  font-size: clamp(1.25rem, 4vw, 1.65rem);
+
+  line-height: 1.5;
+
+  margin: 10px 0 25px;
+
+}
+
+.answer {
 
   display: block;
 
   width: 100%;
 
-  max-width: 520px;
+  padding: 16px 20px;
 
-  margin: 10px auto;
+  margin: 12px 0;
+
+  border: 2px solid #dfa83e;
+
+  border-radius: 22px;
+
+  background: #fff0ca;
+
+  color: #493719;
+
+  font-family: Georgia, serif;
+
+  font-size: clamp(1.1rem, 3.8vw, 1.4rem);
+
+  text-align: left;
+
+  cursor: pointer;
+
+}
+
+.answer:hover:not(:disabled) {
+
+  background: #f8dfaa;
+
+}
+
+.answer:disabled {
+
+  cursor: default;
+
+  opacity: 1;
+
+}
+
+.answer.correct {
+
+  background: #dcefd8;
+
+  border-color: #60965a;
+
+}
+
+.answer.wrong {
+
+  background: #f7dddd;
+
+  border-color: #bd7777;
+
+}
+
+.feedback {
+
+  font-size: 1.15rem;
+
+  font-weight: bold;
+
+  margin-top: 18px;
+
+  min-height: 35px;
+
+}
+
+.quiz-controls {
+
+  text-align: center;
+
+  margin-top: 25px;
+
+}
+
+.quiz-button {
+
+  background: #bd872c;
+
+  color: white;
+
+  border: none;
+
+  border-radius: 30px;
+
+  padding: 15px 28px;
+
+  font-family: Georgia, serif;
+
+  font-size: 1.15rem;
+
+  cursor: pointer;
+
+  margin: 8px;
+
+}
+
+.quiz-button:hover {
+
+  background: #95651c;
+
+}
+
+#result {
+
+  text-align: center;
+
+  font-size: 1.4rem;
+
+  font-weight: bold;
+
+  color: #9b7029;
+
+  margin-top: 20px;
+
+}
+
+.reflection {
+
+  background: #fffaf0;
+
+  border-left: 5px solid #dfb34f;
+
+  padding: 12px 20px;
+
+  margin: 15px 0;
+
+  border-radius: 12px;
+
+}
+
+.prayer {
+
+  text-align: center;
+
+  font-style: italic;
+
+}
+
+.navigation {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  justify-content: center;
+
+  gap: 18px;
+
+  margin: 45px auto 20px;
+
+  text-align: center;
+
+}
+
+.nav-button {
+
+  display: inline-block;
+
+  background: #bd872c;
+
+  color: white;
+
+  text-decoration: none;
+
+  padding: 15px 24px;
+
+  border-radius: 30px;
+
+  font-size: 1.1rem;
+
+  border: 2px solid #e3b957;
+
+}
+
+.nav-button:hover {
+
+  background: #95651c;
+
+}
+
+@media (max-width: 500px) {
+
+  body {
+
+    padding: 15px 12px 30px;
+
+  }
+
+  section {
+
+    padding: 22px 18px;
+
+    border-radius: 28px;
+
+  }
+
+  .question-card {
+
+    padding: 20px;
+
+  }
+
+  .portrait {
+
+    width: 230px;
+
+    height: 230px;
+
+  }
 
 }
 
@@ -166,171 +430,441 @@ button:hover {
 
 <body>
 
+<header>
+
+  <h1>🌿 Esther 🌿</h1>
+
+  <img
+
+    class="portrait"
+
+    src="7C25D4BC-C6B6-413A-B725-F38B17E639A3.jpg"
+
+    alt="Portrait d'Esther"
+
+    loading="lazy"
+
+  >
+
+  <p class="subtitle">
+
+    Découvrons l'histoire d'Esther, une jeune femme courageuse
+
+    que Dieu a placée dans une position particulière pour sauver son peuple.
+
+  </p>
+
+  <p class="reference">
+
+    📖 Livre d'Esther, chapitres 1 à 10
+
+  </p>
+
+</header>
+
 <main>
 
-<h1>Esther</h1>
-
-<p>Une femme courageuse placée au bon endroit pour sauver son peuple.</p>
-
-<img class="portrait"
-
-src="7C25D4BC-C6B6-413A-B725-F38B17E639A3.jpg"
-
-alt="Portrait d'Esther">
-
 <section>
 
-<h2>L'histoire d'Esther</h2>
+  <h2>📖 L'histoire d'Esther</h2>
 
-<p>
+  <div class="story-part">
 
-Esther était une jeune femme juive qui devint reine de Perse.
+    <h3>1. Une jeune femme appelée Esther</h3>
 
-Elle avait été élevée par son cousin Mardochée.
+    <p>
 
-</p>
+      Esther était une jeune femme juive qui vivait en Perse.
 
-<p>
+      Elle était orpheline et avait été élevée par son cousin
 
-Un jour, Haman, un homme puissant du royaume, prépara un terrible
+      Mardochée, qui prenait soin d'elle comme de sa propre fille.
 
-projet contre le peuple juif. Mardochée demanda à Esther d'intervenir
+    </p>
 
-auprès du roi pour défendre son peuple.
+    <p>
 
-</p>
+      À cette époque, le roi Assuérus cherchait une nouvelle reine.
 
-<p>
+      Esther fut conduite au palais parmi les jeunes femmes
 
-Esther savait que se présenter devant le roi sans y être invitée
+      qui devaient être présentées au roi.
 
-pouvait être dangereux. Mais elle choisit de faire preuve de courage.
+    </p>
 
-Elle demanda aux Juifs de jeûner pour elle, puis elle se présenta
+    <p class="bible">À lire : Esther 2:5-8</p>
 
-devant le roi.
+  </div>
 
-</p>
+  <div class="story-part">
 
-<p>
+    <h3>2. Esther devient reine</h3>
 
-Avec sagesse et patience, Esther révéla le projet d'Haman.
+    <p>
 
-Le peuple juif fut sauvé.
+      Esther plut au roi plus que toutes les autres jeunes femmes.
 
-</p>
+      Il plaça la couronne royale sur sa tête et la choisit
 
-<p><strong>Référence biblique :</strong> Livre d'Esther, chapitres 1 à 10.</p>
+      comme nouvelle reine.
+
+    </p>
+
+    <p>
+
+      Mardochée lui avait conseillé de ne pas révéler
+
+      son origine juive. Esther suivit ce conseil.
+
+    </p>
+
+    <p class="bible">À lire : Esther 2:9-18</p>
+
+  </div>
+
+  <div class="story-part">
+
+    <h3>3. Un danger menace le peuple juif</h3>
+
+    <p>
+
+      Un homme nommé Haman occupait une place importante
+
+      auprès du roi. Il voulait que tout le monde s'incline devant lui.
+
+    </p>
+
+    <p>
+
+      Mardochée refusa de s'incliner devant Haman.
+
+      Haman se mit alors en colère et décida de faire détruire
+
+      tous les Juifs du royaume.
+
+    </p>
+
+    <p>
+
+      Un décret fut envoyé dans tout le royaume pour annoncer
+
+      cette terrible décision.
+
+    </p>
+
+    <p class="bible">À lire : Esther 3:1-15</p>
+
+  </div>
+
+  <div class="story-part">
+
+    <h3>4. Mardochée demande de l'aide à Esther</h3>
+
+    <p>
+
+      Lorsque Mardochée apprit ce qui allait arriver,
+
+      il fut profondément bouleversé.
+
+    </p>
+
+    <p>
+
+      Il demanda à Esther d'intervenir auprès du roi
+
+      pour sauver son peuple.
+
+    </p>
+
+    <p>
+
+      Esther savait qu'entrer chez le roi sans y être invitée
+
+      pouvait lui coûter la vie. Elle avait donc peur,
+
+      mais elle comprit qu'elle devait agir.
+
+    </p>
+
+    <p class="bible">À lire : Esther 4:1-14</p>
+
+  </div>
+
+  <div class="story-part">
+
+    <h3>5. Esther prend une décision courageuse</h3>
+
+    <p>
+
+      Esther demanda à Mardochée de rassembler les Juifs
+
+      de Suse et de jeûner pendant trois jours pour elle.
+
+    </p>
+
+    <p>
+
+      Elle et ses servantes jeûnèrent également.
+
+      Puis Esther décida d'aller voir le roi,
+
+      même si cela était dangereux.
+
+    </p>
+
+    <p>
+
+      Elle déclara : « Si je dois périr, je périrai. »
+
+      Elle était prête à risquer sa vie pour sauver son peuple.
+
+    </p>
+
+    <p class="bible">À lire : Esther 4:15-17</p>
+
+  </div>
+
+  <div class="story-part">
+
+    <h3>6. Esther révèle la vérité au roi</h3>
+
+    <p>
+
+      Le roi accueillit Esther et lui demanda ce qu'elle désirait.
+
+      Elle l'invita avec Haman à deux repas.
+
+    </p>
+
+    <p>
+
+      Lors du deuxième repas, Esther révéla au roi qu'elle
+
+      appartenait au peuple juif et que Haman voulait faire
+
+      détruire son peuple.
+
+    </p>
+
+    <p>
+
+      Le roi fut bouleversé par cette révélation.
+
+      Le projet de Haman fut déjoué et celui-ci fut condamné.
+
+    </p>
+
+    <p class="bible">À lire : Esther 5 à 7</p>
+
+  </div>
+
+  <div class="story-part">
+
+    <h3>7. Le peuple est sauvé</h3>
+
+    <p>
+
+      Le roi autorisa Esther et Mardochée à faire préparer
+
+      un nouveau décret permettant aux Juifs de se défendre.
+
+    </p>
+
+    <p>
+
+      Le peuple fut sauvé de ses ennemis.
+
+      Les Juifs célébrèrent ensuite leur délivrance
+
+      en instituant la fête de Pourim.
+
+    </p>
+
+    <p>
+
+      Esther avait fait preuve de courage au moment où
+
+      son peuple avait le plus besoin d'elle.
+
+    </p>
+
+    <p class="bible">À lire : Esther 8 et 9</p>
+
+  </div>
 
 </section>
 
 <section>
 
-<h2>Ce que nous retenons</h2>
+  <h2>💛 Ce que nous retenons</h2>
 
-<p>
+  <p>
 
-L'histoire d'Esther nous enseigne que le courage, la sagesse et la foi
+    Esther était une jeune femme qui aurait pu choisir
 
-peuvent nous aider à faire ce qui est juste, même lorsque cela nous
+    de garder le silence pour protéger sa propre vie.
 
-semble difficile.
+    Pourtant, elle décida de prendre un risque pour sauver
 
-</p>
+    son peuple.
+
+  </p>
+
+  <p>
+
+    Son histoire nous rappelle que le courage consiste parfois
+
+    à agir malgré la peur, à défendre les autres et à utiliser
+
+    la place que nous occupons pour faire le bien.
+
+  </p>
+
+  <p>
+
+    Le livre d'Esther nous montre aussi l'importance du jeûne,
+
+    de la solidarité et de la détermination dans les moments difficiles.
+
+  </p>
+
+</section>
+
+<section id="quiz">
+
+  <h2>🎯 Le quiz d'Esther</h2>
+
+  <p class="quiz-intro">
+
+    Réponds aux cinq questions pour vérifier ce que tu as appris !
+
+  </p>
+
+  <div id="question-area"></div>
+
+  <div class="quiz-controls">
+
+    <button class="quiz-button" id="next-button" onclick="nextQuestion()" hidden>
+
+      Question suivante →
+
+    </button>
+
+    <div id="result" aria-live="polite"></div>
+
+    <button class="quiz-button" id="restart-button" onclick="restartQuiz()" hidden>
+
+      Recommencer le quiz
+
+    </button>
+
+  </div>
 
 </section>
 
 <section>
 
-<h2>Quiz : connais-tu l'histoire d'Esther ?</h2>
+  <h2>🌱 Les leçons à retenir</h2>
 
-<p id="question"></p>
+  <ul>
 
-<div id="answers"></div>
+    <li>Le courage, c'est parfois agir même lorsque nous avons peur.</li>
 
-<p id="feedback"></p>
+    <li>Nous pouvons défendre les personnes qui sont en danger.</li>
 
-<p id="progress"></p>
+    <li>Il est important de ne pas rester silencieux devant l'injustice.</li>
 
-<p id="score"></p>
+    <li>Nous pouvons utiliser nos capacités et notre place pour aider les autres.</li>
 
-<button id="nextButton" class="main-button" onclick="nextQuestion()" style="display:none;">
+    <li>La solidarité nous rend plus forts dans les moments difficiles.</li>
 
-Question suivante
+    <li>La confiance en Dieu peut nous donner de la force pour avancer.</li>
 
-</button>
-
-<button id="restartButton" class="main-button" onclick="restartQuiz()" style="display:none;">
-
-Recommencer le quiz
-
-</button>
+  </ul>
 
 </section>
 
 <section>
 
-<h2>Les leçons à retenir</h2>
+  <h2>💭 Les questions à se poser</h2>
 
-<ul style="text-align:left; line-height:1.8;">
+  <div class="reflection">
 
-<li>Le courage nous aide à défendre ce qui est juste.</li>
+    Est-ce que j'ose faire ce qui est juste même lorsque j'ai peur ?
 
-<li>La sagesse nous apprend à choisir le bon moment et les bons mots.</li>
+  </div>
 
-<li>Nous pouvons aider les autres, même lorsque nous avons peur.</li>
+  <div class="reflection">
 
-<li>Notre place et nos talents peuvent servir à faire le bien.</li>
+    Est-ce que je défends les personnes qui sont traitées injustement ?
 
-<li>La prière et le jeûne ont une place importante dans l'histoire d'Esther.</li>
+  </div>
 
-</ul>
+  <div class="reflection">
 
-</section>
+    Comment puis-je utiliser mes qualités pour aider les autres ?
 
-<section>
+  </div>
 
-<h2>Les questions à se poser</h2>
+  <div class="reflection">
 
-<ul style="text-align:left; line-height:1.8;">
+    Est-ce que je prends le temps de réfléchir et de prier avant une décision importante ?
 
-<li>Est-ce que j'ose défendre quelqu'un qui est traité injustement ?</li>
+  </div>
 
-<li>Comment puis-je faire preuve de courage dans ma vie ?</li>
+  <div class="reflection">
 
-<li>Est-ce que je prends le temps de réfléchir avant d'agir ?</li>
+    Si quelqu'un a besoin de moi, suis-je prêt à lui tendre la main ?
 
-<li>Comment puis-je utiliser mes capacités pour aider les autres ?</li>
-
-</ul>
+  </div>
 
 </section>
 
 <section>
 
-<h2>Une prière</h2>
+  <h2>🙏 La prière</h2>
 
-<p>
+  <p class="prayer">
 
-Seigneur, donne-moi le courage d'Esther, la sagesse dans mes décisions
+    Seigneur, merci pour l'histoire d'Esther.
 
-et un cœur rempli d'amour pour les autres. Aide-moi à défendre ceux
+    Donne-moi le courage de faire ce qui est juste,
 
-qui en ont besoin et à faire ce qui est juste, même lorsque cela
+    même lorsque j'ai peur.
 
-est difficile. Amen.
+    Aide-moi à défendre les personnes qui souffrent,
 
-</p>
+    à ne pas fermer les yeux devant l'injustice
+
+    et à utiliser mes capacités pour faire le bien.
+
+    Apprends-moi à rester fidèle, à faire preuve de solidarité
+
+    et à avoir confiance en toi dans les moments difficiles.
+
+    Merci de nous donner la force d'avancer.
+
+    Amen.
+
+  </p>
 
 </section>
 
-<div class="navigation">
+<section class="navigation">
 
-<a href="personnages.html">← Retour aux personnages</a>
+  <a class="nav-button" href="personnages.html">
 
-<a href="univers.html">← Retour à l'univers</a>
+    ← Retour aux personnages
 
-</div>
+  </a>
+
+  <a class="nav-button" href="univers.html">
+
+    ← Retour à l'univers
+
+  </a>
+
+</section>
 
 </main>
 
@@ -340,61 +874,101 @@ const questions = [
 
   {
 
-    question: "Qui était Esther ?",
+    question: "1. Qui avait élevé Esther lorsqu'elle était orpheline ?",
 
-    answers: ["Une reine", "Une bergère", "Une prophétesse"],
+    answers: [
 
-    correct: 0,
+      "A. Le roi",
 
-    explanation: "Esther devint reine de Perse."
+      "B. Mardochée",
 
-  },
+      "C. Haman"
 
-  {
-
-    question: "Qui avait élevé Esther ?",
-
-    answers: ["David", "Mardochée", "Moïse"],
+    ],
 
     correct: 1,
 
-    explanation: "Mardochée était le cousin d'Esther et l'avait élevée."
+    explanation: "Mardochée avait élevé Esther comme sa propre fille. (Esther 2:7)"
 
   },
 
   {
 
-    question: "Qui voulait faire du mal au peuple juif ?",
+    question: "2. Quel homme voulait faire détruire le peuple juif ?",
 
-    answers: ["Haman", "Le roi David", "Joseph"],
+    answers: [
+
+      "A. Haman",
+
+      "B. Mardochée",
+
+      "C. Le prophète Samuel"
+
+    ],
 
     correct: 0,
 
-    explanation: "Haman avait préparé un projet contre le peuple juif."
+    explanation: "Haman avait préparé un projet pour faire détruire tous les Juifs du royaume. (Esther 3:6)"
 
   },
 
   {
 
-    question: "Que demanda Esther avant de se présenter devant le roi ?",
+    question: "3. Combien de jours Esther et les Juifs ont-ils jeûné avant son intervention ?",
 
-    answers: ["De partir du royaume", "De jeûner pour elle", "De construire un palais"],
+    answers: [
 
-    correct: 1,
+      "A. Un jour",
 
-    explanation: "Esther demanda aux Juifs de jeûner pour elle."
+      "B. Sept jours",
 
-  },
+      "C. Trois jours"
 
-  {
-
-    question: "Quelle qualité Esther a-t-elle montrée ?",
-
-    answers: ["La méchanceté", "L'orgueil", "Le courage"],
+    ],
 
     correct: 2,
 
-    explanation: "Esther a fait preuve de courage pour sauver son peuple."
+    explanation: "Esther demanda aux Juifs de jeûner pendant trois jours et trois nuits. (Esther 4:16)"
+
+  },
+
+  {
+
+    question: "4. Pourquoi Esther est-elle allée voir le roi ?",
+
+    answers: [
+
+      "A. Pour demander une nouvelle couronne",
+
+      "B. Pour sauver son peuple",
+
+      "C. Pour quitter le palais"
+
+    ],
+
+    correct: 1,
+
+    explanation: "Esther risqua sa vie pour demander au roi de protéger son peuple. (Esther 4:14-16)"
+
+  },
+
+  {
+
+    question: "5. Comment s'appelle la fête célébrée par les Juifs après leur délivrance ?",
+
+    answers: [
+
+      "A. Pourim",
+
+      "B. Pâque",
+
+      "C. Pentecôte"
+
+    ],
+
+    correct: 0,
+
+    explanation: "La fête de Pourim fut instituée pour célébrer la délivrance des Juifs. (Esther 9:20-28)"
 
   }
 
@@ -410,33 +984,43 @@ function showQuestion() {
 
   answered = false;
 
-  const q = questions[currentQuestion];
+  const question = questions[currentQuestion];
 
-  document.getElementById("question").textContent = q.question;
+  const area = document.getElementById("question-area");
 
-  document.getElementById("answers").innerHTML = "";
+  document.getElementById("result").textContent = "";
 
-  document.getElementById("feedback").textContent = "";
+  document.getElementById("next-button").hidden = true;
 
-  document.getElementById("progress").textContent =
+  document.getElementById("restart-button").hidden = true;
 
-    "Question " + (currentQuestion + 1) + " sur " + questions.length;
+  area.innerHTML = `
 
-  document.getElementById("score").textContent = "Score : " + score;
+    <div class="question-card">
 
-  document.getElementById("nextButton").style.display = "none";
+      <h3>${question.question}</h3>
 
-  document.getElementById("restartButton").style.display = "none";
+      <div id="answers"></div>
 
-  q.answers.forEach((answer, index) => {
+      <div class="feedback" id="feedback" aria-live="polite"></div>
+
+    </div>
+
+  `;
+
+  const answersArea = document.getElementById("answers");
+
+  question.answers.forEach((answer, index) => {
 
     const button = document.createElement("button");
+
+    button.className = "answer";
 
     button.textContent = answer;
 
     button.onclick = () => checkAnswer(index);
 
-    document.getElementById("answers").appendChild(button);
+    answersArea.appendChild(button);
 
   });
 
@@ -448,35 +1032,49 @@ function checkAnswer(index) {
 
   answered = true;
 
-  const q = questions[currentQuestion];
+  const question = questions[currentQuestion];
 
-  const buttons = document.querySelectorAll("#answers button");
+  const buttons = document.querySelectorAll(".answer");
 
-  if (index === q.correct) {
+  const feedback = document.getElementById("feedback");
+
+  buttons.forEach((button, i) => {
+
+    button.disabled = true;
+
+    if (i === question.correct) {
+
+      button.classList.add("correct");
+
+    }
+
+    if (i === index && index !== question.correct) {
+
+      button.classList.add("wrong");
+
+    }
+
+  });
+
+  if (index === question.correct) {
 
     score++;
 
-    document.getElementById("feedback").textContent =
-
-      "Bonne réponse ! " + q.explanation;
+    feedback.textContent = "Bravo ! Bonne réponse ! 🌟 " + question.explanation;
 
   } else {
 
-    document.getElementById("feedback").textContent =
-
-      "Ce n'est pas la bonne réponse. " + q.explanation;
+    feedback.textContent = "Ce n'est pas la bonne réponse. 💛 " + question.explanation;
 
   }
 
-  buttons.forEach(button => button.disabled = true);
+  if (currentQuestion < questions.length - 1) {
 
-  document.getElementById("score").textContent = "Score : " + score;
+    document.getElementById("next-button").hidden = false;
 
-  document.getElementById("nextButton").style.display = "inline-block";
+  } else {
 
-  if (currentQuestion === questions.length - 1) {
-
-    document.getElementById("nextButton").textContent = "Voir mon résultat";
+    finishQuiz();
 
   }
 
@@ -488,35 +1086,37 @@ function nextQuestion() {
 
     currentQuestion++;
 
-    document.getElementById("nextButton").textContent = "Question suivante";
-
     showQuestion();
-
-  } else {
-
-    showResult();
 
   }
 
 }
 
-function showResult() {
+function finishQuiz() {
 
-  document.getElementById("question").textContent = "Bravo ! Quiz terminé.";
+  document.getElementById("next-button").hidden = true;
 
-  document.getElementById("answers").innerHTML = "";
+  const result = document.getElementById("result");
 
-  document.getElementById("feedback").textContent =
+  result.textContent = "Ton score : " + score + " / " + questions.length;
 
-    "Tu as obtenu " + score + " bonne(s) réponse(s) sur " + questions.length + ".";
+  const message = document.createElement("p");
 
-  document.getElementById("progress").textContent = "Fin du quiz";
+  message.textContent =
 
-  document.getElementById("score").textContent = "Score final : " + score + " / " + questions.length;
+    score === 5
 
-  document.getElementById("nextButton").style.display = "none";
+      ? "Excellent ! Tu connais très bien l'histoire d'Esther ! 🏆"
 
-  document.getElementById("restartButton").style.display = "inline-block";
+      : score >= 3
+
+      ? "Bravo ! Continue à découvrir la Parole de Dieu ! 💛"
+
+      : "Continue à apprendre ! Tu peux relire l'histoire et recommencer. 🌱";
+
+  result.appendChild(message);
+
+  document.getElementById("restart-button").hidden = false;
 
 }
 
