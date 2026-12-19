@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="theme-color" content="#f7ebc9">
+
+  <meta name="description" content="Découvre la tente de la rencontre et la présence de Dieu au milieu de son peuple.">
+
+  <title>La tente de la rencontre - La Parole Vivante</title>
+
+  <style>
+
+    * {
+
+      box-sizing: border-box;
+
+    }
+
+    html {
+
+      scroll-behavior: smooth;
+
+    }
+
+    body {
+
+      margin: 0;
+
+      padding: 25px 15px 40px;
+
+      min-height: 100vh;
+
+      background: linear-gradient(180deg, #fffdf6, #f7ebc9);
+
+      color: #493719;
+
+      font-family: Georgia, serif;
+
+      line-height: 1.7;
+
+    }
+
+    a:focus-visible,
+
+    button:focus-visible,
+
+    textarea:focus-visible {
+
+      outline: 3px solid #6546a5;
+
+      outline-offset: 4px;
+
+    }
+
+    .skip-link {
+
+      position: absolute;
+
+      left: -9999px;
+
+      top: 10px;
+
+      background: white;
+
+      padding: 12px;
+
+      z-index: 10;
+
+    }
+
+    .skip-link:focus {
+
+      left: 10px;
+
+    }
+
+    header {
+
+      max-width: 850px;
+
+      margin: 0 auto 30px;
+
+      text-align: center;
+
+    }
+
+    h1 {
+
+      color: #bd872c;
+
+      font-size: clamp(2rem, 7vw, 3rem);
+
+      line-height: 1.2;
+
+    }
+
+    h2 {
+
+      color: #a87520;
+
+      margin-top: 0;
+
+    }
+
+    .subtitle {
+
+      font-size: 1.15rem;
+
+      font-style: italic;
+
+    }
+
+    .hero {
+
+      max-width: 850px;
+
+      margin: 25px auto;
+
+      padding: 35px 20px;
+
+      border: 9px solid #d9aa4c;
+
+      border-radius: 28px;
+
+      background: linear-gradient(145deg, #fff9e9, #f1dfb3);
+
+      text-align: center;
+
+    }
+
+    .hero-symbol {
+
+      font-size: clamp(4rem, 15vw, 7rem);
+
+      line-height: 1.3;
+
+    }
+
+    .hero p {
+
+      font-size: 1.1rem;
+
+      font-weight: bold;
+
+    }
+
+    main {
+
+      max-width: 850px;
+
+      margin: auto;
+
+    }
+
+    section {
+
+      margin: 30px 0;
+
+      padding: 25px;
+
+      background: #fffdfb;
+
+      border: 2px solid #e3ad43;
+
+      border-radius: 30px;
+
+    }
+
+    .story-card {
+
+      margin: 18px 0;
+
+      padding: 18px;
+
+      background: #fff6e3;
+
+      border-radius: 18px;
+
+    }
+
+    .lesson {
+
+      padding: 18px;
+
+      margin: 15px 0;
+
+      background: #fff8e9;
+
+      border-left: 5px solid #d9aa4c;
+
+      border-radius: 12px;
+
+    }
+
+    .reference {
+
+      color: #80602b;
+
+      font-style: italic;
+
+    }
+
+    .quiz-question {
+
+      margin: 20px 0;
+
+      padding: 15px;
+
+      background: #fff6e3;
+
+      border-radius: 15px;
+
+    }
+
+    .quiz-question label {
+
+      display: block;
+
+      margin: 9px 0;
+
+      cursor: pointer;
+
+    }
+
+    input[type="radio"] {
+
+      margin-right: 8px;
+
+      accent-color: #a87520;
+
+    }
+
+    button {
+
+      padding: 12px 20px;
+
+      margin: 8px 5px 8px 0;
+
+      border: none;
+
+      border-radius: 25px;
+
+      background: #bd872c;
+
+      color: white;
+
+      font-family: inherit;
+
+      font-size: 1rem;
+
+      cursor: pointer;
+
+    }
+
+    button:hover {
+
+      background: #95671d;
+
+    }
+
+    #quiz-result {
+
+      margin-top: 18px;
+
+      font-weight: bold;
+
+    }
+
+    textarea {
+
+      width: 100%;
+
+      min-height: 130px;
+
+      padding: 14px;
+
+      border: 2px solid #e3ad43;
+
+      border-radius: 15px;
+
+      background: #fffdf8;
+
+      color: #493719;
+
+      font-family: inherit;
+
+      font-size: 1rem;
+
+      resize: vertical;
+
+    }
+
+    .prayer {
+
+      font-style: italic;
+
+      text-align: center;
+
+      background: #fff6e3;
+
+      padding: 22px;
+
+      border-radius: 20px;
+
+    }
+
+    .navigation {
+
+      text-align: center;
+
+      margin: 35px auto 10px;
+
+    }
+
+    .navigation a {
+
+      display: inline-block;
+
+      margin: 8px;
+
+      padding: 12px 20px;
+
+      border-radius: 25px;
+
+      background: #bd872c;
+
+      color: white;
+
+      text-decoration: none;
+
+      font-weight: bold;
+
+    }
+
+    .navigation a:hover {
+
+      background: #95671d;
+
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      html {
+
+        scroll-behavior: auto;
+
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <header>
+
+    <h1>La tente de la rencontre</h1>
+
+    <p class="subtitle">Dieu au milieu de son peuple</p>
+
+    <p>Une histoire de présence, de confiance et de fidélité.</p>
+
+  </header>
+
+  <div class="hero" role="img" aria-label="Illustration symbolique d'une tente dans le désert, sous une nuée lumineuse.">
+
+    <div class="hero-symbol" aria-hidden="true">⛺ ☁️ ✨</div>
+
+    <p>Dieu accompagne son peuple dans le désert.</p>
+
+  </div>
+
+  <main id="contenu">
+
+    <section>
+
+      <h2>📖 Le contexte de l'histoire</h2>
+
+      <p>
+
+        Après l'épisode du veau d'or, le peuple d'Israël a besoin de retrouver
+
+        son chemin avec Dieu. Moïse continue de chercher la présence et la
+
+        direction de Dieu pour guider le peuple.
+
+      </p>
+
+      <p class="reference">Références : Exode 32 à 34.</p>
+
+    </section>
+
+    <section>
+
+      <h2>⛺ 1. La tente de la rencontre</h2>
+
+      <div class="story-card">
+
+        <p>
+
+          Moïse prend une tente et la dresse à l'extérieur du camp. Il l'appelle
+
+          la tente de la rencontre.
+
+        </p>
+
+        <p>
+
+          Ceux qui désirent consulter l'Éternel peuvent se rendre à cette tente.
+
+          Lorsque Moïse y entre, la colonne de nuée descend et se tient à
+
+          l'entrée. Le peuple peut voir cette nuée et se prosterner devant sa
+
+          tente.
+
+        </p>
+
+        <p>
+
+          Dieu parle avec Moïse. Le récit décrit cette rencontre comme une
+
+          relation proche, semblable à celle d'un homme qui parle avec son ami.
+
+        </p>
+
+        <p>
+
+          Josué, fils de Nun, jeune serviteur de Moïse, ne quitte pas la tente.
+
+        </p>
+
+      </div>
+
+      <p class="reference">Référence : Exode 33:7-11.</p>
+
+    </section>
+
+    <section>
+
+      <h2>🙏 2. Moïse demande à Dieu de rester avec son peuple</h2>
+
+      <div class="story-card">
+
+        <p>
+
+          Moïse ne veut pas avancer sans la présence de Dieu. Il lui demande
+
+          de lui faire connaître ses voies et de l'accompagner.
+
+        </p>
+
+        <p>
+
+          Dieu lui répond qu'il sera avec lui et qu'il lui donnera du repos.
+
+          Moïse insiste : il veut que Dieu accompagne aussi le peuple tout entier.
+
+        </p>
+
+        <p>
+
+          Pour Moïse, la présence de Dieu est ce qui distingue véritablement
+
+          ce peuple et lui donne son identité.
+
+        </p>
+
+      </div>
+
+      <p class="reference">Référence : Exode 33:12-17.</p>
+
+    </section>
+
+    <section>
+
+      <h2>🏕️ 3. Le sanctuaire est construit</h2>
+
+      <div class="story-card">
+
+        <p>
+
+          Dieu donne à Moïse des instructions pour construire un sanctuaire,
+
+          un lieu consacré à sa présence au milieu des Israélites.
+
+        </p>
+
+        <p>
+
+          Le peuple participe à sa construction en apportant volontairement
+
+          des matériaux. Des artisans réalisent le travail demandé : les
+
+          éléments de la tente, les rideaux, les objets et le mobilier sacré.
+
+        </p>
+
+        <p>
+
+          Tout est préparé selon les instructions données à Moïse.
+
+        </p>
+
+      </div>
+
+      <p class="reference">Références : Exode 25 à 31 et Exode 35 à 40.</p>
+
+    </section>
+
+    <section>
+
+      <h2>☁️ 4. La gloire de Dieu remplit le tabernacle</h2>
+
+      <div class="story-card">
+
+        <p>
+
+          Lorsque le tabernacle est achevé et dressé, la nuée le couvre et
+
+          la gloire de l'Éternel remplit le sanctuaire.
+
+        </p>
+
+        <p>
+
+          La présence de Dieu est si impressionnante que Moïse ne peut pas
+
+          entrer dans la tente de la rencontre, car la nuée repose sur elle.
+
+        </p>
+
+        <p>
+
+          La nuée devient ensuite un signe pour guider les déplacements
+
+          des Israélites :
+
+        </p>
+
+        <ul>
+
+          <li>Lorsque la nuée s'élève au-dessus du tabernacle, le peuple se met en route.</li>
+
+          <li>Lorsque la nuée reste en place, le peuple demeure dans son camp.</li>
+
+          <li>La nuit, un feu est visible dans la nuée.</li>
+
+        </ul>
+
+        <p>
+
+          Ainsi, les Israélites avancent ou attendent selon le signe que Dieu
+
+          leur donne.
+
+        </p>
+
+      </div>
+
+      <p class="reference">Référence : Exode 40:33-38.</p>
+
+    </section>
+
+    <section>
+
+      <h2>💛 Ce que cette histoire nous enseigne</h2>
+
+      <div class="lesson">
+
+        <strong>1. Dieu veut être proche de son peuple.</strong>
+
+        <p>La tente de la rencontre rappelle l'importance de chercher la présence de Dieu.</p>
+
+      </div>
+
+      <div class="lesson">
+
+        <strong>2. Nous pouvons demander à Dieu de nous guider.</strong>
+
+        <p>Comme Moïse, nous pouvons lui confier nos chemins et nos décisions.</p>
+
+      </div>
+
+      <div class="lesson">
+
+        <strong>3. Il y a un temps pour avancer et un temps pour attendre.</strong>
+
+        <p>Le peuple apprenait à suivre la direction donnée par Dieu.</p>
+
+      </div>
+
+      <div class="lesson">
+
+        <strong>4. Chacun peut contribuer à une œuvre commune.</strong>
+
+        <p>Les Israélites ont participé à la construction du sanctuaire avec leurs dons et leurs talents.</p>
+
+      </div>
+
+    </section>
+
+    <section>
+
+      <h2>🌱 Une question pour réfléchir</h2>
+
+      <p>
+
+        Si tu devais apprendre à faire confiance à Dieu dans une situation
+
+        de ta vie, qu'aimerais-tu lui demander ?
+
+      </p>
+
+      <textarea
+
+        id="reflection"
+
+        aria-label="Écris ici ta réflexion personnelle"
+
+        placeholder="Je peux écrire ma réflexion ici..."
+
+      ></textarea>
+
+      <p class="reference">
+
+        Ta réflexion reste dans cette page pendant son utilisation.
+
+        Elle n'est pas envoyée.
+
+      </p>
+
+    </section>
+
+    <section>
+
+      <h2>🧠 Le petit quiz biblique</h2>
+
+      <p>Vérifie ce que tu as retenu de cette histoire !</p>
+
+      <form id="quiz">
+
+        <div class="quiz-question">
+
+          <p><strong>1. Comment Moïse appelle-t-il la tente dressée à l'extérieur du camp ?</strong></p>
+
+          <label><input type="radio" name="q1" value="a"> La tente de la rencontre</label>
+
+          <label><input type="radio" name="q1" value="b"> La tente du roi</label>
+
+          <label><input type="radio" name="q1" value="c"> La tente des soldats</label>
+
+        </div>
+
+        <div class="quiz-question">
+
+          <p><strong>2. Quel signe descend à l'entrée de la tente lorsque Moïse y entre ?</strong></p>
+
+          <label><input type="radio" name="q2" value="a"> Une pluie</label>
+
+          <label><input type="radio" name="q2" value="b"> Une colonne de nuée</label>
+
+          <label><input type="radio" name="q2" value="c"> Une étoile</label>
+
+        </div>
+
+        <div class="quiz-question">
+
+          <p><strong>3. Qui reste auprès de la tente après le départ de Moïse ?</strong></p>
+
+          <label><input type="radio" name="q3" value="a"> Aaron</label>
+
+          <label><input type="radio" name="q3" value="b"> David</label>
+
+          <label><input type="radio" name="q3" value="c"> Josué</label>
+
+        </div>
+
+        <div class="quiz-question">
+
+          <p><strong>4. Que se passe-t-il lorsque le tabernacle est achevé ?</strong></p>
+
+          <label><input type="radio" name="q4" value="a"> La nuée le couvre et la gloire de Dieu le remplit</label>
+
+          <label><input type="radio" name="q4" value="b"> Il disparaît dans le désert</label>
+
+          <label><input type="radio" name="q4" value="c"> Le peuple le quitte définitivement</label>
+
+        </div>
+
+        <div class="quiz-question">
+
+          <p><strong>5. Que fait le peuple lorsque la nuée s'élève au-dessus du tabernacle ?</strong></p>
+
+          <label><input type="radio" name="q5" value="a"> Il construit une ville</label>
+
+          <label><input type="radio" name="q5" value="b"> Il se met en route</label>
+
+          <label><input type="radio" name="q5" value="c"> Il retourne en Égypte</label>
+
+        </div>
+
+        <button type="submit">Vérifier mes réponses</button>
+
+        <button type="button" id="restart">Recommencer</button>
+
+      </form>
+
+      <p id="quiz-result" role="status" aria-live="polite"></p>
+
+    </section>
+
+    <section>
+
+      <h2>🙏 Une prière</h2>
+
+      <div class="prayer">
+
+        <p>
+
+          Seigneur Dieu,
+
+        </p>
+
+        <p>
+
+          Merci parce que tu veux être proche de ton peuple.
+
+          Apprends-moi à te faire confiance, à écouter ta direction
+
+          et à savoir attendre lorsque le moment n'est pas encore venu.
+
+        </p>
+
+        <p>
+
+          Guide mes pas chaque jour et aide-moi à marcher dans ton amour.
+
+        </p>
+
+        <p>
+
+          Amen.
+
+        </p>
+
+      </div>
+
+    </section>
+
+    <div class="navigation">
+
+      <a href="personnages.html">Retour aux personnages</a>
+
+      <a href="univers.html">Retour à l'univers</a>
+
+    </div>
+
+  </main>
+
+  <script>
+
+    const quiz = document.getElementById("quiz");
+
+    const result = document.getElementById("quiz-result");
+
+    const restart = document.getElementById("restart");
+
+    const answers = {
+
+      q1: "a",
+
+      q2: "b",
+
+      q3: "c",
+
+      q4: "a",
+
+      q5: "b"
+
+    };
+
+    quiz.addEventListener("submit", function(event) {
+
+      event.preventDefault();
+
+      let score = 0;
+
+      let unanswered = 0;
+
+      for (const question in answers) {
+
+        const selected = quiz.querySelector(
+
+          'input[name="' + question + '"]:checked'
+
+        );
+
+        if (!selected) {
+
+          unanswered++;
+
+        } else if (selected.value === answers[question]) {
+
+          score++;
+
+        }
+
+      }
+
+      if (unanswered > 0) {
+
+        result.textContent =
+
+          "Il reste " + unanswered +
+
+          " question(s) sans réponse. Tu peux encore les compléter !";
+
+        return;
+
+      }
+
+      if (score === 5) {
+
+        result.textContent =
+
+          "🌟 Bravo ! 5 bonnes réponses sur 5. Tu as très bien compris cette histoire !";
+
+      } else {
+
+        result.textContent =
+
+          "Tu as obtenu " + score +
+
+          " bonne(s) réponse(s) sur 5. Relis l'histoire et réessaie. Tu vas progresser !";
+
+      }
+
+    });
+
+    restart.addEventListener("click", function() {
+
+      quiz.reset();
+
+      result.textContent = "Le quiz est prêt. À toi de jouer !";
+
+    });
+
+  </script>
+
+</body>
+
+</html>
