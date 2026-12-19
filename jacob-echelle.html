@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Jacob et son échelle - La Parole Vivante</title>
+
+<style>
+
+* { box-sizing: border-box; }
+
+body {
+
+  margin: 0;
+
+  padding: 25px 15px 40px;
+
+  font-family: Georgia, serif;
+
+  color: #493719;
+
+  background: linear-gradient(180deg, #fffdf6, #f7ebc9);
+
+  line-height: 1.7;
+
+}
+
+.skip-link {
+
+  position: absolute;
+
+  left: -9999px;
+
+  top: 10px;
+
+  background: white;
+
+  padding: 10px;
+
+  z-index: 10;
+
+}
+
+.skip-link:focus { left: 10px; }
+
+header {
+
+  max-width: 850px;
+
+  margin: auto;
+
+  text-align: center;
+
+}
+
+h1 {
+
+  color: #bd872c;
+
+  font-size: clamp(2rem, 6vw, 3rem);
+
+  line-height: 1.2;
+
+}
+
+.subtitle {
+
+  font-size: 1.1rem;
+
+  font-style: italic;
+
+}
+
+.hero {
+
+  max-width: 850px;
+
+  margin: 25px auto;
+
+  padding: 35px 20px;
+
+  text-align: center;
+
+  background: #fff8e9;
+
+  border: 9px solid #e3ad43;
+
+  border-radius: 30px;
+
+}
+
+.hero-symbol {
+
+  font-size: 4rem;
+
+  margin-bottom: 10px;
+
+}
+
+main {
+
+  max-width: 850px;
+
+  margin: auto;
+
+}
+
+section {
+
+  background: #fffdfb;
+
+  border: 2px solid #e3ad43;
+
+  border-radius: 30px;
+
+  padding: 25px;
+
+  margin: 30px 0;
+
+}
+
+h2 { color: #a87524; margin-top: 0; }
+
+h3 { color: #a87524; }
+
+.story-card {
+
+  background: #fff6e3;
+
+  padding: 18px;
+
+  border-radius: 18px;
+
+  margin: 18px 0;
+
+}
+
+.lesson {
+
+  background: #fff8e9;
+
+  border-left: 5px solid #d7a13c;
+
+  padding: 15px 18px;
+
+  margin: 15px 0;
+
+  border-radius: 10px;
+
+}
+
+.reference {
+
+  text-align: center;
+
+  font-style: italic;
+
+  color: #80602c;
+
+}
+
+button {
+
+  font-family: Georgia, serif;
+
+  font-size: 1rem;
+
+  padding: 13px 20px;
+
+  border: none;
+
+  border-radius: 25px;
+
+  background: #bd872c;
+
+  color: white;
+
+  cursor: pointer;
+
+  margin: 7px 4px;
+
+}
+
+button:hover { background: #94651e; }
+
+button:focus-visible,
+
+textarea:focus-visible {
+
+  outline: 3px solid #493719;
+
+  outline-offset: 3px;
+
+}
+
+.question {
+
+  background: #fff6e3;
+
+  padding: 17px;
+
+  border-radius: 15px;
+
+  margin: 18px 0;
+
+}
+
+.question label {
+
+  display: block;
+
+  margin: 10px 0;
+
+  cursor: pointer;
+
+}
+
+#quiz-result {
+
+  font-weight: bold;
+
+  margin-top: 18px;
+
+}
+
+textarea {
+
+  width: 100%;
+
+  min-height: 130px;
+
+  padding: 15px;
+
+  border: 2px solid #d9b66f;
+
+  border-radius: 15px;
+
+  font-family: Georgia, serif;
+
+  font-size: 1rem;
+
+  color: #493719;
+
+  background: #fffdf8;
+
+}
+
+.navigation {
+
+  text-align: center;
+
+  margin: 35px auto 10px;
+
+}
+
+.navigation a {
+
+  display: inline-block;
+
+  margin: 8px;
+
+  padding: 13px 20px;
+
+  background: #bd872c;
+
+  color: white;
+
+  text-decoration: none;
+
+  border-radius: 25px;
+
+}
+
+.navigation a:focus-visible {
+
+  outline: 3px solid #493719;
+
+  outline-offset: 3px;
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  *, *::before, *::after {
+
+    scroll-behavior: auto !important;
+
+    animation: none !important;
+
+    transition: none !important;
+
+  }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+<header>
+
+  <h1>Jacob et son échelle</h1>
+
+  <p class="subtitle">Le rêve d'une rencontre avec Dieu</p>
+
+  <p>Une histoire de promesse, de confiance et d'espérance.</p>
+
+</header>
+
+<div class="hero" role="img" aria-label="Illustration symbolique d'une échelle montant vers le ciel étoilé.">
+
+  <div class="hero-symbol" aria-hidden="true">🌌 🪜 ✨</div>
+
+  <h2>Un rêve extraordinaire</h2>
+
+  <p>Genèse 28:10-22</p>
+
+</div>
+
+<main id="contenu">
+
+<section>
+
+  <h2>1. Jacob prend la route</h2>
+
+  <div class="story-card">
+
+    <p>Après les événements difficiles avec son frère Ésaü, Jacob dut quitter sa famille et partir vers le pays où vivait son oncle Laban.</p>
+
+    <p>Il entreprit un long voyage. Il se retrouvait seul sur la route, loin de sa maison et de ses proches.</p>
+
+    <p>À la tombée de la nuit, il s'arrêta dans un endroit pour se reposer.</p>
+
+  </div>
+
+  <p>Jacob allait vivre une expérience qu'il n'oublierait jamais.</p>
+
+  <p class="reference">Genèse 28:10-11</p>
+
+</section>
+
+<section>
+
+  <h2>2. Un rêve extraordinaire</h2>
+
+  <div class="story-card">
+
+    <p>Jacob prit une pierre pour s'en servir comme oreiller et s'endormit.</p>
+
+    <p>Pendant son sommeil, il fit un rêve étonnant : une échelle était dressée sur la terre et son sommet touchait le ciel.</p>
+
+    <p>Des anges de Dieu montaient et descendaient sur cette échelle.</p>
+
+    <p>Dans son rêve, Jacob vit Dieu au-dessus de l'échelle.</p>
+
+  </div>
+
+  <p>Ce rêve lui révéla que Dieu était présent et qu'il avait un projet pour sa vie.</p>
+
+  <p class="reference">Genèse 28:12-13</p>
+
+</section>
+
+<section>
+
+  <h2>3. Une promesse de Dieu</h2>
+
+  <div class="story-card">
+
+    <p>Dieu parla à Jacob et lui rappela qu'il était le Dieu d'Abraham et d'Isaac.</p>
+
+    <p>Il lui promit que le pays sur lequel il reposait lui serait donné, ainsi qu'à sa descendance.</p>
+
+    <p>Dieu lui annonça que sa descendance serait nombreuse et que toutes les familles de la terre seraient bénies à travers elle.</p>
+
+    <p>Il lui fit aussi une promesse personnelle : il serait avec lui, le garderait partout où il irait et ne l'abandonnerait pas avant d'avoir accompli ce qu'il lui avait annoncé.</p>
+
+  </div>
+
+  <p>Jacob reçut une parole d'espérance au moment où il était loin de chez lui.</p>
+
+  <p class="reference">Genèse 28:13-15</p>
+
+</section>
+
+<section>
+
+  <h2>4. Jacob se réveille</h2>
+
+  <div class="story-card">
+
+    <p>Lorsque Jacob se réveilla, il fut profondément impressionné par ce qu'il venait de vivre.</p>
+
+    <p>Il déclara : « Certainement, l'Éternel est en ce lieu, et moi, je ne le savais pas ! »</p>
+
+    <p>Il comprit que cet endroit était particulier. Il prit la pierre qui lui avait servi d'oreiller, la dressa comme une stèle et versa de l'huile dessus.</p>
+
+  </div>
+
+  <p>Jacob donna à cet endroit le nom de Béthel, qui signifie « maison de Dieu ».</p>
+
+  <p class="reference">Genèse 28:16-19</p>
+
+</section>
+
+<section>
+
+  <h2>5. Un engagement envers Dieu</h2>
+
+  <div class="story-card">
+
+    <p>Jacob fit un vœu à Dieu.</p>
+
+    <p>Il exprima sa confiance dans la promesse que Dieu lui avait faite : s'il était gardé pendant son voyage, s'il avait de quoi manger et se vêtir et s'il revenait en paix chez son père, alors l'Éternel serait son Dieu.</p>
+
+    <p>Jacob déclara que la pierre dressée deviendrait une maison de Dieu et qu'il donnerait à Dieu la dîme de tout ce qu'il recevrait.</p>
+
+  </div>
+
+  <p>Ce moment marqua une étape importante dans le cheminement de Jacob.</p>
+
+  <p class="reference">Genèse 28:20-22</p>
+
+</section>
+
+<section>
+
+  <h2>Les leçons de cette histoire</h2>
+
+  <div class="lesson">
+
+    <h3>🙏 1. Dieu peut nous accompagner partout</h3>
+
+    <p>Jacob était loin de sa maison, mais Dieu lui rappela qu'il ne serait pas abandonné. Nous pouvons nous souvenir de cette promesse lorsque nous traversons des moments difficiles.</p>
+
+  </div>
+
+  <div class="lesson">
+
+    <h3>✨ 2. Garder l'espérance</h3>
+
+    <p>Jacob ne connaissait pas encore tout son avenir. Pourtant, Dieu lui donna une promesse qui lui permit d'avancer avec confiance.</p>
+
+  </div>
+
+  <div class="lesson">
+
+    <h3>💛 3. Prendre du temps pour écouter</h3>
+
+    <p>Ce récit nous invite à prendre des moments de calme pour prier, réfléchir et chercher la sagesse.</p>
+
+  </div>
+
+  <div class="lesson">
+
+    <h3>🌱 4. Se souvenir de ses engagements</h3>
+
+    <p>Jacob fit un vœu à Dieu. Cette histoire nous rappelle l'importance de prendre nos engagements au sérieux.</p>
+
+  </div>
+
+</section>
+
+<section>
+
+  <h2>À toi de jouer !</h2>
+
+  <p>Réponds aux cinq questions pour vérifier ce que tu as retenu.</p>
+
+  <form id="quiz">
+
+    <div class="question">
+
+      <p><strong>1. Où Jacob se rendait-il lorsqu'il quitta sa famille ?</strong></p>
+
+      <label><input type="radio" name="q1" value="a"> Chez son oncle Laban</label>
+
+      <label><input type="radio" name="q1" value="b"> En Égypte</label>
+
+      <label><input type="radio" name="q1" value="c"> À Jérusalem</label>
+
+    </div>
+
+    <div class="question">
+
+      <p><strong>2. Que vit Jacob dans son rêve ?</strong></p>
+
+      <label><input type="radio" name="q2" value="a"> Un grand bateau</label>
+
+      <label><input type="radio" name="q2" value="b"> Une échelle entre la terre et le ciel</label>
+
+      <label><input type="radio" name="q2" value="c"> Un palais</label>
+
+    </div>
+
+    <div class="question">
+
+      <p><strong>3. Qui montait et descendait sur l'échelle ?</strong></p>
+
+      <label><input type="radio" name="q3" value="a"> Des soldats</label>
+
+      <label><input type="radio" name="q3" value="b"> Des voyageurs</label>
+
+      <label><input type="radio" name="q3" value="c"> Des anges de Dieu</label>
+
+    </div>
+
+    <div class="question">
+
+      <p><strong>4. Quel nom Jacob donna-t-il à cet endroit ?</strong></p>
+
+      <label><input type="radio" name="q4" value="a"> Béthel</label>
+
+      <label><input type="radio" name="q4" value="b"> Jéricho</label>
+
+      <label><input type="radio" name="q4" value="c"> Bethléem</label>
+
+    </div>
+
+    <div class="question">
+
+      <p><strong>5. Quelle promesse Dieu fit-il à Jacob ?</strong></p>
+
+      <label><input type="radio" name="q5" value="a"> Qu'il deviendrait roi immédiatement</label>
+
+      <label><input type="radio" name="q5" value="b"> Qu'il serait avec lui et ne l'abandonnerait pas</label>
+
+      <label><input type="radio" name="q5" value="c"> Qu'il n'aurait jamais de difficultés</label>
+
+    </div>
+
+    <button type="submit">Vérifier mes réponses</button>
+
+    <button type="button" onclick="restartQuiz()">Recommencer</button>
+
+  </form>
+
+  <p id="quiz-result" role="status" aria-live="polite"></p>
+
+</section>
+
+<section>
+
+  <h2>Un moment pour réfléchir</h2>
+
+  <p>Prends quelques instants pour réfléchir :</p>
+
+  <ul>
+
+    <li>As-tu déjà eu peur de partir vers quelque chose de nouveau ?</li>
+
+    <li>Qu'est-ce qui peut t'aider à garder confiance dans les moments difficiles ?</li>
+
+    <li>Comment peux-tu te rappeler que tu n'es pas seul ?</li>
+
+  </ul>
+
+  <label for="reflection"><strong>Écris tes pensées ici :</strong></label>
+
+  <textarea id="reflection" placeholder="Je réfléchis à cette histoire..."></textarea>
+
+  <p><small>Ton texte reste dans cette page et ne sera pas envoyé automatiquement.</small></p>
+
+</section>
+
+<section>
+
+  <h2>Une prière</h2>
+
+  <div class="story-card">
+
+    <p>Seigneur,</p>
+
+    <p>Merci pour l'histoire de Jacob et pour la promesse que tu lui as faite.</p>
+
+    <p>Quand je me sens seul ou inquiet devant l'avenir, aide-moi à garder confiance.</p>
+
+    <p>Apprends-moi à avancer avec courage, à écouter ta parole et à ne pas perdre espoir.</p>
+
+    <p>Merci de nous rappeler que nous pouvons chercher ta présence partout où nous sommes.</p>
+
+    <p>Amen.</p>
+
+  </div>
+
+</section>
+
+<p class="reference">Lecture biblique : Genèse 28:10-22</p>
+
+<nav class="navigation" aria-label="Navigation">
+
+  <a href="personnages.html">Retour aux personnages</a>
+
+  <a href="univers.html">Retour à l'univers</a>
+
+</nav>
+
+</main>
+
+<script>
+
+const answers = {
+
+  q1: "a",
+
+  q2: "b",
+
+  q3: "c",
+
+  q4: "a",
+
+  q5: "b"
+
+};
+
+document.getElementById("quiz").addEventListener("submit", function(event) {
+
+  event.preventDefault();
+
+  let score = 0;
+
+  let unanswered = false;
+
+  for (const question in answers) {
+
+    const selected = document.querySelector(
+
+      'input[name="' + question + '"]:checked'
+
+    );
+
+    if (!selected) {
+
+      unanswered = true;
+
+    } else if (selected.value === answers[question]) {
+
+      score++;
+
+    }
+
+  }
+
+  const result = document.getElementById("quiz-result");
+
+  if (unanswered) {
+
+    result.textContent = "Réponds aux cinq questions avant de vérifier tes réponses.";
+
+    return;
+
+  }
+
+  result.textContent =
+
+    "Tu as obtenu " + score + " bonne(s) réponse(s) sur 5 ! " +
+
+    (score === 5
+
+      ? "Bravo, tu as tout compris ! 🌟"
+
+      : score >= 3
+
+      ? "Très bien ! Continue à apprendre ! 💛"
+
+      : "Continue tes efforts, tu peux recommencer ! 🌱");
+
+});
+
+function restartQuiz() {
+
+  document.getElementById("quiz").reset();
+
+  document.getElementById("quiz-result").textContent = "";
+
+}
+
+</script>
+
+</body>
+
+</html>
