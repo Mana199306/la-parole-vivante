@@ -22,7 +22,7 @@ body {
 
   margin: 0;
 
-  padding: 20px;
+  padding: 25px 15px 40px;
 
   font-family: Georgia, serif;
 
@@ -30,11 +30,69 @@ body {
 
   text-align: center;
 
-  background: linear-gradient(180deg, #fffaf0, #f5e7c9);
+  background: linear-gradient(180deg, #fffdf6, #f7ebc9);
+
+  line-height: 1.7;
 
 }
 
-.container {
+header {
+
+  max-width: 850px;
+
+  margin: 20px auto 65px;
+
+}
+
+h1 {
+
+  color: #bd872c;
+
+  font-size: clamp(2.2rem, 7vw, 3.5rem);
+
+  line-height: 1.2;
+
+  margin-bottom: 25px;
+
+}
+
+.subtitle {
+
+  font-size: clamp(1.15rem, 4vw, 1.6rem);
+
+  margin-bottom: 20px;
+
+}
+
+.reference {
+
+  font-size: clamp(1.1rem, 4vw, 1.5rem);
+
+  font-weight: bold;
+
+}
+
+.portrait {
+
+  display: block;
+
+  width: 260px;
+
+  height: 260px;
+
+  max-width: 75vw;
+
+  object-fit: cover;
+
+  border-radius: 50%;
+
+  border: 9px solid #dfb34f;
+
+  margin: 35px auto;
+
+}
+
+main {
 
   max-width: 850px;
 
@@ -42,91 +100,111 @@ body {
 
 }
 
-h1, h2 {
+section {
 
-  color: #9b7027;
+  background: #fffdfb;
 
-}
+  border: 2px solid #e3ad43;
 
-h1 {
+  border-radius: 35px;
 
-  font-size: 2.3em;
+  padding: 35px;
+
+  margin: 35px 0;
+
+  text-align: left;
 
 }
 
 h2 {
 
-  margin-top: 20px;
-
-}
-
-.portrait {
-
-  width: 100%;
-
-  max-width: 320px;
-
-  border-radius: 18px;
-
-  border: 4px solid #d4af62;
-
-  margin: 15px auto 25px;
-
-  display: block;
-
-}
-
-.intro {
-
-  font-size: 1.1em;
-
-  line-height: 1.7;
-
-}
-
-.section {
-
-  background: rgba(255,255,255,0.75);
-
-  border: 1px solid #dfc58e;
-
-  border-radius: 16px;
-
-  padding: 20px;
-
-  margin: 22px 0;
-
-  text-align: left;
-
-  line-height: 1.7;
-
-}
-
-.section h2 {
+  color: #bd872c;
 
   text-align: center;
 
-  margin-top: 5px;
+  font-size: clamp(1.7rem, 5vw, 2.3rem);
+
+  margin: 5px 0 25px;
+
+  line-height: 1.35;
 
 }
 
-.reference {
+h3 {
 
-  color: #98702e;
+  color: #9f7127;
 
-  font-style: italic;
+  font-size: 1.45rem;
 
-  font-weight: bold;
+  margin-top: 25px;
 
 }
 
-.question {
+p, li {
 
-  font-size: 1.1em;
+  font-size: clamp(1.1rem, 3.8vw, 1.4rem);
+
+}
+
+.story-part {
+
+  background: #fffaf0;
+
+  border: 1.5px solid #efd69e;
+
+  border-radius: 22px;
+
+  padding: 22px;
+
+  margin: 25px 0;
+
+}
+
+.story-part h3 {
+
+  margin-top: 0;
+
+}
+
+.bible {
 
   font-weight: bold;
 
-  margin-bottom: 15px;
+  color: #9b7029;
+
+}
+
+.quiz-intro {
+
+  text-align: left;
+
+  margin-bottom: 25px;
+
+}
+
+.question-card {
+
+  background: #fffaf0;
+
+  border: 2px solid #efd69e;
+
+  border-radius: 28px;
+
+  padding: 25px;
+
+  margin: 25px 0;
+
+}
+
+.question-card h3 {
+
+  color: #493719;
+
+  font-size: clamp(1.25rem, 4vw, 1.65rem);
+
+  line-height: 1.5;
+
+  margin: 10px 0 25px;
 
 }
 
@@ -136,29 +214,31 @@ h2 {
 
   width: 100%;
 
-  padding: 13px;
+  padding: 16px 20px;
 
-  margin: 10px 0;
+  margin: 12px 0;
 
-  border: 1px solid #c8a45d;
+  border: 2px solid #dfa83e;
 
-  border-radius: 12px;
+  border-radius: 22px;
 
-  background: #f6e8c7;
+  background: #fff0ca;
 
   color: #493719;
 
   font-family: Georgia, serif;
 
-  font-size: 1em;
+  font-size: clamp(1.1rem, 3.8vw, 1.4rem);
+
+  text-align: left;
 
   cursor: pointer;
 
 }
 
-.answer:hover {
+.answer:hover:not(:disabled) {
 
-  background: #ecd39c;
+  background: #f8dfaa;
 
 }
 
@@ -170,53 +250,177 @@ h2 {
 
 }
 
-#feedback {
+.answer.correct {
+
+  background: #dcefd8;
+
+  border-color: #60965a;
+
+}
+
+.answer.wrong {
+
+  background: #f7dddd;
+
+  border-color: #bd7777;
+
+}
+
+.feedback {
+
+  font-size: 1.15rem;
 
   font-weight: bold;
 
-  margin: 15px 0;
+  margin-top: 18px;
 
-  line-height: 1.6;
+  min-height: 35px;
 
 }
 
-.gold-button {
+.quiz-controls {
 
-  display: inline-block;
+  text-align: center;
 
-  padding: 13px 22px;
+  margin-top: 25px;
 
-  margin: 10px 5px;
+}
 
-  border: none;
+.quiz-button {
 
-  border-radius: 12px;
-
-  background: #b68a3b;
+  background: #bd872c;
 
   color: white;
 
+  border: none;
+
+  border-radius: 30px;
+
+  padding: 15px 28px;
+
   font-family: Georgia, serif;
 
-  font-size: 1em;
-
-  text-decoration: none;
+  font-size: 1.15rem;
 
   cursor: pointer;
 
+  margin: 8px;
+
 }
 
-.gold-button:hover {
+.quiz-button:hover {
 
-  background: #98702e;
+  background: #95651c;
+
+}
+
+#result {
+
+  text-align: center;
+
+  font-size: 1.4rem;
+
+  font-weight: bold;
+
+  color: #9b7029;
+
+  margin-top: 20px;
+
+}
+
+.reflection {
+
+  background: #fffaf0;
+
+  border-left: 5px solid #dfb34f;
+
+  padding: 12px 20px;
+
+  margin: 15px 0;
+
+  border-radius: 12px;
+
+}
+
+.prayer {
+
+  text-align: center;
+
+  font-style: italic;
 
 }
 
 .navigation {
 
-  margin-top: 35px;
+  display: flex;
 
-  padding-bottom: 20px;
+  flex-wrap: wrap;
+
+  justify-content: center;
+
+  gap: 18px;
+
+  margin: 45px auto 20px;
+
+  text-align: center;
+
+}
+
+.nav-button {
+
+  display: inline-block;
+
+  background: #bd872c;
+
+  color: white;
+
+  text-decoration: none;
+
+  padding: 15px 24px;
+
+  border-radius: 30px;
+
+  font-size: 1.1rem;
+
+  border: 2px solid #e3b957;
+
+}
+
+.nav-button:hover {
+
+  background: #95651c;
+
+}
+
+@media (max-width: 500px) {
+
+  body {
+
+    padding: 15px 12px 30px;
+
+  }
+
+  section {
+
+    padding: 22px 18px;
+
+    border-radius: 28px;
+
+  }
+
+  .question-card {
+
+    padding: 20px;
+
+  }
+
+  .portrait {
+
+    width: 230px;
+
+    height: 230px;
+
+  }
 
 }
 
@@ -226,317 +430,505 @@ h2 {
 
 <body>
 
-<div class="container">
+<header>
 
-<h1>Noé</h1>
+  <h1>🌿 Noé 🌿</h1>
 
-<p class="intro">
+  <img
 
-Découvrons l'histoire de Noé, un homme qui faisait confiance à Dieu et qui lui obéit même lorsque les autres ne comprenaient pas.
+    class="portrait"
 
-</p>
+    src="76868931-6956-4020-B52D-81B6807163AF 2.jpg"
 
-<img class="portrait"
+    alt="Portrait de Noé"
 
-src="76868931-6956-4020-B52D-81B6807163AF 2.jpg"
+    loading="lazy"
 
-alt="Portrait de Noé"
+  >
 
-loading="lazy">
+  <p class="subtitle">
 
-<div class="section">
+    Découvrons l'histoire de Noé, l'homme qui a fait confiance à Dieu et construit une arche.
 
-<h2>📖 L'histoire de Noé</h2>
+  </p>
 
-<h3>1. Un homme juste devant Dieu</h3>
+  <p class="reference">
 
-<p>
+    📖 Genèse, chapitres 6 à 9
 
-À une époque où la méchanceté et la violence remplissaient la terre, Noé était un homme juste. Il marchait avec Dieu et cherchait à vivre selon sa volonté.
+  </p>
 
-</p>
+</header>
 
-<p class="reference">Genèse 6:5–9</p>
+<main>
 
-<h3>2. Dieu confie une mission à Noé</h3>
+<section>
 
-<p>
+  <h2>📖 L'histoire de Noé</h2>
 
-Dieu annonça à Noé qu'un grand déluge allait venir. Il lui demanda de construire une arche afin de mettre à l'abri sa famille et des animaux. Noé obéit et construisit l'arche selon les instructions de Dieu.
+  <div class="story-part">
 
-</p>
+    <h3>1. Dieu voit la méchanceté des hommes</h3>
 
-<p class="reference">Genèse 6:13–22</p>
+    <p>
 
-<h3>3. L'entrée dans l'arche</h3>
+      À l'époque de Noé, les hommes étaient devenus très méchants
 
-<p>
+      et la violence remplissait la terre. Dieu vit que le mal
 
-Noé entra dans l'arche avec sa femme, ses fils, leurs femmes et les animaux que Dieu lui avait demandé de prendre. Puis la pluie commença à tomber et les eaux recouvrirent la terre.
+      avait envahi le cœur des humains.
 
-</p>
+    </p>
 
-<p class="reference">Genèse 7:1–24</p>
+    <p>
 
-<h3>4. La fin du déluge</h3>
+      Mais Noé était un homme juste. Il marchait avec Dieu
 
-<p>
+      et cherchait à vivre selon sa volonté.
 
-Après de nombreux jours, Dieu se souvint de Noé et fit diminuer les eaux. L'arche se posa sur les montagnes d'Ararat. Noé envoya un corbeau puis une colombe pour savoir si la terre était redevenue habitable. La colombe revint finalement avec une feuille d'olivier.
+    </p>
 
-</p>
+    <p class="bible">À lire : Genèse 6:5-9</p>
 
-<p class="reference">Genèse 8:1–12</p>
+  </div>
 
-<h3>5. Une nouvelle vie</h3>
+  <div class="story-part">
 
-<p>
+    <h3>2. Dieu confie une mission à Noé</h3>
 
-Lorsque la terre fut sèche, Dieu demanda à Noé et à sa famille de sortir de l'arche. Noé construisit un autel et remercia Dieu. Une nouvelle étape de leur vie commençait.
+    <p>
 
-</p>
+      Dieu annonça à Noé qu'un grand déluge allait venir
 
-<p class="reference">Genèse 8:13–20</p>
+      sur la terre. Il lui demanda de construire une grande arche
 
-<h3>6. L'alliance et l'arc-en-ciel</h3>
+      pour sauver sa famille et les animaux.
 
-<p>
+    </p>
 
-Dieu établit une alliance avec Noé, sa famille et tous les êtres vivants. Il plaça l'arc-en-ciel dans les nuées comme signe de cette alliance et de sa promesse de ne plus détruire toute la terre par un déluge.
+    <p>
 
-</p>
+      Dieu donna à Noé des instructions précises concernant
 
-<p class="reference">Genèse 9:8–17</p>
+      la construction de cette arche.
 
-</div>
+    </p>
 
-<div class="section">
+    <p class="bible">À lire : Genèse 6:13-22</p>
 
-<h2>✨ Ce que nous retenons</h2>
+  </div>
 
-<p>
+  <div class="story-part">
 
-L'histoire de Noé nous apprend l'importance de faire confiance à Dieu, de lui obéir et de garder la foi même lorsque les circonstances sont difficiles. Elle nous rappelle aussi la fidélité de Dieu et son alliance avec sa création.
+    <h3>3. Noé construit l'arche</h3>
 
-</p>
+    <p>
 
-</div>
+      Noé obéit à Dieu. Malgré l'immensité de cette mission,
 
-<div class="section">
+      il se mit au travail et construisit l'arche comme Dieu
 
-<h2>📝 Le quiz de Noé</h2>
+      le lui avait demandé.
 
-<p>Réponds aux cinq questions pour découvrir ce que tu as retenu de son histoire !</p>
+    </p>
 
-<div id="quiz">
+    <p>
 
-<p id="progress"></p>
+      Sa famille l'accompagna dans cette mission.
 
-<p class="question" id="question"></p>
+      Noé fit tout ce que Dieu lui avait ordonné.
 
-<div id="answers"></div>
+    </p>
 
-<p id="feedback" aria-live="polite"></p>
+    <p class="bible">À lire : Genèse 6:22 et 7:5</p>
 
-<button class="gold-button" id="next" style="display:none;" onclick="nextQuestion()">Question suivante</button>
+  </div>
 
-</div>
+  <div class="story-part">
 
-<div id="result" style="display:none;">
+    <h3>4. Les animaux entrent dans l'arche</h3>
 
-<h3>Bravo pour ta participation !</h3>
+    <p>
 
-<p id="score"></p>
+      Dieu demanda à Noé de faire entrer les animaux dans l'arche,
 
-<button class="gold-button" onclick="restartQuiz()">Recommencer le quiz</button>
+      selon les instructions qu'il lui avait données.
 
-</div>
+      Noé, sa femme, ses fils et leurs femmes entrèrent également
 
-</div>
+      dans l'arche.
 
-<div class="section">
+    </p>
 
-<h2>🌿 Les leçons à retenir</h2>
+    <p>
 
-<ul>
+      Puis Dieu ferma la porte derrière eux.
 
-<li>Faire confiance à Dieu même lorsque nous ne comprenons pas tout.</li>
+    </p>
 
-<li>Garder la foi et le courage dans les moments difficiles.</li>
+    <p class="bible">À lire : Genèse 7:1-16</p>
 
-<li>Écouter les enseignements de Dieu et chercher à lui obéir.</li>
+  </div>
 
-<li>Être reconnaissant pour les bienfaits que nous recevons.</li>
+  <div class="story-part">
 
-<li>Respecter et protéger la création de Dieu.</li>
+    <h3>5. Le déluge recouvre la terre</h3>
 
-<li>Se souvenir que Dieu est fidèle à ses promesses.</li>
+    <p>
 
-</ul>
+      La pluie tomba pendant quarante jours et quarante nuits.
 
-</div>
+      Les eaux montèrent et recouvrirent la terre.
 
-<div class="section">
+      Mais Noé, sa famille et les animaux étaient protégés
 
-<h2>💭 Les questions à se poser</h2>
+      à l'intérieur de l'arche.
 
-<ul>
+    </p>
 
-<li>Est-ce que je fais confiance à Dieu lorsque j'ai peur ?</li>
+    <p>
 
-<li>Est-ce que je sais rester fidèle à mes valeurs même si les autres ne font pas comme moi ?</li>
+      Les eaux dominèrent longtemps sur la terre avant
 
-<li>Comment puis-je montrer ma reconnaissance envers Dieu ?</li>
+      de commencer à diminuer.
 
-<li>Est-ce que je prends soin de la nature et des animaux ?</li>
+    </p>
 
-<li>Est-ce que je garde espoir lorsque je traverse une difficulté ?</li>
+    <p class="bible">À lire : Genèse 7:17-24 et 8:1-5</p>
 
-</ul>
+  </div>
 
-</div>
+  <div class="story-part">
 
-<div class="section">
+    <h3>6. Une colombe annonce la fin du déluge</h3>
 
-<h2>🙏 Une prière</h2>
+    <p>
 
-<p>Seigneur,</p>
+      Lorsque les eaux commencèrent à baisser, Noé envoya
 
-<p>
+      des oiseaux pour savoir si la terre était redevenue sèche.
 
-Merci pour l'histoire de Noé. Apprends-nous à te faire confiance et à garder la foi même lorsque le chemin est difficile.
+    </p>
 
-</p>
+    <p>
 
-<p>
+      Il envoya notamment une colombe. Lorsqu'elle revint
 
-Donne-nous un cœur obéissant, reconnaissant et rempli de bonté. Aide-nous à prendre soin de ta création et à nous souvenir de tes promesses.
+      avec une feuille d'olivier dans son bec, Noé comprit
 
-</p>
+      que les eaux avaient diminué.
 
-<p>
+    </p>
 
-Guide nos pas chaque jour et apprends-nous à marcher avec toi.
+    <p class="bible">À lire : Genèse 8:6-12</p>
 
-</p>
+  </div>
 
-<p>Amen.</p>
+  <div class="story-part">
 
-</div>
+    <h3>7. Dieu fait une alliance avec Noé</h3>
 
-<div class="navigation">
+    <p>
 
-<a class="gold-button" href="personnages.html">← Retour aux personnages</a>
+      Lorsque la terre fut sèche, Dieu demanda à Noé et à sa famille
 
-<a class="gold-button" href="univers.html">← Retour à l'univers</a>
+      de sortir de l'arche.
 
-</div>
+    </p>
 
-</div>
+    <p>
+
+      Noé construisit un autel et offrit un sacrifice à Dieu.
+
+      Dieu établit alors une alliance avec Noé et avec tous
+
+      les êtres vivants.
+
+    </p>
+
+    <p>
+
+      Dieu plaça l'arc-en-ciel dans les nuages comme signe
+
+      de cette alliance : il ne détruirait plus toute la terre
+
+      par un déluge.
+
+    </p>
+
+    <p class="bible">À lire : Genèse 8:15-22 et 9:8-17</p>
+
+  </div>
+
+</section>
+
+<section>
+
+  <h2>💛 Ce que nous retenons</h2>
+
+  <p>
+
+    Noé a fait confiance à Dieu même lorsque sa mission
+
+    semblait immense et difficile à accomplir.
+
+  </p>
+
+  <p>
+
+    Son histoire nous apprend que l'obéissance, la patience
+
+    et la foi sont importantes dans notre marche avec Dieu.
+
+  </p>
+
+  <p>
+
+    L'alliance avec Noé nous rappelle également la fidélité
+
+    de Dieu et sa promesse.
+
+  </p>
+
+</section>
+
+<section id="quiz">
+
+  <h2>🎯 Le quiz de Noé</h2>
+
+  <p class="quiz-intro">
+
+    Réponds aux cinq questions pour vérifier ce que tu as appris !
+
+  </p>
+
+  <div id="question-area"></div>
+
+  <div class="quiz-controls">
+
+    <button class="quiz-button" id="next-button" onclick="nextQuestion()" hidden>
+
+      Question suivante →
+
+    </button>
+
+    <div id="result" aria-live="polite"></div>
+
+    <button class="quiz-button" id="restart-button" onclick="restartQuiz()" hidden>
+
+      Recommencer le quiz
+
+    </button>
+
+  </div>
+
+</section>
+
+<section>
+
+  <h2>🌱 Les leçons à retenir</h2>
+
+  <ul>
+
+    <li>Faire confiance à Dieu même lorsque le chemin semble difficile.</li>
+
+    <li>Obéir à Dieu avec sincérité.</li>
+
+    <li>Faire preuve de patience lorsque nous attendons une réponse.</li>
+
+    <li>Prendre soin des êtres vivants et de la création.</li>
+
+    <li>Rester fidèle à Dieu même lorsque les autres ne font pas les mêmes choix.</li>
+
+    <li>Se souvenir que Dieu est fidèle à ses promesses.</li>
+
+  </ul>
+
+</section>
+
+<section>
+
+  <h2>💭 Les questions à se poser</h2>
+
+  <div class="reflection">
+
+    Est-ce que je fais confiance à Dieu même lorsque je ne comprends pas tout ?
+
+  </div>
+
+  <div class="reflection">
+
+    Est-ce que je sais être patient lorsque les choses prennent du temps ?
+
+  </div>
+
+  <div class="reflection">
+
+    Est-ce que j'écoute les conseils de Dieu ?
+
+  </div>
+
+  <div class="reflection">
+
+    Comment puis-je prendre soin de la création de Dieu ?
+
+  </div>
+
+  <div class="reflection">
+
+    Est-ce que je garde ma foi lorsque les autres font des choix différents ?
+
+  </div>
+
+</section>
+
+<section>
+
+  <h2>🙏 La prière</h2>
+
+  <p class="prayer">
+
+    Seigneur, merci pour l'histoire de Noé et pour son exemple de foi.
+
+    Aide-moi à te faire confiance, même lorsque je ne comprends
+
+    pas toujours ce que tu me demandes.
+
+    Donne-moi la patience et le courage de suivre tes enseignements.
+
+    Apprends-moi à prendre soin de ta création, à rester fidèle
+
+    à ta Parole et à ne jamais perdre confiance en toi.
+
+    Merci pour ton amour et pour tes promesses.
+
+    Amen.
+
+  </p>
+
+</section>
+
+<section class="navigation">
+
+  <a class="nav-button" href="personnages.html">
+
+    ← Retour aux personnages
+
+  </a>
+
+  <a class="nav-button" href="univers.html">
+
+    ← Retour à l'univers
+
+  </a>
+
+</section>
+
+</main>
 
 <script>
 
 const questions = [
 
-{
+  {
 
-question: "Pourquoi Dieu a-t-il demandé à Noé de construire une arche ?",
+    question: "1. Comment la Bible décrit-elle Noé ?",
 
-answers: [
+    answers: [
 
-"Pour partir en voyage",
+      "A. Comme un roi puissant",
 
-"Pour protéger sa famille et les animaux du déluge",
+      "B. Comme un homme juste qui marchait avec Dieu",
 
-"Pour construire un palais"
+      "C. Comme un soldat"
 
-],
+    ],
 
-correct: 1,
+    correct: 1,
 
-explanation: "Dieu demanda à Noé de construire une arche pour mettre à l'abri sa famille et les animaux. (Genèse 6:13–22)"
+    explanation: "Noé était un homme juste qui marchait avec Dieu. (Genèse 6:9)"
 
-},
+  },
 
-{
+  {
 
-question: "Combien de personnes de la famille de Noé sont entrées dans l'arche ?",
+    question: "2. Que Dieu a-t-il demandé à Noé de construire ?",
 
-answers: [
+    answers: [
 
-"Huit personnes",
+      "A. Une tour",
 
-"Trois personnes",
+      "B. Un palais",
 
-"Douze personnes"
+      "C. Une arche"
 
-],
+    ],
 
-correct: 0,
+    correct: 2,
 
-explanation: "Noé, sa femme, ses trois fils et leurs femmes sont entrés dans l'arche. Cela faisait huit personnes. (Genèse 7:7 ; 1 Pierre 3:20)"
+    explanation: "Dieu demanda à Noé de construire une arche pour sauver sa famille et les animaux. (Genèse 6:14)"
 
-},
+  },
 
-{
+  {
 
-question: "Quel oiseau Noé a-t-il envoyé pour savoir si les eaux avaient diminué ?",
+    question: "3. Combien de jours et de nuits la pluie est-elle tombée ?",
 
-answers: [
+    answers: [
 
-"Un aigle",
+      "A. Quarante jours et quarante nuits",
 
-"Un moineau",
+      "B. Sept jours et sept nuits",
 
-"Une colombe"
+      "C. Dix jours et dix nuits"
 
-],
+    ],
 
-correct: 2,
+    correct: 0,
 
-explanation: "Noé envoya une colombe pour savoir si les eaux avaient diminué. (Genèse 8:8–12)"
+    explanation: "La pluie tomba pendant quarante jours et quarante nuits. (Genèse 7:12)"
 
-},
+  },
 
-{
+  {
 
-question: "Quel signe Dieu a-t-il donné comme signe de son alliance avec Noé ?",
+    question: "4. Quel oiseau est revenu avec une feuille d'olivier ?",
 
-answers: [
+    answers: [
 
-"Un arc-en-ciel",
+      "A. Un corbeau",
 
-"Une étoile filante",
+      "B. Une colombe",
 
-"Un arbre"
+      "C. Un aigle"
 
-],
+    ],
 
-correct: 0,
+    correct: 1,
 
-explanation: "Dieu plaça son arc dans les nuées comme signe de son alliance. (Genèse 9:12–17)"
+    explanation: "La colombe revint avec une feuille d'olivier dans son bec. (Genèse 8:11)"
 
-},
+  },
 
-{
+  {
 
-question: "Quelle leçon principale pouvons-nous retenir de Noé ?",
+    question: "5. Quel signe Dieu a-t-il donné pour son alliance avec Noé ?",
 
-answers: [
+    answers: [
 
-"Il faut toujours chercher à être le plus fort",
+      "A. Une étoile",
 
-"Il faut faire confiance à Dieu et lui obéir",
+      "B. Une montagne",
 
-"Il faut vivre sans penser aux autres"
+      "C. Un arc-en-ciel"
 
-],
+    ],
 
-correct: 1,
+    correct: 2,
 
-explanation: "Noé fit confiance à Dieu et obéit à ses instructions. (Genèse 6:22)"
+    explanation: "Dieu plaça son arc-en-ciel dans les nuages comme signe de son alliance. (Genèse 9:13)"
 
-}
+  }
 
 ];
 
@@ -550,23 +942,33 @@ function showQuestion() {
 
   answered = false;
 
-  const q = questions[currentQuestion];
+  const question = questions[currentQuestion];
 
-  document.getElementById("progress").textContent =
+  const area = document.getElementById("question-area");
 
-    "Question " + (currentQuestion + 1) + " sur " + questions.length;
+  document.getElementById("result").textContent = "";
 
-  document.getElementById("question").textContent = q.question;
+  document.getElementById("next-button").hidden = true;
 
-  document.getElementById("feedback").textContent = "";
+  document.getElementById("restart-button").hidden = true;
 
-  document.getElementById("next").style.display = "none";
+  area.innerHTML = `
 
-  const answersDiv = document.getElementById("answers");
+    <div class="question-card">
 
-  answersDiv.innerHTML = "";
+      <h3>${question.question}</h3>
 
-  q.answers.forEach((answer, index) => {
+      <div id="answers"></div>
+
+      <div class="feedback" id="feedback" aria-live="polite"></div>
+
+    </div>
+
+  `;
+
+  const answersArea = document.getElementById("answers");
+
+  question.answers.forEach((answer, index) => {
 
     const button = document.createElement("button");
 
@@ -576,7 +978,7 @@ function showQuestion() {
 
     button.onclick = () => checkAnswer(index);
 
-    answersDiv.appendChild(button);
+    answersArea.appendChild(button);
 
   });
 
@@ -588,61 +990,95 @@ function checkAnswer(index) {
 
   answered = true;
 
-  const q = questions[currentQuestion];
+  const question = questions[currentQuestion];
 
   const buttons = document.querySelectorAll(".answer");
 
-  buttons.forEach(button => button.disabled = true);
+  const feedback = document.getElementById("feedback");
 
-  if (index === q.correct) {
+  buttons.forEach((button, i) => {
+
+    button.disabled = true;
+
+    if (i === question.correct) {
+
+      button.classList.add("correct");
+
+    }
+
+    if (i === index && index !== question.correct) {
+
+      button.classList.add("wrong");
+
+    }
+
+  });
+
+  if (index === question.correct) {
 
     score++;
 
-    document.getElementById("feedback").textContent =
+    feedback.textContent =
 
-      "✅ Bonne réponse ! " + q.explanation;
+      "Bravo ! Bonne réponse ! 🌟 " + question.explanation;
 
   } else {
 
-    document.getElementById("feedback").textContent =
+    feedback.textContent =
 
-      "🌿 Ce n'est pas la bonne réponse. " + q.explanation;
+      "Ce n'est pas la bonne réponse. 💛 " + question.explanation;
 
   }
 
-  document.getElementById("next").style.display = "inline-block";
+  if (currentQuestion < questions.length - 1) {
 
-  document.getElementById("next").textContent =
+    document.getElementById("next-button").hidden = false;
 
-    currentQuestion === questions.length - 1
+  } else {
 
-      ? "Voir mon résultat"
+    finishQuiz();
 
-      : "Question suivante";
+  }
 
 }
 
 function nextQuestion() {
 
-  if (!answered) return;
+  if (currentQuestion < questions.length - 1) {
 
-  currentQuestion++;
-
-  if (currentQuestion < questions.length) {
+    currentQuestion++;
 
     showQuestion();
 
-  } else {
-
-    document.getElementById("quiz").style.display = "none";
-
-    document.getElementById("result").style.display = "block";
-
-    document.getElementById("score").textContent =
-
-      "Tu as obtenu " + score + " bonne(s) réponse(s) sur " + questions.length + " !";
-
   }
+
+}
+
+function finishQuiz() {
+
+  document.getElementById("next-button").hidden = true;
+
+  const result = document.getElementById("result");
+
+  result.textContent = "Ton score : " + score + " / " + questions.length;
+
+  const message = document.createElement("p");
+
+  message.textContent =
+
+    score === 5
+
+      ? "Excellent ! Tu connais très bien l'histoire de Noé ! 🏆"
+
+      : score >= 3
+
+      ? "Bravo ! Continue à découvrir la Parole de Dieu ! 💛"
+
+      : "Continue à apprendre ! Tu peux relire l'histoire et recommencer. 🌱";
+
+  result.appendChild(message);
+
+  document.getElementById("restart-button").hidden = false;
 
 }
 
@@ -651,10 +1087,6 @@ function restartQuiz() {
   currentQuestion = 0;
 
   score = 0;
-
-  document.getElementById("quiz").style.display = "block";
-
-  document.getElementById("result").style.display = "none";
 
   showQuestion();
 
