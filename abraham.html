@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 
 <html lang="fr">
@@ -13,17 +12,13 @@
 
 <style>
 
-* {
-
-  box-sizing: border-box;
-
-}
+* { box-sizing: border-box; }
 
 body {
 
   margin: 0;
 
-  padding: 20px 12px;
+  padding: 25px 15px 40px;
 
   font-family: Georgia, serif;
 
@@ -31,247 +26,295 @@ body {
 
   text-align: center;
 
-  background: linear-gradient(180deg, #fffdf5, #f5e8c8, #fffdf5);
+  background: linear-gradient(180deg, #fffdf6, #f7ebc9);
 
   line-height: 1.7;
 
 }
 
-h1, h2, h3 {
-
-  color: #b8862d;
-
-}
+header { max-width: 850px; margin: 20px auto 65px; }
 
 h1 {
 
-  font-size: 32px;
+  color: #bd872c;
 
-  margin-bottom: 10px;
+  font-size: clamp(2.2rem, 7vw, 3.5rem);
 
-}
+  line-height: 1.2;
 
-h2 {
-
-  margin-top: 0;
+  margin-bottom: 25px;
 
 }
 
-.intro {
+.subtitle { font-size: clamp(1.15rem, 4vw, 1.6rem); }
 
-  max-width: 850px;
+.reference {
 
-  margin: 15px auto 25px;
+  font-size: clamp(1.1rem, 4vw, 1.5rem);
+
+  font-weight: bold;
 
 }
 
 .portrait {
 
-  width: min(100%, 340px);
+  display: block;
 
-  height: auto;
+  width: 260px;
 
-  border-radius: 20px;
+  height: 260px;
 
-  border: 3px solid #d9ad52;
+  max-width: 75vw;
 
-  box-shadow: 0 5px 18px #8b713c33;
+  object-fit: cover;
 
-  margin: 15px auto;
+  border-radius: 50%;
+
+  border: 9px solid #dfb34f;
+
+  margin: 35px auto;
 
 }
 
-.carte, .lecons, .questions, .priere {
+main { max-width: 850px; margin: auto; }
 
-  max-width: 850px;
+section {
 
-  margin: 25px auto;
+  background: #fffdfb;
 
-  padding: 22px;
+  border: 2px solid #e3ad43;
 
-  background: rgba(255,255,255,0.88);
+  border-radius: 35px;
 
-  border: 1px solid #d9ad52;
+  padding: 35px;
 
-  border-radius: 18px;
-
-  box-shadow: 0 4px 12px #8b713c18;
+  margin: 35px 0;
 
   text-align: left;
 
 }
 
-.carte p, .lecons li, .questions li, .priere p {
+h2 {
 
-  color: #493719;
-
-}
-
-.carte h2, .lecons h2, .questions h2, .priere h2 {
+  color: #bd872c;
 
   text-align: center;
 
-}
+  font-size: clamp(1.7rem, 5vw, 2.3rem);
 
-ul {
+  margin: 5px 0 25px;
 
-  padding-left: 24px;
-
-}
-
-li {
-
-  margin: 10px 0;
+  line-height: 1.35;
 
 }
 
-.quiz-question {
+h3 {
 
-  margin: 22px 0;
+  color: #9f7127;
 
-  padding: 15px;
+  font-size: 1.45rem;
+
+  margin-top: 25px;
+
+}
+
+p, li { font-size: clamp(1.1rem, 3.8vw, 1.4rem); }
+
+.story-part {
 
   background: #fffaf0;
 
-  border: 1px solid #ead6a5;
+  border: 1.5px solid #efd69e;
 
-  border-radius: 14px;
+  border-radius: 22px;
 
-}
+  padding: 22px;
 
-.quiz-question p {
-
-  font-weight: bold;
+  margin: 25px 0;
 
 }
 
-.quiz-question button {
+.story-part h3 { margin-top: 0; }
+
+.bible { font-weight: bold; color: #9b7029; }
+
+.question-card {
+
+  background: #fffaf0;
+
+  border: 2px solid #efd69e;
+
+  border-radius: 28px;
+
+  padding: 25px;
+
+  margin: 25px 0;
+
+}
+
+.question-card h3 {
+
+  color: #493719;
+
+  font-size: clamp(1.25rem, 4vw, 1.65rem);
+
+  line-height: 1.5;
+
+  margin: 10px 0 25px;
+
+}
+
+.answer {
 
   display: block;
 
   width: 100%;
 
-  margin: 8px 0;
+  padding: 16px 20px;
 
-  padding: 12px;
+  margin: 12px 0;
 
-  background: #fff;
+  border: 2px solid #dfa83e;
+
+  border-radius: 22px;
+
+  background: #fff0ca;
 
   color: #493719;
 
-  border: 1px solid #d9ad52;
-
-  border-radius: 10px;
-
-  font-size: 16px;
-
   font-family: Georgia, serif;
 
-  cursor: pointer;
+  font-size: clamp(1.1rem, 3.8vw, 1.4rem);
 
   text-align: left;
 
-}
-
-.quiz-question button:hover:not(:disabled) {
-
-  background: #fff0c9;
+  cursor: pointer;
 
 }
 
-.quiz-question button:focus-visible,
+.answer:hover:not(:disabled) { background: #f8dfaa; }
 
-.action:focus-visible,
+.answer:disabled { cursor: default; opacity: 1; }
 
-.retour:focus-visible {
+.answer.correct { background: #dcefd8; border-color: #60965a; }
 
-  outline: 3px solid #493719;
-
-  outline-offset: 3px;
-
-}
-
-.quiz-question button:disabled {
-
-  cursor: default;
-
-  opacity: 0.85;
-
-}
+.answer.wrong { background: #f7dddd; border-color: #bd7777; }
 
 .feedback {
 
+  font-size: 1.15rem;
+
   font-weight: bold;
 
-  min-height: 25px;
+  margin-top: 18px;
+
+  min-height: 35px;
 
 }
 
-#resultat {
+.quiz-controls { text-align: center; margin-top: 25px; }
 
-  text-align: center;
+.quiz-button {
 
-  font-weight: bold;
+  background: #bd872c;
 
-  font-size: 19px;
+  color: white;
 
-  color: #8b641e;
+  border: none;
 
-}
+  border-radius: 30px;
 
-.action, .retour {
-
-  display: inline-block;
-
-  background: linear-gradient(135deg, #ffe6a1, #d9ad52);
-
-  color: #493719;
-
-  border: 0;
-
-  border-radius: 14px;
-
-  padding: 14px 20px;
-
-  margin: 8px;
-
-  font-size: 17px;
-
-  font-weight: bold;
-
-  text-decoration: none;
-
-  cursor: pointer;
+  padding: 15px 28px;
 
   font-family: Georgia, serif;
 
+  font-size: 1.15rem;
+
+  cursor: pointer;
+
+  margin: 8px;
+
 }
 
-.boutons-retour {
+.quiz-button:hover { background: #95651c; }
 
-  max-width: 850px;
+#result {
 
-  margin: 30px auto 15px;
+  text-align: center;
 
-  padding: 15px;
+  font-size: 1.4rem;
+
+  font-weight: bold;
+
+  color: #9b7029;
+
+  margin-top: 20px;
+
+}
+
+.reflection {
+
+  background: #fffaf0;
+
+  border-left: 5px solid #dfb34f;
+
+  padding: 12px 20px;
+
+  margin: 15px 0;
+
+  border-radius: 12px;
+
+}
+
+.prayer { text-align: center; font-style: italic; }
+
+.navigation {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  justify-content: center;
+
+  gap: 18px;
+
+  margin: 45px auto 20px;
 
   text-align: center;
 
 }
 
-@media (max-width: 480px) {
+.nav-button {
 
-  h1 {
+  display: inline-block;
 
-    font-size: 27px;
+  background: #bd872c;
 
-  }
+  color: white;
 
-  .carte, .lecons, .questions, .priere {
+  text-decoration: none;
 
-    padding: 17px;
+  padding: 15px 24px;
 
-  }
+  border-radius: 30px;
+
+  font-size: 1.1rem;
+
+  border: 2px solid #e3b957;
+
+}
+
+.nav-button:hover { background: #95651c; }
+
+@media (max-width: 500px) {
+
+  body { padding: 15px 12px 30px; }
+
+  section { padding: 22px 18px; border-radius: 28px; }
+
+  .question-card { padding: 20px; }
+
+  .portrait { width: 230px; height: 230px; }
 
 }
 
@@ -283,15 +326,7 @@ li {
 
 <header>
 
-  <h1>Abraham</h1>
-
-  <p class="intro">
-
-    Découvrons l'histoire d'un homme qui a choisi de faire confiance à Dieu,
-
-    même lorsqu'il ne connaissait pas encore le chemin.
-
-  </p>
+  <h1>🌟 Abraham 🌟</h1>
 
   <img
 
@@ -301,243 +336,199 @@ li {
 
     alt="Portrait d'Abraham"
 
+    loading="lazy"
+
   >
+
+  <p class="subtitle">
+
+    Découvrons l'histoire d'un homme qui a fait confiance à Dieu.
+
+  </p>
+
+  <p class="reference">📖 Genèse, chapitres 12 à 22</p>
 
 </header>
 
 <main>
 
-<section class="carte">
+<section>
 
   <h2>📖 L'histoire d'Abraham</h2>
 
-  <h3>1. Dieu appelle Abraham</h3>
+  <div class="story-part">
 
-  <p>
+    <h3>1. Dieu appelle Abraham</h3>
 
-    Abraham s'appelait autrefois Abram. Un jour, Dieu lui demanda de quitter
+    <p>
 
-    son pays, sa famille et sa maison pour partir vers le pays qu'Il lui
+      Abraham vivait à Charan lorsque Dieu lui demanda de quitter
 
-    montrerait.
+      son pays, sa famille et la maison de son père pour aller
 
-  </p>
+      vers le pays qu'il lui montrerait. Dieu lui promit de faire
 
-  <p>
+      de lui une grande nation et de bénir toutes les familles
 
-    Dieu lui fit une grande promesse : Il ferait de lui une grande nation
+      de la terre à travers lui.
 
-    et bénirait toutes les familles de la terre à travers lui.
+    </p>
 
-  </p>
+    <p class="bible">À lire : Genèse 12:1-3</p>
 
-  <p><strong>Référence biblique : Genèse 12:1-3</strong></p>
+  </div>
 
-  <h3>2. Abraham fait confiance à Dieu</h3>
+  <div class="story-part">
 
-  <p>
+    <h3>2. Abraham fait confiance à Dieu</h3>
 
-    Abraham ne connaissait pas exactement sa destination, mais il choisit
+    <p>
 
-    d'obéir à Dieu. Il partit avec sa femme Saraï et son neveu Lot.
+      Abraham partit comme Dieu le lui avait demandé.
 
-  </p>
+      Il ne connaissait pas encore toute la destination,
 
-  <p>
+      mais il choisit de faire confiance à la promesse de Dieu.
 
-    Son histoire nous montre qu'avoir la foi, c'est faire confiance à Dieu
+      Il voyagea avec Saraï, sa femme, et Lot, son neveu.
 
-    même lorsque nous ne savons pas encore ce qui nous attend.
+    </p>
 
-  </p>
+    <p class="bible">À lire : Genèse 12:4-9</p>
 
-  <p><strong>Référence biblique : Genèse 12:4-5</strong></p>
+  </div>
 
-  <h3>3. Dieu fait une promesse</h3>
+  <div class="story-part">
 
-  <p>
+    <h3>3. Dieu renouvelle sa promesse</h3>
 
-    Abraham et sa femme Sarah étaient très âgés et n'avaient pas d'enfant.
+    <p>
 
-    Pourtant, Dieu promit à Abraham qu'il aurait une descendance aussi
+      Dieu promit à Abraham une descendance aussi nombreuse
 
-    nombreuse que les étoiles du ciel.
+      que les étoiles du ciel. Abraham crut à Dieu,
 
-  </p>
+      même si la promesse semblait difficile à réaliser.
 
-  <p>
+    </p>
 
-    Abraham crut à la promesse de Dieu.
+    <p class="bible">À lire : Genèse 15:1-6</p>
 
-  </p>
+  </div>
 
-  <p><strong>Référence biblique : Genèse 15:1-6</strong></p>
+  <div class="story-part">
 
-  <h3>4. La naissance d'Isaac</h3>
+    <h3>4. La naissance d'Isaac</h3>
 
-  <p>
+    <p>
 
-    Dieu accomplit sa promesse. Sarah donna naissance à un fils qu'ils
+      Abraham et Sara étaient très âgés et n'avaient pas d'enfant.
 
-    appelèrent Isaac. Abraham avait cent ans lorsque son fils naquit.
+      Pourtant, Dieu leur avait promis un fils.
 
-  </p>
+      Comme Dieu l'avait annoncé, Sara donna naissance à Isaac.
 
-  <p>
+      Ils connurent une grande joie.
 
-    Cette naissance leur rappela que rien n'est impossible à Dieu.
+    </p>
 
-  </p>
+    <p class="bible">À lire : Genèse 17:15-19 et 21:1-7</p>
 
-  <p><strong>Référence biblique : Genèse 21:1-7</strong></p>
+  </div>
 
-  <h3>5. Une grande épreuve</h3>
+  <div class="story-part">
 
-  <p>
+    <h3>5. Abraham accueille ses visiteurs</h3>
 
-    Dieu mit Abraham à l'épreuve en lui demandant de lui offrir Isaac.
+    <p>
 
-    Abraham partit avec son fils et lui fit confiance.
+      Un jour, Abraham accueillit trois visiteurs près de sa tente.
 
-  </p>
+      Il leur offrit de l'eau et un repas.
 
-  <p>
+      À cette occasion, la promesse concernant la naissance
 
-    Au moment où Abraham allait accomplir ce qu'il avait compris comme
+      d'Isaac fut annoncée de nouveau.
 
-    l'ordre de Dieu, un ange l'arrêta. Dieu avait prévu un bélier pour
+    </p>
 
-    le sacrifice à la place d'Isaac.
+    <p class="bible">À lire : Genèse 18:1-15</p>
 
-  </p>
+  </div>
 
-  <p>
+  <div class="story-part">
 
-    Cet épisode montre la confiance d'Abraham et rappelle que Dieu a
+    <h3>6. Une grande épreuve de confiance</h3>
 
-    pourvu au sacrifice.
+    <p>
 
-  </p>
+      Dieu mit Abraham à l'épreuve en lui demandant de lui offrir
 
-  <p><strong>Référence biblique : Genèse 22:1-14</strong></p>
+      Isaac. Abraham obéit et partit avec son fils.
 
-  <h3>6. Abraham, un homme de foi</h3>
+      Mais au moment décisif, Dieu intervint et arrêta Abraham.
 
-  <p>
+      Un bélier fut offert à la place d'Isaac.
 
-    Abraham est devenu un exemple de foi. Il a appris à marcher avec Dieu,
+      Dieu avait vu la confiance d'Abraham.
 
-    à lui faire confiance et à croire en ses promesses.
+    </p>
 
-  </p>
+    <p class="bible">À lire : Genèse 22:1-19</p>
 
-  <p><strong>Référence biblique : Hébreux 11:8-12</strong></p>
+  </div>
 
 </section>
 
-<section class="carte">
+<section>
 
   <h2>💛 Ce que nous retenons</h2>
 
   <p>
 
-    Abraham nous enseigne que la foi consiste à faire confiance à Dieu,
+    Abraham nous montre qu'il est possible de faire confiance
 
-    même lorsque nous ne comprenons pas tout.
+    à Dieu même lorsque nous ne connaissons pas encore
+
+    le chemin qui nous attend.
 
   </p>
 
   <p>
 
-    Il nous rappelle aussi que Dieu est fidèle à ses promesses et qu'il
+    Son histoire nous enseigne la foi, la patience,
 
-    faut apprendre à marcher avec Lui avec patience et courage.
+    l'obéissance et l'hospitalité.
+
+    Dieu est fidèle à ses promesses.
 
   </p>
 
 </section>
 
-<section class="carte" id="quiz">
+<section id="quiz">
 
   <h2>🎯 Le quiz d'Abraham</h2>
 
   <p>Réponds aux cinq questions pour vérifier ce que tu as appris !</p>
 
-  <div class="quiz-question" data-answer="b">
+  <div id="question-area"></div>
 
-    <p>1. Quel était le premier nom d'Abraham ?</p>
+  <div class="quiz-controls">
 
-    <button type="button" data-choice="a">A. Moïse</button>
+    <button class="quiz-button" id="next-button"
 
-    <button type="button" data-choice="b">B. Abram</button>
+      onclick="nextQuestion()" hidden>
 
-    <button type="button" data-choice="c">C. Isaac</button>
+      Question suivante →
 
-    <p class="feedback" aria-live="polite"></p>
+    </button>
 
-  </div>
+    <div id="result" aria-live="polite"></div>
 
-  <div class="quiz-question" data-answer="c">
+    <button class="quiz-button" id="restart-button"
 
-    <p>2. Qui a appelé Abraham à quitter son pays ?</p>
-
-    <button type="button" data-choice="a">A. Son frère</button>
-
-    <button type="button" data-choice="b">B. Le roi</button>
-
-    <button type="button" data-choice="c">C. Dieu</button>
-
-    <p class="feedback" aria-live="polite"></p>
-
-  </div>
-
-  <div class="quiz-question" data-answer="a">
-
-    <p>3. Comment s'appelait le fils d'Abraham et de Sarah ?</p>
-
-    <button type="button" data-choice="a">A. Isaac</button>
-
-    <button type="button" data-choice="b">B. Jacob</button>
-
-    <button type="button" data-choice="c">C. Joseph</button>
-
-    <p class="feedback" aria-live="polite"></p>
-
-  </div>
-
-  <div class="quiz-question" data-answer="b">
-
-    <p>4. Que Dieu avait-il promis à Abraham ?</p>
-
-    <button type="button" data-choice="a">A. Un grand palais</button>
-
-    <button type="button" data-choice="b">B. Une grande descendance</button>
-
-    <button type="button" data-choice="c">C. Une armée</button>
-
-    <p class="feedback" aria-live="polite"></p>
-
-  </div>
-
-  <div class="quiz-question" data-answer="c">
-
-    <p>5. Que nous enseigne principalement l'histoire d'Abraham ?</p>
-
-    <button type="button" data-choice="a">A. La richesse</button>
-
-    <button type="button" data-choice="b">B. La célébrité</button>
-
-    <button type="button" data-choice="c">C. La foi et la confiance en Dieu</button>
-
-    <p class="feedback" aria-live="polite"></p>
-
-  </div>
-
-  <p id="resultat" aria-live="polite">Ton score : 0 / 5</p>
-
-  <div style="text-align:center;">
-
-    <button class="action" id="recommencer" type="button">
+      onclick="restartQuiz()" hidden>
 
       Recommencer le quiz
 
@@ -547,81 +538,85 @@ li {
 
 </section>
 
-<section class="lecons">
+<section>
 
-  <h2>🌿 Les leçons à retenir</h2>
+  <h2>🌱 Les leçons à retenir</h2>
 
   <ul>
 
-    <li><strong>Faire confiance à Dieu :</strong> même lorsque le chemin semble inconnu.</li>
+    <li>Faire confiance à Dieu, même lorsque nous ne connaissons pas l'avenir.</li>
 
-    <li><strong>Obéir à Dieu :</strong> apprendre à écouter sa parole.</li>
+    <li>La foi demande parfois de la patience.</li>
 
-    <li><strong>Être patient :</strong> les promesses de Dieu peuvent demander du temps.</li>
+    <li>Dieu est fidèle à ses promesses.</li>
 
-    <li><strong>Garder la foi :</strong> ne pas abandonner lorsque les choses semblent difficiles.</li>
+    <li>Accueillir les autres avec générosité est important.</li>
 
-    <li><strong>Se souvenir de la fidélité de Dieu :</strong> Dieu n'oublie pas ses promesses.</li>
+    <li>Nous pouvons parler à Dieu et lui confier nos inquiétudes.</li>
 
   </ul>
 
 </section>
 
-<section class="questions">
+<section>
 
-  <h2>🤔 Les questions à se poser</h2>
+  <h2>💭 Les questions à se poser</h2>
 
-  <ul>
+  <div class="reflection">
 
-    <li>Est-ce que je fais confiance à Dieu lorsque je ne comprends pas tout ?</li>
+    Est-ce que je fais confiance à Dieu lorsque je ne comprends pas tout ?
 
-    <li>Est-ce que je prends le temps d'écouter sa parole ?</li>
+  </div>
 
-    <li>Est-ce que je sais être patient lorsque j'attends quelque chose ?</li>
+  <div class="reflection">
 
-    <li>Comment puis-je montrer ma foi dans ma vie de tous les jours ?</li>
+    Est-ce que je sais être patient lorsque j'attends quelque chose ?
 
-    <li>Quelle promesse de Dieu m'encourage aujourd'hui ?</li>
+  </div>
 
-  </ul>
+  <div class="reflection">
+
+    Comment puis-je montrer ma foi dans ma vie quotidienne ?
+
+  </div>
+
+  <div class="reflection">
+
+    Est-ce que j'accueille les autres avec bonté et générosité ?
+
+  </div>
+
+  <div class="reflection">
+
+    Quelles promesses de Dieu m'encouragent à avancer ?
+
+  </div>
 
 </section>
 
-<section class="priere">
+<section>
 
-  <h2>🙏 Ma prière</h2>
+  <h2>🙏 La prière</h2>
 
-  <p>
+  <p class="prayer">
 
-    Seigneur mon Dieu,
+    Seigneur, merci pour l'exemple d'Abraham.
 
-  </p>
+    Apprends-moi à te faire confiance, même lorsque
 
-  <p>
+    je ne connais pas le chemin devant moi.
 
-    Merci pour l'histoire d'Abraham et pour l'exemple de foi qu'il nous
+    Donne-moi la patience d'attendre et le courage
 
-    laisse.
+    de suivre tes conseils.
 
-  </p>
+    Aide-moi à accueillir les autres avec amour,
 
-  <p>
+    bonté et générosité.
 
-    Apprends-moi à te faire confiance, même lorsque je ne connais pas
+    Merci parce que tu es fidèle et que je peux
 
-    le chemin. Donne-moi la patience, le courage et un cœur prêt à
-
-    écouter ta parole.
-
-  </p>
-
-  <p>
-
-    Aide-moi à garder la foi et à me souvenir que tu es fidèle.
-
-  </p>
-
-  <p>
+    compter sur toi chaque jour.
 
     Amen.
 
@@ -629,11 +624,19 @@ li {
 
 </section>
 
-<section class="boutons-retour" aria-label="Navigation">
+<section class="navigation">
 
-  <a class="retour" href="personnages.html">← Retour aux personnages</a>
+  <a class="nav-button" href="personnages.html">
 
-  <a class="retour" href="univers.html">← Retour à l'univers</a>
+    ← Retour aux personnages
+
+  </a>
+
+  <a class="nav-button" href="univers.html">
+
+    ← Retour à l'univers
+
+  </a>
 
 </section>
 
@@ -641,97 +644,263 @@ li {
 
 <script>
 
-const questions = document.querySelectorAll(".quiz-question");
+const questions = [
 
-const resultat = document.getElementById("resultat");
+  {
 
-const recommencer = document.getElementById("recommencer");
+    question: "1. Que demanda Dieu à Abraham ?",
+
+    answers: [
+
+      "A. De construire un palais",
+
+      "B. De quitter son pays",
+
+      "C. De devenir roi"
+
+    ],
+
+    correct: 1,
+
+    explanation: "Dieu demanda à Abraham de quitter son pays et d'aller vers le pays qu'il lui montrerait. (Genèse 12:1)"
+
+  },
+
+  {
+
+    question: "2. Comment Abraham a-t-il répondu à l'appel de Dieu ?",
+
+    answers: [
+
+      "A. Il est parti comme Dieu le lui avait demandé",
+
+      "B. Il a refusé de partir",
+
+      "C. Il est resté chez lui"
+
+    ],
+
+    correct: 0,
+
+    explanation: "Abraham partit comme Dieu le lui avait demandé. (Genèse 12:4)"
+
+  },
+
+  {
+
+    question: "3. Comment s'appelait le fils promis à Abraham et Sara ?",
+
+    answers: [
+
+      "A. Jacob",
+
+      "B. Joseph",
+
+      "C. Isaac"
+
+    ],
+
+    correct: 2,
+
+    explanation: "Le fils promis à Abraham et Sara s'appelait Isaac. (Genèse 21:1-3)"
+
+  },
+
+  {
+
+    question: "4. Que promit Dieu à Abraham concernant sa descendance ?",
+
+    answers: [
+
+      "A. Qu'il n'aurait jamais d'enfant",
+
+      "B. Qu'elle serait aussi nombreuse que les étoiles",
+
+      "C. Qu'elle vivrait dans un seul palais"
+
+    ],
+
+    correct: 1,
+
+    explanation: "Dieu compara la descendance d'Abraham aux étoiles du ciel. (Genèse 15:5)"
+
+  },
+
+  {
+
+    question: "5. Quel animal Dieu fournit-il à la place d'Isaac ?",
+
+    answers: [
+
+      "A. Un lion",
+
+      "B. Une colombe",
+
+      "C. Un bélier"
+
+    ],
+
+    correct: 2,
+
+    explanation: "Dieu fournit un bélier pour l'offrande à la place d'Isaac. (Genèse 22:13)"
+
+  }
+
+];
+
+let currentQuestion = 0;
 
 let score = 0;
 
-let reponses = 0;
+let answered = false;
 
-questions.forEach((question) => {
+function showQuestion() {
 
-  const bonneReponse = question.dataset.answer;
+  answered = false;
 
-  const boutons = question.querySelectorAll("button");
+  const question = questions[currentQuestion];
 
-  const feedback = question.querySelector(".feedback");
+  const area = document.getElementById("question-area");
 
-  boutons.forEach((bouton) => {
+  document.getElementById("result").textContent = "";
 
-    bouton.addEventListener("click", () => {
+  document.getElementById("next-button").hidden = true;
 
-      if (question.dataset.done === "true") return;
+  document.getElementById("restart-button").hidden = true;
 
-      question.dataset.done = "true";
+  area.innerHTML = `
 
-      reponses++;
+    <div class="question-card">
 
-      if (bouton.dataset.choice === bonneReponse) {
+      <h3>${question.question}</h3>
 
-        score++;
+      <div id="answers"></div>
 
-        feedback.textContent = "✓ Bravo ! Bonne réponse.";
+      <div class="feedback" id="feedback" aria-live="polite"></div>
 
-      } else {
+    </div>
 
-        feedback.textContent = "✗ Ce n'est pas la bonne réponse. Relis l'histoire et réessaie au prochain quiz !";
+  `;
 
-      }
+  const answersArea = document.getElementById("answers");
 
-      boutons.forEach((b) => {
+  question.answers.forEach((answer, index) => {
 
-        b.disabled = true;
+    const button = document.createElement("button");
 
-      });
+    button.className = "answer";
 
-      resultat.textContent = "Ton score : " + score + " / 5";
+    button.textContent = answer;
 
-      if (reponses === questions.length) {
+    button.onclick = () => checkAnswer(index);
 
-        resultat.textContent =
-
-          "Quiz terminé ! Ton score : " + score + " / 5. " +
-
-          (score === 5 ? "Excellent ! Bravo !" :
-
-          score >= 3 ? "Très bien ! Continue à apprendre !" :
-
-          "Continue tes découvertes bibliques ! Tu peux recommencer.");
-
-      }
-
-    });
+    answersArea.appendChild(button);
 
   });
 
-});
+}
 
-recommencer.addEventListener("click", () => {
+function checkAnswer(index) {
+
+  if (answered) return;
+
+  answered = true;
+
+  const question = questions[currentQuestion];
+
+  const buttons = document.querySelectorAll(".answer");
+
+  const feedback = document.getElementById("feedback");
+
+  buttons.forEach((button, i) => {
+
+    button.disabled = true;
+
+    if (i === question.correct) button.classList.add("correct");
+
+    if (i === index && index !== question.correct) {
+
+      button.classList.add("wrong");
+
+    }
+
+  });
+
+  if (index === question.correct) {
+
+    score++;
+
+    feedback.textContent = "Bravo ! Bonne réponse ! 🌟 " + question.explanation;
+
+  } else {
+
+    feedback.textContent = "Ce n'est pas la bonne réponse. 💛 " + question.explanation;
+
+  }
+
+  if (currentQuestion < questions.length - 1) {
+
+    document.getElementById("next-button").hidden = false;
+
+  } else {
+
+    finishQuiz();
+
+  }
+
+}
+
+function nextQuestion() {
+
+  if (currentQuestion < questions.length - 1) {
+
+    currentQuestion++;
+
+    showQuestion();
+
+  }
+
+}
+
+function finishQuiz() {
+
+  document.getElementById("next-button").hidden = true;
+
+  const result = document.getElementById("result");
+
+  result.textContent = "Ton score : " + score + " / " + questions.length;
+
+  const message = document.createElement("p");
+
+  message.textContent =
+
+    score === 5
+
+      ? "Excellent ! Tu connais très bien l'histoire d'Abraham ! 🏆"
+
+      : score >= 3
+
+      ? "Bravo ! Continue à découvrir la Parole de Dieu ! 💛"
+
+      : "Continue à apprendre ! Tu peux relire l'histoire et recommencer. 🌱";
+
+  result.appendChild(message);
+
+  document.getElementById("restart-button").hidden = false;
+
+}
+
+function restartQuiz() {
+
+  currentQuestion = 0;
 
   score = 0;
 
-  reponses = 0;
+  showQuestion();
 
-  questions.forEach((question) => {
+}
 
-    delete question.dataset.done;
-
-    question.querySelector(".feedback").textContent = "";
-
-    question.querySelectorAll("button").forEach((bouton) => {
-
-      bouton.disabled = false;
-
-    });
-
-  });
-
-  resultat.textContent = "Ton score : 0 / 5";
-
-});
+showQuestion();
 
 </script>
 
