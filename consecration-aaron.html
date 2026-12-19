@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="theme-color" content="#f7ebc9">
+
+  <meta name="description" content="Découvre la consécration d'Aaron et de ses fils, appelés à servir Dieu.">
+
+  <title>La consécration d'Aaron - La Parole Vivante</title>
+
+  <style>
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+
+      margin: 0;
+
+      padding: 25px 15px 40px;
+
+      min-height: 100vh;
+
+      background: linear-gradient(180deg, #fffdf6, #f7ebc9);
+
+      color: #493719;
+
+      font-family: Georgia, serif;
+
+      line-height: 1.7;
+
+    }
+
+    a:focus-visible, button:focus-visible,
+
+    textarea:focus-visible, input:focus-visible {
+
+      outline: 3px solid #6546a5;
+
+      outline-offset: 4px;
+
+    }
+
+    .skip-link {
+
+      position: absolute;
+
+      left: -9999px;
+
+      top: 10px;
+
+      background: white;
+
+      padding: 12px;
+
+      z-index: 10;
+
+    }
+
+    .skip-link:focus { left: 10px; }
+
+    header {
+
+      max-width: 850px;
+
+      margin: 0 auto 30px;
+
+      text-align: center;
+
+    }
+
+    h1 {
+
+      color: #bd872c;
+
+      font-size: clamp(2rem, 7vw, 3rem);
+
+      line-height: 1.2;
+
+    }
+
+    h2 {
+
+      color: #a87520;
+
+      margin-top: 0;
+
+    }
+
+    .subtitle {
+
+      font-size: 1.15rem;
+
+      font-style: italic;
+
+    }
+
+    .hero {
+
+      max-width: 850px;
+
+      margin: 25px auto;
+
+      padding: 35px 20px;
+
+      border: 9px solid #d9aa4c;
+
+      border-radius: 28px;
+
+      background: linear-gradient(145deg, #fff9e9, #f1dfb3);
+
+      text-align: center;
+
+    }
+
+    .hero-symbol {
+
+      font-size: clamp(4rem, 15vw, 7rem);
+
+      line-height: 1.3;
+
+    }
+
+    main {
+
+      max-width: 850px;
+
+      margin: auto;
+
+    }
+
+    section {
+
+      margin: 30px 0;
+
+      padding: 25px;
+
+      background: #fffdfb;
+
+      border: 2px solid #e3ad43;
+
+      border-radius: 30px;
+
+    }
+
+    .story-card {
+
+      margin: 18px 0;
+
+      padding: 18px;
+
+      background: #fff6e3;
+
+      border-radius: 18px;
+
+    }
+
+    .lesson {
+
+      padding: 18px;
+
+      margin: 15px 0;
+
+      background: #fff8e9;
+
+      border-left: 5px solid #d9aa4c;
+
+      border-radius: 12px;
+
+    }
+
+    .reference {
+
+      color: #80602b;
+
+      font-style: italic;
+
+    }
+
+    .quiz-question {
+
+      margin: 20px 0;
+
+      padding: 15px;
+
+      background: #fff6e3;
+
+      border-radius: 15px;
+
+    }
+
+    .quiz-question label {
+
+      display: block;
+
+      margin: 9px 0;
+
+      cursor: pointer;
+
+    }
+
+    input[type="radio"] {
+
+      margin-right: 8px;
+
+      accent-color: #a87520;
+
+    }
+
+    button {
+
+      padding: 12px 20px;
+
+      margin: 8px 5px 8px 0;
+
+      border: none;
+
+      border-radius: 25px;
+
+      background: #bd872c;
+
+      color: white;
+
+      font-family: inherit;
+
+      font-size: 1rem;
+
+      cursor: pointer;
+
+    }
+
+    button:hover { background: #95671d; }
+
+    #quiz-result {
+
+      margin-top: 18px;
+
+      font-weight: bold;
+
+    }
+
+    textarea {
+
+      width: 100%;
+
+      min-height: 130px;
+
+      padding: 14px;
+
+      border: 2px solid #e3ad43;
+
+      border-radius: 15px;
+
+      background: #fffdf8;
+
+      color: #493719;
+
+      font-family: inherit;
+
+      font-size: 1rem;
+
+      resize: vertical;
+
+    }
+
+    .prayer {
+
+      font-style: italic;
+
+      text-align: center;
+
+      background: #fff6e3;
+
+      padding: 22px;
+
+      border-radius: 20px;
+
+    }
+
+    .navigation {
+
+      text-align: center;
+
+      margin: 35px auto 10px;
+
+    }
+
+    .navigation a {
+
+      display: inline-block;
+
+      margin: 8px;
+
+      padding: 12px 20px;
+
+      border-radius: 25px;
+
+      background: #bd872c;
+
+      color: white;
+
+      text-decoration: none;
+
+      font-weight: bold;
+
+    }
+
+    .navigation a:hover { background: #95671d; }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      html { scroll-behavior: auto; }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <header>
+
+    <h1>La consécration d'Aaron et de ses fils</h1>
+
+    <p class="subtitle">Au service de Dieu</p>
+
+    <p>Une histoire de service, de responsabilité et de respect.</p>
+
+  </header>
+
+  <div class="hero" role="img" aria-label="Illustration symbolique de vêtements sacerdotaux et d'une lampe allumée.">
+
+    <div class="hero-symbol" aria-hidden="true">🕯️ 🏛️ ✨</div>
+
+    <p>Aaron et ses fils sont consacrés pour servir Dieu.</p>
+
+  </div>
+
+  <main id="contenu">
+
+    <section>
+
+      <h2>📖 Le contexte de l'histoire</h2>
+
+      <p>
+
+        Après la construction du tabernacle, Dieu donne des instructions
+
+        concernant les personnes qui auront la responsabilité du service
+
+        dans le sanctuaire.
+
+      </p>
+
+      <p>
+
+        Aaron, le frère de Moïse, est choisi comme grand prêtre.
+
+        Ses fils doivent également exercer le service sacerdotal.
+
+      </p>
+
+      <p class="reference">Références : Exode 28 et 29 ; Lévitique 8.</p>
+
+    </section>
+
+    <section>
+
+      <h2>👑 1. Aaron reçoit des vêtements particuliers</h2>
+
+      <div class="story-card">
+
+        <p>
+
+          Dieu demande que des vêtements particuliers soient préparés pour
+
+          Aaron, afin de marquer sa fonction de grand prêtre.
+
+        </p>
+
+        <p>
+
+          Ces vêtements comprennent notamment une tunique, une robe,
+
+          un éphod, une ceinture, un turban et un pectoral.
+
+        </p>
+
+        <p>
+
+          Le pectoral porte douze pierres précieuses, représentant les
+
+          douze tribus d'Israël.
+
+        </p>
+
+        <p>
+
+          Ces vêtements rappellent la responsabilité particulière d'Aaron
+
+          dans le service du sanctuaire.
+
+        </p>
+
+      </div>
+
+      <p class="reference">Référence : Exode 28.</p>
+
+    </section>
+
+    <section>
+
+      <h2>🙏 2. Moïse consacre Aaron et ses fils</h2>
+
+      <div class="story-card">
+
+        <p>
+
+          Dieu demande à Moïse de rassembler Aaron, ses fils et le peuple
+
+          devant l'entrée de la tente de la rencontre.
+
+        </p>
+
+        <p>
+
+          Moïse lave Aaron et ses fils avec de l'eau. Il habille ensuite
+
+          Aaron avec les vêtements sacerdotaux, puis lui met de l'huile
+
+          d'onction sur la tête.
+
+        </p>
+
+        <p>
+
+          Les fils d'Aaron reçoivent eux aussi leurs vêtements de service.
+
+          Des sacrifices sont accomplis selon les instructions données
+
+          par Dieu.
+
+        </p>
+
+        <p>
+
+          La cérémonie de consécration dure sept jours. Aaron et ses fils
+
+          commencent ainsi leur service dans le cadre établi par Dieu.
+
+        </p>
+
+      </div>
+
+      <p class="reference">Référence : Lévitique 8.</p>
+
+    </section>
+
+    <section>
+
+      <h2>🔥 3. Le premier service d'Aaron</h2>
+
+      <div class="story-card">
+
+        <p>
+
+          Après les sept jours de consécration, le huitième jour arrive.
+
+          Moïse appelle Aaron, ses fils et les anciens d'Israël.
+
+        </p>
+
+        <p>
+
+          Aaron accomplit les sacrifices demandés. Il lève ensuite les mains
+
+          vers le peuple et le bénit.
+
+        </p>
+
+        <p>
+
+          Moïse et Aaron entrent dans la tente de la rencontre, puis en sortent
+
+          pour bénir le peuple.
+
+        </p>
+
+        <p>
+
+          Alors la gloire de l'Éternel apparaît à tout le peuple.
+
+          Un feu sort de devant l'Éternel et consume l'offrande sur l'autel.
+
+        </p>
+
+        <p>
+
+          En voyant cela, le peuple pousse des cris de joie et se prosterne
+
+          face contre terre.
+
+        </p>
+
+      </div>
+
+      <p class="reference">Référence : Lévitique 9.</p>
+
+    </section>
+
+    <section>
+
+      <h2>💛 Ce que cette histoire nous enseigne</h2>
+
+      <div class="lesson">
+
+        <strong>1. Servir est une responsabilité.</strong>
+
+        <p>
+
+          Aaron et ses fils reçoivent une mission importante. Le service
+
+          demande du sérieux et du respect.
+
+        </p>
+
+      </div>
+
+      <div class="lesson">
+
+        <strong>2. Chacun peut avoir une mission.</strong>
+
+        <p>
+
+          Les dons et les responsabilités peuvent être différents,
+
+          mais chacun peut contribuer au bien des autres.
+
+        </p>
+
+      </div>
+
+      <div class="lesson">
+
+        <strong>3. Le respect compte.</strong>
+
+        <p>
+
+          Le récit montre que le service dans le sanctuaire suivait
+
+          des instructions précises.
+
+        </p>
+
+      </div>
+
+      <div class="lesson">
+
+        <strong>4. La joie peut accompagner le service.</strong>
+
+        <p>
+
+          Le peuple se réjouit lorsqu'il voit la gloire de Dieu.
+
+        </p>
+
+      </div>
+
+    </section>
+
+    <section>
+
+      <h2>🌱 Une question pour réfléchir</h2>
+
+      <p>
+
+        Comment pourrais-tu mettre tes talents au service des autres,
+
+        avec respect, amour et générosité ?
+
+      </p>
+
+      <textarea
+
+        id="reflection"
+
+        aria-label="Écris ici ta réflexion personnelle"
+
+        placeholder="Je peux écrire ma réflexion ici..."
+
+      ></textarea>
+
+      <p class="reference">
+
+        Ta réflexion reste dans cette page pendant son utilisation.
+
+        Elle n'est pas envoyée.
+
+      </p>
+
+    </section>
+
+    <section>
+
+      <h2>🧠 Le petit quiz biblique</h2>
+
+      <p>Vérifie ce que tu as retenu de cette histoire !</p>
+
+      <form id="quiz">
+
+        <div class="quiz-question">
+
+          <p><strong>1. Qui est choisi comme grand prêtre ?</strong></p>
+
+          <label><input type="radio" name="q1" value="a"> Josué</label>
+
+          <label><input type="radio" name="q1" value="b"> Aaron</label>
+
+          <label><input type="radio" name="q1" value="c"> David</label>
+
+        </div>
+
+        <div class="quiz-question">
+
+          <p><strong>2. Combien de pierres précieuses sont placées sur le pectoral ?</strong></p>
+
+          <label><input type="radio" name="q2" value="a"> Sept</label>
+
+          <label><input type="radio" name="q2" value="b"> Dix</label>
+
+          <label><input type="radio" name="q2" value="c"> Douze</label>
+
+        </div>
+
+        <div class="quiz-question">
+
+          <p><strong>3. Qui consacre Aaron et ses fils ?</strong></p>
+
+          <label><input type="radio" name="q3" value="a"> Moïse</label>
+
+          <label><input type="radio" name="q3" value="b"> Abraham</label>
+
+          <label><input type="radio" name="q3" value="c"> Joseph</label>
+
+        </div>
+
+        <div class="quiz-question">
+
+          <p><strong>4. Combien de jours dure la cérémonie de consécration ?</strong></p>
+
+          <label><input type="radio" name="q4" value="a"> Trois jours</label>
+
+          <label><input type="radio" name="q4" value="b"> Sept jours</label>
+
+          <label><input type="radio" name="q4" value="c"> Quarante jours</label>
+
+        </div>
+
+        <div class="quiz-question">
+
+          <p><strong>5. Comment réagit le peuple lorsque la gloire de Dieu apparaît ?</strong></p>
+
+          <label><input type="radio" name="q5" value="a"> Il quitte le camp</label>
+
+          <label><input type="radio" name="q5" value="b"> Il se cache dans les tentes</label>
+
+          <label><input type="radio" name="q5" value="c"> Il pousse des cris de joie et se prosterne</label>
+
+        </div>
+
+        <button type="submit">Vérifier mes réponses</button>
+
+        <button type="button" id="restart">Recommencer</button>
+
+      </form>
+
+      <p id="quiz-result" role="status" aria-live="polite"></p>
+
+    </section>
+
+    <section>
+
+      <h2>🙏 Une prière</h2>
+
+      <div class="prayer">
+
+        <p>Seigneur Dieu,</p>
+
+        <p>
+
+          Merci pour les talents que tu nous donnes.
+
+          Apprends-nous à les utiliser pour faire le bien,
+
+          aider les autres et agir avec amour.
+
+        </p>
+
+        <p>
+
+          Donne-nous un cœur humble, fidèle et prêt à servir.
+
+        </p>
+
+        <p>Amen.</p>
+
+      </div>
+
+    </section>
+
+    <div class="navigation">
+
+      <a href="personnages.html">Retour aux personnages</a>
+
+      <a href="univers.html">Retour à l'univers</a>
+
+    </div>
+
+  </main>
+
+  <script>
+
+    const quiz = document.getElementById("quiz");
+
+    const result = document.getElementById("quiz-result");
+
+    const restart = document.getElementById("restart");
+
+    const answers = {
+
+      q1: "b",
+
+      q2: "c",
+
+      q3: "a",
+
+      q4: "b",
+
+      q5: "c"
+
+    };
+
+    quiz.addEventListener("submit", function(event) {
+
+      event.preventDefault();
+
+      let score = 0;
+
+      let unanswered = 0;
+
+      for (const question in answers) {
+
+        const selected = quiz.querySelector(
+
+          'input[name="' + question + '"]:checked'
+
+        );
+
+        if (!selected) {
+
+          unanswered++;
+
+        } else if (selected.value === answers[question]) {
+
+          score++;
+
+        }
+
+      }
+
+      if (unanswered > 0) {
+
+        result.textContent =
+
+          "Il reste " + unanswered +
+
+          " question(s) sans réponse. Tu peux encore les compléter !";
+
+        return;
+
+      }
+
+      if (score === 5) {
+
+        result.textContent =
+
+          "🌟 Bravo ! 5 bonnes réponses sur 5. Excellent travail !";
+
+      } else {
+
+        result.textContent =
+
+          "Tu as obtenu " + score +
+
+          " bonne(s) réponse(s) sur 5. Relis l'histoire et réessaie !";
+
+      }
+
+    });
+
+    restart.addEventListener("click", function() {
+
+      quiz.reset();
+
+      result.textContent = "Le quiz est prêt. À toi de jouer !";
+
+    });
+
+  </script>
+
+</body>
+
+</html>
