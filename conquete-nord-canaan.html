@@ -8,69 +8,199 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <meta name="description" content="Découvrez la conquête du nord de Canaan dans le livre de Josué.">
+  <meta name="description" content="Découvrez la conquête du nord de Canaan dans Josué 11:1-23.">
 
-  <title>La conquête du nord de Canaan - La Parole Vivante</title>
+  <title>La conquête du nord de Canaan – La Parole Vivante</title>
 
   <style>
 
-    * { box-sizing: border-box; }
+    * {
+
+      box-sizing: border-box;
+
+    }
+
+    html {
+
+      scroll-behavior: smooth;
+
+    }
 
     body {
 
       margin: 0;
 
-      padding: 20px;
+      padding: 25px 15px 40px;
 
-      font-family: Arial, sans-serif;
+      font-family: Georgia, serif;
 
       line-height: 1.7;
 
-      color: #293044;
+      color: #493719;
 
-      background: #f5f3ed;
+      background: linear-gradient(180deg, #fffdf6, #f7ebc9);
 
     }
 
-    main {
+    .skip-link {
+
+      position: absolute;
+
+      left: -9999px;
+
+      top: 10px;
+
+      background: #fff;
+
+      color: #493719;
+
+      padding: 10px;
+
+      z-index: 1000;
+
+    }
+
+    .skip-link:focus {
+
+      left: 10px;
+
+    }
+
+    .container {
 
       max-width: 850px;
 
       margin: auto;
 
-      padding: 25px;
+    }
 
-      background: white;
+    header {
 
-      border-radius: 16px;
+      text-align: center;
 
-      box-shadow: 0 3px 15px #00000012;
+      margin-bottom: 25px;
 
     }
 
-    h1, h2 { color: #87631f; }
+    .brand {
 
-    h1 { text-align: center; line-height: 1.3; }
+      color: #bd872c;
+
+      font-size: 17px;
+
+      font-weight: bold;
+
+      letter-spacing: 1px;
+
+    }
+
+    h1 {
+
+      color: #bd872c;
+
+      font-size: 2.2em;
+
+      line-height: 1.3;
+
+      margin: 12px 0;
+
+      text-align: center;
+
+    }
+
+    h2 {
+
+      color: #bd872c;
+
+      margin-top: 0;
+
+    }
+
+    h3 {
+
+      color: #94651b;
+
+    }
+
+    .subtitle {
+
+      font-style: italic;
+
+      color: #80653b;
+
+    }
 
     .reference {
 
       text-align: center;
 
-      color: #786b55;
+      color: #80653b;
 
       font-weight: bold;
 
     }
 
-    .encadre {
+    .hero {
 
-      background: #fff8e8;
+      text-align: center;
 
-      border-left: 5px solid #d5a642;
+      padding: 30px 15px;
 
-      padding: 16px;
+      margin: 25px auto;
+
+      border: 9px solid #e3ad43;
+
+      border-radius: 28px;
+
+      background: linear-gradient(145deg, #fff8e9, #f4dfad);
+
+    }
+
+    .hero h2 {
+
+      margin-bottom: 10px;
+
+    }
+
+    section {
+
+      background: #fffdfb;
+
+      border: 2px solid #e3ad43;
+
+      border-radius: 30px;
+
+      padding: 25px;
+
+      margin: 30px 0;
+
+    }
+
+    .lesson {
+
+      background: #fff8e9;
+
+      border: 1px solid #e3ad43;
+
+      padding: 18px;
+
+      border-radius: 18px;
+
+      margin: 18px 0;
+
+    }
+
+    .verse {
+
+      background: #fff8e9;
+
+      border-left: 4px solid #bd872c;
+
+      padding: 15px 20px;
 
       margin: 20px 0;
+
+      font-style: italic;
 
       border-radius: 8px;
 
@@ -80,31 +210,55 @@
 
       margin: 18px 0;
 
-      padding: 15px;
+      padding: 18px;
 
-      background: #f5f5f5;
+      background: #fff6e3;
 
-      border-radius: 10px;
+      border: 1px solid #e3ad43;
+
+      border-radius: 18px;
 
     }
 
-    button, .navigation a {
+    .question label {
+
+      display: inline-block;
+
+      margin: 5px 0;
+
+      cursor: pointer;
+
+    }
+
+    input[type="radio"] {
+
+      accent-color: #bd872c;
+
+      margin-right: 7px;
+
+    }
+
+    button,
+
+    .navigation a {
 
       display: inline-block;
 
       border: none;
 
-      border-radius: 8px;
+      border-radius: 25px;
 
-      padding: 12px 18px;
+      padding: 12px 22px;
 
-      margin: 6px 4px;
+      margin: 8px 5px;
 
-      background: #87631f;
+      background: #bd872c;
 
       color: white;
 
       text-decoration: none;
+
+      font-family: Georgia, serif;
 
       font-size: 16px;
 
@@ -112,27 +266,103 @@
 
     }
 
-    button:hover, .navigation a:hover { background: #654813; }
+    button:hover,
 
-    button:focus-visible, a:focus-visible {
+    .navigation a:hover {
 
-      outline: 3px solid #2874c6;
-
-      outline-offset: 3px;
+      background: #94651b;
 
     }
 
-    .resultat { font-weight: bold; margin-top: 12px; }
+    button:focus-visible,
+
+    a:focus-visible,
+
+    input:focus-visible {
+
+      outline: 3px solid #2874c6;
+
+      outline-offset: 4px;
+
+    }
+
+    .resultat {
+
+      font-weight: bold;
+
+      margin-top: 15px;
+
+      color: #94651b;
+
+    }
 
     .navigation {
 
       text-align: center;
 
+      background: #fffdfb;
+
+      border: 2px solid #e3ad43;
+
+      border-radius: 25px;
+
+      padding: 22px 15px;
+
+      margin: 30px 0;
+
+    }
+
+    footer {
+
+      text-align: center;
+
+      color: #80653b;
+
+      font-size: 14px;
+
       margin-top: 30px;
 
-      padding-top: 20px;
+    }
 
-      border-top: 1px solid #ddd;
+    @media (max-width: 600px) {
+
+      h1 {
+
+        font-size: 1.8em;
+
+      }
+
+      section {
+
+        padding: 20px 16px;
+
+      }
+
+      .hero {
+
+        border-width: 6px;
+
+      }
+
+      .navigation a {
+
+        display: block;
+
+        margin: 10px auto;
+
+        max-width: 280px;
+
+      }
+
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      html {
+
+        scroll-behavior: auto;
+
+      }
 
     }
 
@@ -142,211 +372,295 @@
 
 <body>
 
-<main>
+<a class="skip-link" href="#contenu">Aller au contenu principal</a>
 
-  <h1>La conquête du nord de Canaan</h1>
+<div class="container">
 
-  <p class="reference">Josué 11:1-23</p>
+  <header>
 
-  <section>
+    <p class="brand">✨ LA PAROLE VIVANTE ✨</p>
 
-    <h2>1. L'histoire biblique</h2>
+    <h1>La conquête du nord de Canaan</h1>
 
-    <p>Lorsque Jabin, roi de Hatsor, apprend les victoires d'Israël, il rassemble plusieurs rois du nord de Canaan. Leurs armées se réunissent près des eaux de Mérom pour combattre Josué et les Israélites.</p>
+    <p class="subtitle">Le courage et la persévérance face aux difficultés</p>
 
-    <p>Cette coalition est très importante. Le récit biblique décrit une grande armée avec de nombreux chevaux et chars. Humainement, l'adversaire semble redoutable.</p>
+    <p class="reference">Josué 11:1-23</p>
 
-    <p>Dieu encourage Josué et lui annonce qu'il remportera la victoire. Josué et ses soldats surprennent alors les armées ennemies près des eaux de Mérom.</p>
+  </header>
 
-    <p>Le récit raconte la défaite de cette coalition et la prise de Hatsor, une ville importante dirigée par le roi Jabin. La ville est détruite selon le récit biblique.</p>
+  <main id="contenu">
 
-    <p>Josué poursuit ensuite les campagnes dans les différentes régions de Canaan. Le chapitre présente un bilan de ces conquêtes et rappelle que Josué accomplit la mission qui lui avait été confiée.</p>
+    <div class="hero">
 
-    <p>À la fin du chapitre, le pays connaît un temps de repos après les combats.</p>
+      <h2>Une nouvelle étape dans l'histoire d'Israël</h2>
 
-  </section>
-
-  <div class="encadre">
-
-    <h2>2. Ce que nous apprenons</h2>
-
-    <ul>
-
-      <li>La peur ne doit pas nous empêcher d'avancer avec courage.</li>
-
-      <li>Nous pouvons chercher la sagesse et la force auprès de Dieu.</li>
-
-      <li>Les grandes responsabilités demandent de la détermination.</li>
-
-      <li>Les récits de guerre de la Bible doivent être lus dans leur contexte historique et spirituel.</li>
-
-      <li>La paix est précieuse et mérite d'être recherchée.</li>
-
-    </ul>
-
-  </div>
-
-  <section>
-
-    <h2>3. Une leçon pour chaque âge</h2>
-
-    <h3>Pour les enfants</h3>
-
-    <p>Quand une situation semble difficile, nous pouvons demander à Dieu de nous aider à être courageux.</p>
-
-    <h3>Pour les adolescents</h3>
-
-    <p>Cette histoire nous invite à réfléchir à la pression du groupe, au courage et aux responsabilités que nous avons lorsque nous devons prendre une décision.</p>
-
-    <h3>Pour les adultes</h3>
-
-    <p>Ce passage nous rappelle l'importance de la persévérance et nous invite à étudier avec sérieux les récits difficiles de l'histoire biblique, sans glorifier la violence.</p>
-
-  </section>
-
-  <section>
-
-    <h2>4. Questions pour réfléchir</h2>
-
-    <div class="question">
-
-      <p><strong>1. Quel roi rassemble les rois du nord ?</strong></p>
-
-      <label><input type="radio" name="q1" value="a"> Le roi de Hatsor, Jabin</label><br>
-
-      <label><input type="radio" name="q1" value="b"> Le roi de Jéricho</label><br>
-
-      <label><input type="radio" name="q1" value="c"> Le roi de Babylone</label>
+      <p>Découvrons comment Josué poursuit sa mission et réfléchissons au courage, à la responsabilité et à la valeur de la paix.</p>
 
     </div>
 
-    <div class="question">
+    <section>
 
-      <p><strong>2. Où les armées ennemies se rassemblent-elles ?</strong></p>
+      <h2>1. L'histoire biblique</h2>
 
-      <label><input type="radio" name="q2" value="a"> À Guilgal</label><br>
+      <p>Lorsque Jabin, roi de Hatsor, apprend les victoires d'Israël, il rassemble plusieurs rois du nord de Canaan. Leurs armées se réunissent près des eaux de Mérom pour combattre Josué et les Israélites.</p>
 
-      <label><input type="radio" name="q2" value="b"> Près des eaux de Mérom</label><br>
+      <p>Cette coalition est très importante. Le récit biblique décrit une grande armée avec de nombreux chevaux et chars. Humainement, l'adversaire semble redoutable.</p>
 
-      <label><input type="radio" name="q2" value="c"> À Jérusalem</label>
+      <p>Dieu encourage Josué et lui annonce qu'il remportera la victoire. Josué et ses soldats surprennent alors les armées ennemies près des eaux de Mérom.</p>
 
-    </div>
+      <p>Le récit raconte la défaite de cette coalition et la prise de Hatsor, une ville importante dirigée par le roi Jabin. La ville est détruite selon le récit biblique.</p>
 
-    <div class="question">
+      <p>Josué poursuit ensuite les campagnes dans les différentes régions de Canaan. Le chapitre présente un bilan de ces conquêtes et rappelle que Josué accomplit la mission qui lui avait été confiée.</p>
 
-      <p><strong>3. Quelle ville importante Josué prend-il ?</strong></p>
+      <p>À la fin du chapitre, le pays connaît un temps de repos après les combats.</p>
 
-      <label><input type="radio" name="q3" value="a"> Ninive</label><br>
+    </section>
 
-      <label><input type="radio" name="q3" value="b"> Babylone</label><br>
+    <section>
 
-      <label><input type="radio" name="q3" value="c"> Hatsor</label>
+      <h2>2. Ce que nous apprenons</h2>
 
-    </div>
+      <div class="lesson">
 
-    <div class="question">
+        <h3>Ne pas se laisser dominer par la peur</h3>
 
-      <p><strong>4. Quelle qualité est importante dans les moments difficiles ?</strong></p>
+        <p>La peur ne doit pas nous empêcher d'avancer avec courage.</p>
 
-      <label><input type="radio" name="q4" value="a"> Le courage</label><br>
+      </div>
 
-      <label><input type="radio" name="q4" value="b"> L'orgueil</label><br>
+      <div class="lesson">
 
-      <label><input type="radio" name="q4" value="c"> La méchanceté</label>
+        <h3>Chercher la sagesse et la force</h3>
 
-    </div>
+        <p>Nous pouvons chercher la sagesse et la force auprès de Dieu.</p>
 
-    <div class="question">
+      </div>
 
-      <p><strong>5. Que connaît le pays à la fin du chapitre ?</strong></p>
+      <div class="lesson">
 
-      <label><input type="radio" name="q5" value="a"> Une nouvelle coalition</label><br>
+        <h3>Assumer ses responsabilités</h3>
 
-      <label><input type="radio" name="q5" value="b"> Un temps de repos après les combats</label><br>
+        <p>Les grandes responsabilités demandent de la détermination.</p>
 
-      <label><input type="radio" name="q5" value="c"> Un départ vers l'Égypte</label>
+      </div>
 
-    </div>
+      <div class="lesson">
 
-    <button type="button" onclick="corrigerQuiz()">Vérifier mes réponses</button>
+        <h3>Comprendre le contexte biblique</h3>
 
-    <p id="resultat" class="resultat" aria-live="polite"></p>
+        <p>Les récits de guerre de la Bible doivent être lus dans leur contexte historique et spirituel.</p>
 
-  </section>
+      </div>
 
-  <section>
+      <div class="lesson">
 
-    <h2>5. Notre prière</h2>
+        <h3>Rechercher la paix</h3>
 
-    <div class="encadre">
+        <p>La paix est précieuse et mérite d'être recherchée.</p>
 
-      <p>Seigneur notre Dieu, donne-nous du courage lorsque nous traversons des épreuves. Aide-nous à rechercher la sagesse, à prendre de bonnes décisions et à construire la paix autour de nous. Apprends-nous à comprendre ta Parole avec un cœur humble. Amen.</p>
+      </div>
 
-    </div>
+    </section>
 
-  </section>
+    <section>
 
-  <section>
+      <h2>3. Une leçon pour chaque âge</h2>
 
-    <h2>6. À retenir</h2>
+      <div class="lesson">
 
-    <p>Josué 11 raconte la confrontation avec les rois du nord de Canaan et la suite des conquêtes. Ce passage nous invite à réfléchir au courage, à la persévérance, à la responsabilité et à la valeur de la paix.</p>
+        <h3>Pour les enfants</h3>
 
-  </section>
+        <p>Quand une situation semble difficile, nous pouvons demander à Dieu de nous aider à être courageux.</p>
 
-  <nav class="navigation" aria-label="Navigation">
+      </div>
 
-    <a href="personnages.html">Retour aux personnages</a>
+      <div class="lesson">
 
-    <a href="index.html">Retour à l'univers</a>
+        <h3>Pour les adolescents</h3>
 
-  </nav>
+        <p>Cette histoire nous invite à réfléchir à la pression du groupe, au courage et aux responsabilités que nous avons lorsque nous devons prendre une décision.</p>
 
-</main>
+      </div>
+
+      <div class="lesson">
+
+        <h3>Pour les adultes</h3>
+
+        <p>Ce passage nous rappelle l'importance de la persévérance et nous invite à étudier avec sérieux les récits difficiles de l'histoire biblique, sans glorifier la violence.</p>
+
+      </div>
+
+    </section>
+
+    <section>
+
+      <h2>4. Questions pour réfléchir</h2>
+
+      <p>Lis attentivement les questions et choisis la bonne réponse.</p>
+
+      <div class="question">
+
+        <p><strong>1. Quel roi rassemble les rois du nord ?</strong></p>
+
+        <label><input type="radio" name="q1" value="a"> Le roi de Hatsor, Jabin</label><br>
+
+        <label><input type="radio" name="q1" value="b"> Le roi de Jéricho</label><br>
+
+        <label><input type="radio" name="q1" value="c"> Le roi de Babylone</label>
+
+      </div>
+
+      <div class="question">
+
+        <p><strong>2. Où les armées ennemies se rassemblent-elles ?</strong></p>
+
+        <label><input type="radio" name="q2" value="a"> À Guilgal</label><br>
+
+        <label><input type="radio" name="q2" value="b"> Près des eaux de Mérom</label><br>
+
+        <label><input type="radio" name="q2" value="c"> À Jérusalem</label>
+
+      </div>
+
+      <div class="question">
+
+        <p><strong>3. Quelle ville importante Josué prend-il ?</strong></p>
+
+        <label><input type="radio" name="q3" value="a"> Ninive</label><br>
+
+        <label><input type="radio" name="q3" value="b"> Babylone</label><br>
+
+        <label><input type="radio" name="q3" value="c"> Hatsor</label>
+
+      </div>
+
+      <div class="question">
+
+        <p><strong>4. Quelle qualité est importante dans les moments difficiles ?</strong></p>
+
+        <label><input type="radio" name="q4" value="a"> Le courage</label><br>
+
+        <label><input type="radio" name="q4" value="b"> L'orgueil</label><br>
+
+        <label><input type="radio" name="q4" value="c"> La méchanceté</label>
+
+      </div>
+
+      <div class="question">
+
+        <p><strong>5. Que connaît le pays à la fin du chapitre ?</strong></p>
+
+        <label><input type="radio" name="q5" value="a"> Une nouvelle coalition</label><br>
+
+        <label><input type="radio" name="q5" value="b"> Un temps de repos après les combats</label><br>
+
+        <label><input type="radio" name="q5" value="c"> Un départ vers l'Égypte</label>
+
+      </div>
+
+      <button type="button" onclick="corrigerQuiz()">Vérifier mes réponses</button>
+
+      <button type="button" onclick="recommencerQuiz()">Recommencer</button>
+
+      <p id="resultat" class="resultat" aria-live="polite"></p>
+
+    </section>
+
+    <section>
+
+      <h2>5. Notre prière</h2>
+
+      <div class="lesson">
+
+        <p>Seigneur notre Dieu, donne-nous du courage lorsque nous traversons des épreuves. Aide-nous à rechercher la sagesse, à prendre de bonnes décisions et à construire la paix autour de nous. Apprends-nous à comprendre ta Parole avec un cœur humble. Amen.</p>
+
+      </div>
+
+    </section>
+
+    <section>
+
+      <h2>6. À retenir</h2>
+
+      <p>Josué 11 raconte la confrontation avec les rois du nord de Canaan et la suite des conquêtes. Ce passage nous invite à réfléchir au courage, à la persévérance, à la responsabilité et à la valeur de la paix.</p>
+
+    </section>
+
+    <nav class="navigation" aria-label="Navigation">
+
+      <h2>Continuer à découvrir</h2>
+
+      <a href="personnages.html">Retour aux personnages</a>
+
+      <a href="univers.html">Retour à l'univers</a>
+
+    </nav>
+
+  </main>
+
+  <footer>
+
+    <p>✨ La Parole Vivante – Grandir dans la foi et découvrir la Bible ✨</p>
+
+  </footer>
+
+</div>
 
 <script>
 
-function corrigerQuiz() {
+  function corrigerQuiz() {
 
-  const reponses = {
+    const reponses = {
 
-    q1: "a",
+      q1: "a",
 
-    q2: "b",
+      q2: "b",
 
-    q3: "c",
+      q3: "c",
 
-    q4: "a",
+      q4: "a",
 
-    q5: "b"
+      q5: "b"
 
-  };
+    };
 
-  let score = 0;
+    let score = 0;
 
-  const total = Object.keys(reponses).length;
+    const total = Object.keys(reponses).length;
 
-  for (const question in reponses) {
+    for (const question in reponses) {
 
-    const choix = document.querySelector(
+      const choix = document.querySelector(
 
-      'input[name="' + question + '"]:checked'
+        'input[name="' + question + '"]:checked'
 
-    );
+      );
 
-    if (choix && choix.value === reponses[question]) {
+      if (choix && choix.value === reponses[question]) {
 
-      score++;
+        score++;
+
+      }
 
     }
 
+    document.getElementById("resultat").textContent =
+
+      "Tu as obtenu " + score + " bonne(s) réponse(s) sur " + total + ".";
+
   }
 
-  document.getElementById("resultat").textContent =
+  function recommencerQuiz() {
 
-    "Tu as obtenu " + score + " bonne(s) réponse(s) sur " + total + ".";
+    document.querySelectorAll('input[type="radio"]').forEach(function(input) {
 
-}
+      input.checked = false;
+
+    });
+
+    document.getElementById("resultat").textContent = "";
+
+  }
 
 </script>
 
