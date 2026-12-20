@@ -14,247 +14,255 @@
 
 * {
 
-    box-sizing: border-box;
+  box-sizing: border-box;
 
 }
 
 body {
 
-    margin: 0;
+  margin: 0;
 
-    padding: 20px;
+  padding: 25px 15px 40px;
 
-    font-family: Georgia, serif;
+  font-family: Georgia, serif;
 
-    background: linear-gradient(180deg, #fffdf6, #f7ebc9);
+  color: #493719;
 
-    color: #493719;
+  text-align: center;
 
-    text-align: center;
+  background: linear-gradient(180deg, #fffdf6, #f7ebc9);
+
+  line-height: 1.7;
 
 }
 
 header {
 
-    max-width: 850px;
+  max-width: 850px;
 
-    margin: 20px auto 65px;
+  margin: 20px auto 65px;
 
 }
 
 h1 {
 
-    color: #c18b24;
+  color: #bd872c;
 
-    font-size: 2.5em;
+  font-size: clamp(2.2rem, 7vw, 3.5rem);
 
-    margin-bottom: 25px;
+  line-height: 1.2;
 
-}
-
-.portrait {
-
-    width: 260px;
-
-    height: 260px;
-
-    max-width: 75vw;
-
-    object-fit: cover;
-
-    border-radius: 50%;
-
-    border: 9px solid #e3ad43;
-
-    margin: 35px auto;
-
-    display: block;
+  margin-bottom: 25px;
 
 }
 
 .subtitle {
 
-    font-size: 1.3em;
+  font-size: clamp(1.15rem, 4vw, 1.6rem);
 
-    line-height: 1.7;
-
-    margin: 20px auto;
+  margin-bottom: 20px;
 
 }
 
 .reference {
 
-    color: #a77b27;
+  font-size: clamp(1.1rem, 4vw, 1.5rem);
 
-    font-style: italic;
+  font-weight: bold;
 
-    font-size: 1.15em;
+}
+
+.portrait {
+
+  display: block;
+
+  width: 260px;
+
+  height: 260px;
+
+  max-width: 75vw;
+
+  object-fit: cover;
+
+  border-radius: 50%;
+
+  border: 9px solid #dfb34f;
+
+  margin: 35px auto;
 
 }
 
 main {
 
-    max-width: 850px;
+  max-width: 850px;
 
-    margin: auto;
+  margin: auto;
 
 }
 
 section {
 
-    background: #fffdfb;
+  background: #fffdfb;
 
-    border: 2px solid #e3ad43;
+  border: 2px solid #e3ad43;
 
-    border-radius: 35px;
+  border-radius: 35px;
 
-    padding: 35px;
+  padding: 35px;
 
-    margin: 35px 0;
+  margin: 35px 0;
+
+  text-align: left;
 
 }
 
 h2 {
 
-    color: #c18b24;
+  color: #bd872c;
 
-    text-align: center;
+  text-align: center;
 
-    margin-bottom: 25px;
+  font-size: clamp(1.7rem, 5vw, 2.3rem);
+
+  margin: 5px 0 25px;
+
+  line-height: 1.35;
 
 }
 
-.introduction {
+h3 {
 
-    font-size: 1.1em;
+  color: #9f7127;
 
-    line-height: 1.8;
+  font-size: 1.45rem;
 
-    text-align: left;
+  margin-top: 25px;
+
+}
+
+p, li {
+
+  font-size: clamp(1.1rem, 3.8vw, 1.4rem);
+
+}
+
+.story-part {
+
+  background: #fffaf0;
+
+  border: 1.5px solid #efd69e;
+
+  border-radius: 22px;
+
+  padding: 22px;
+
+  margin: 25px 0;
+
+}
+
+.story-part h3 {
+
+  margin-top: 0;
 
 }
 
 .story-link {
 
-    display: block;
+  display: block;
 
-    background: #fffaf0;
+  color: #9b7029;
 
-    border: 2px solid #e3ad43;
+  font-size: clamp(1.1rem, 3.8vw, 1.4rem);
 
-    border-radius: 22px;
+  font-weight: bold;
 
-    padding: 22px 18px;
+  text-decoration: none;
 
-    margin: 18px 0;
-
-    text-decoration: none;
-
-    color: #493719;
-
-    transition: background 0.2s;
+  padding: 12px 0;
 
 }
 
 .story-link:hover {
 
-    background: #f7ebc9;
+  color: #bd872c;
+
+  text-decoration: underline;
 
 }
 
-.story-title {
+.bible {
 
-    display: block;
+  font-weight: bold;
 
-    color: #a77b27;
-
-    font-size: 1.2em;
-
-    line-height: 1.5;
-
-    margin-bottom: 8px;
+  color: #9b7029;
 
 }
-
-.story-reference {
-
-    display: block;
-
-    font-size: 1em;
-
-    color: #493719;
-
-}
-
-/* BOUTONS IDENTIQUES À ADAM ET ÈVE */
 
 .navigation {
 
-    display: flex;
+  display: flex;
 
-    flex-wrap: wrap;
+  flex-wrap: wrap;
 
-    justify-content: center;
+  justify-content: center;
 
-    gap: 18px;
+  gap: 18px;
 
-    margin: 45px auto 20px;
+  margin: 45px auto 20px;
 
-    text-align: center;
+  text-align: center;
 
 }
 
 .nav-button {
 
-    display: inline-block;
+  display: inline-block;
 
-    background: #bd872c;
+  background: #bd872c;
 
-    color: white;
+  color: white;
 
-    text-decoration: none;
+  text-decoration: none;
 
-    padding: 15px 24px;
+  padding: 15px 24px;
 
-    border-radius: 30px;
+  border-radius: 30px;
 
-    font-size: 1.1rem;
+  font-size: 1.1rem;
 
-    border: 2px solid #e3b957;
+  border: 2px solid #e3b957;
 
 }
 
 .nav-button:hover {
 
-    background: #95651c;
+  background: #95651c;
 
 }
 
-@media (max-width: 600px) {
+@media (max-width: 500px) {
 
-    body {
+  body {
 
-        padding: 12px;
+    padding: 15px 12px 30px;
 
-    }
+  }
 
-    h1 {
+  section {
 
-        font-size: 2em;
+    padding: 22px 18px;
 
-    }
+    border-radius: 28px;
 
-    section {
+  }
 
-        padding: 22px 16px;
+  .portrait {
 
-    }
+    width: 230px;
 
-    .story-title {
+    height: 230px;
 
-        font-size: 1.08em;
-
-    }
+  }
 
 }
 
@@ -266,31 +274,31 @@ h2 {
 
 <header>
 
-    <h1>⚔️ Josué ⚔️</h1>
+  <h1>⚔️ Josué ⚔️</h1>
 
-    <img
+  <img
 
-        src="21A319F1-B28C-4CE9-84CD-497C15D958F3.jpg"
+    class="portrait"
 
-        alt="Portrait de Josué"
+    src="21A319F1-B28C-4CE9-84CD-497C15D958F3.jpg"
 
-        class="portrait"
+    alt="Portrait de Josué"
 
-    >
+    loading="lazy"
 
-    <p class="subtitle">
+  >
 
-        Le successeur de Moïse qui conduisit le peuple d'Israël
+  <p class="subtitle">
 
-        vers la Terre promise.
+    Découvrons l'histoire de Josué, le serviteur de Dieu qui succéda à Moïse et conduisit le peuple d'Israël vers la Terre promise.
 
-    </p>
+  </p>
 
-    <p class="reference">
+  <p class="reference">
 
-        Livre de Josué
+    📖 Livre de Josué
 
-    </p>
+  </p>
 
 </header>
 
@@ -298,151 +306,319 @@ h2 {
 
 <section>
 
-    <h2>🌿 Découvrons son histoire</h2>
+  <h2>📖 L'histoire de Josué</h2>
 
-    <p class="introduction">
+  <div class="story-part">
 
-        Josué était un homme courageux et fidèle à Dieu.
+    <h3>Un successeur choisi par Dieu</h3>
 
-        Après la mort de Moïse, Dieu lui confia une grande mission :
+    <p>
 
-        conduire le peuple d'Israël vers la Terre promise.
+      Josué fut choisi pour succéder à Moïse et conduire
 
-        <br><br>
+      le peuple d'Israël. Dieu lui demanda d'être fort,
 
-        Avec foi et obéissance, Josué guida le peuple à travers
-
-        de nombreuses épreuves et victoires.
-
-        <br><br>
-
-        Découvrons ensemble les événements importants de sa vie
-
-        et de la conquête de Canaan.
+      courageux et fidèle à sa Parole.
 
     </p>
+
+    <p class="bible">À lire : Josué 1</p>
+
+  </div>
+
+  <div class="story-part">
+
+    <h3>Les aventures de Josué</h3>
+
+    <p>
+
+      Découvre les différentes étapes de son histoire
+
+      et les événements qui ont marqué l'entrée du peuple
+
+      d'Israël dans la Terre promise.
+
+    </p>
+
+    <p class="bible">Choisis une histoire pour la découvrir :</p>
+
+  </div>
+
+  <div class="story-part">
+
+    <h3>1. La mort de Moïse et la succession de Josué</h3>
+
+    <a class="story-link" href="mort-moise-josue.html">
+
+      📖 Découvrir cette histoire →
+
+    </a>
+
+  </div>
+
+  <div class="story-part">
+
+    <h3>2. La traversée du Jourdain</h3>
+
+    <a class="story-link" href="josue-traversee-jourdain.html">
+
+      📖 Découvrir cette histoire →
+
+    </a>
+
+  </div>
+
+  <div class="story-part">
+
+    <h3>3. La chute des murailles de Jéricho</h3>
+
+    <a class="story-link" href="chute-murailles-jericho.html">
+
+      📖 Découvrir cette histoire →
+
+    </a>
+
+  </div>
+
+  <div class="story-part">
+
+    <h3>4. Le péché d'Acan</h3>
+
+    <a class="story-link" href="acan.html">
+
+      📖 Découvrir cette histoire →
+
+    </a>
+
+  </div>
+
+  <div class="story-part">
+
+    <h3>5. La victoire sur la ville d'Aï</h3>
+
+    <a class="story-link" href="victoire-ai.html">
+
+      📖 Découvrir cette histoire →
+
+    </a>
+
+  </div>
+
+  <div class="story-part">
+
+    <h3>6. L'autel du mont Ébal</h3>
+
+    <a class="story-link" href="autel-mont-ebal.html">
+
+      📖 Découvrir cette histoire →
+
+    </a>
+
+  </div>
+
+  <div class="story-part">
+
+    <h3>7. La ruse des Gabaonites</h3>
+
+    <a class="story-link" href="ruse-gabaonites.html">
+
+      📖 Découvrir cette histoire →
+
+    </a>
+
+  </div>
+
+  <div class="story-part">
+
+    <h3>8. Le soleil arrêté</h3>
+
+    <a class="story-link" href="soleil-arrete-josue.html">
+
+      📖 Découvrir cette histoire →
+
+    </a>
+
+  </div>
+
+  <div class="story-part">
+
+    <h3>9. La conquête du sud de Canaan</h3>
+
+    <a class="story-link" href="conquete-sud-canaan.html">
+
+      📖 Découvrir cette histoire →
+
+    </a>
+
+  </div>
+
+  <div class="story-part">
+
+    <h3>10. La conquête du nord de Canaan</h3>
+
+    <a class="story-link" href="conquete-nord-canaan.html">
+
+      📖 Découvrir cette histoire →
+
+    </a>
+
+  </div>
+
+  <div class="story-part">
+
+    <h3>11. Les rois vaincus par Israël</h3>
+
+    <a class="story-link" href="rois-vaincus-israel.html">
+
+      📖 Découvrir cette histoire →
+
+    </a>
+
+  </div>
+
+  <div class="story-part">
+
+    <h3>12. Le partage des territoires de Canaan</h3>
+
+    <a class="story-link" href="partage-territoires-canaan.html">
+
+      📖 Découvrir cette histoire →
+
+    </a>
+
+  </div>
+
+  <div class="story-part">
+
+    <h3>13. Le territoire de Juda</h3>
+
+    <a class="story-link" href="territoire-juda.html">
+
+      📖 Découvrir cette histoire →
+
+    </a>
+
+  </div>
 
 </section>
 
 <section>
 
-    <h2>📖 Les histoires de Josué</h2>
+  <h2>💛 Ce que nous retenons</h2>
 
-    <a class="story-link" href="mort-moise-josue.html">
+  <p>
 
-        <span class="story-title">La mort de Moïse et la succession de Josué</span>
+    Josué nous montre l'importance de faire confiance à Dieu,
 
-        <span class="story-reference">Deutéronome 34 et Josué 1</span>
+    même lorsque le chemin semble difficile.
 
-    </a>
+  </p>
 
-    <a class="story-link" href="josue-traversee-jourdain.html">
+  <p>
 
-        <span class="story-title">La traversée du Jourdain</span>
+    Dieu l'a encouragé à être fort et courageux.
 
-        <span class="story-reference">Josué 3 et 4</span>
+    Son histoire nous rappelle que nous pouvons avancer
 
-    </a>
+    avec foi et rester fidèles à la Parole de Dieu.
 
-    <a class="story-link" href="chute-murailles-jericho.html">
+  </p>
 
-        <span class="story-title">La chute des murailles de Jéricho</span>
+</section>
 
-        <span class="story-reference">Josué 6</span>
+<section>
 
-    </a>
+  <h2>🌱 Les leçons à retenir</h2>
 
-    <a class="story-link" href="acan.html">
+  <ul>
 
-        <span class="story-title">Le péché d'Acan</span>
+    <li>Faire confiance à Dieu dans les moments difficiles.</li>
 
-        <span class="story-reference">Josué 7</span>
+    <li>Être courageux et ne pas abandonner.</li>
 
-    </a>
+    <li>Écouter et respecter la Parole de Dieu.</li>
 
-    <a class="story-link" href="victoire-ai.html">
+    <li>Rester fidèle à Dieu dans nos choix.</li>
 
-        <span class="story-title">La victoire sur la ville d'Aï</span>
+    <li>Ne pas oublier les promesses de Dieu.</li>
 
-        <span class="story-reference">Josué 8</span>
+  </ul>
 
-    </a>
+</section>
 
-    <a class="story-link" href="autel-mont-ebal.html">
+<section>
 
-        <span class="story-title">L'autel du mont Ébal</span>
+  <h2>💭 Les questions à se poser</h2>
 
-        <span class="story-reference">Josué 8:30-35</span>
+  <div class="story-part">
 
-    </a>
+    Pourquoi Josué devait-il être courageux ?
 
-    <a class="story-link" href="ruse-gabaonites.html">
+  </div>
 
-        <span class="story-title">La ruse des Gabaonites</span>
+  <div class="story-part">
 
-        <span class="story-reference">Josué 9</span>
+    Est-ce que je fais confiance à Dieu lorsque j'ai peur ?
 
-    </a>
+  </div>
 
-    <a class="story-link" href="soleil-arrete-josue.html">
+  <div class="story-part">
 
-        <span class="story-title">Le soleil arrêté</span>
+    Est-ce que je sais écouter les conseils de Dieu ?
 
-        <span class="story-reference">Josué 10:1-15</span>
+  </div>
 
-    </a>
+  <div class="story-part">
 
-    <a class="story-link" href="conquete-sud-canaan.html">
+    Comment puis-je montrer mon courage dans ma vie quotidienne ?
 
-        <span class="story-title">La conquête du sud de Canaan</span>
+  </div>
 
-        <span class="story-reference">Josué 10</span>
+</section>
 
-    </a>
+<section>
 
-    <a class="story-link" href="conquete-nord-canaan.html">
+  <h2>🙏 La prière</h2>
 
-        <span class="story-title">La conquête du nord de Canaan</span>
+  <p style="text-align:center; font-style:italic;">
 
-        <span class="story-reference">Josué 11</span>
+    Seigneur, merci pour l'histoire de Josué.
 
-    </a>
+    Apprends-nous à te faire confiance et à rester fidèles
 
-    <a class="story-link" href="rois-vaincus-israel.html">
+    à ta Parole.
 
-        <span class="story-title">Les rois vaincus par Israël</span>
+    Donne-nous du courage lorsque nous rencontrons
 
-        <span class="story-reference">Josué 12</span>
+    des difficultés.
 
-    </a>
+    Aide-nous à avancer avec foi, à écouter tes conseils
 
-    <a class="story-link" href="partage-territoires-canaan.html">
+    et à ne jamais oublier tes promesses.
 
-        <span class="story-title">Le partage des territoires de Canaan</span>
+    Amen.
 
-        <span class="story-reference">Josué 13 à 21</span>
+  </p>
 
-    </a>
+</section>
 
-    <a class="story-link" href="territoire-juda.html">
+<section class="navigation">
 
-        <span class="story-title">Le territoire de Juda</span>
+  <a class="nav-button" href="personnages.html">
 
-        <span class="story-reference">Josué 15</span>
+    ← Retour aux personnages
 
-    </a>
+  </a>
+
+  <a class="nav-button" href="univers.html">
+
+    ← Retour à l'univers
+
+  </a>
 
 </section>
 
 </main>
-
-<section class="navigation">
-
-    <a class="nav-button" href="personnages.html">← Retour aux personnages</a>
-
-    <a class="nav-button" href="univers.html">← Retour à l'univers</a>
-
-</section>
 
 </body>
 
