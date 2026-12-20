@@ -186,49 +186,47 @@ h2 {
 
 }
 
+/* BOUTONS IDENTIQUES À ADAM ET ÈVE */
+
 .navigation {
 
-    max-width: 850px;
+    display: flex;
 
-    margin: 35px auto 15px;
+    flex-wrap: wrap;
 
-    padding: 15px;
+    justify-content: center;
+
+    gap: 18px;
+
+    margin: 45px auto 20px;
 
     text-align: center;
 
 }
 
-.navigation a {
+.nav-button {
 
     display: inline-block;
 
-    background: linear-gradient(135deg, #ffe6a1, #d9ad52);
+    background: #bd872c;
 
-    color: #493719;
-
-    border: 0;
-
-    border-radius: 14px;
-
-    padding: 14px 20px;
-
-    margin: 8px;
-
-    font-size: 17px;
-
-    font-weight: bold;
+    color: white;
 
     text-decoration: none;
 
-    cursor: pointer;
+    padding: 15px 24px;
 
-    font-family: Georgia, serif;
+    border-radius: 30px;
+
+    font-size: 1.1rem;
+
+    border: 2px solid #e3b957;
 
 }
 
-.navigation a:hover {
+.nav-button:hover {
 
-    filter: brightness(1.04);
+    background: #95651c;
 
 }
 
@@ -438,13 +436,13 @@ h2 {
 
 </main>
 
-<nav class="navigation">
+<section class="navigation">
 
-    <a href="personnages.html">← Retour aux personnages</a>
+    <a class="nav-button" href="personnages.html">← Retour aux personnages</a>
 
-    <a href="univers.html">← Retour à l'univers</a>
+    <a class="nav-button" href="univers.html">← Retour à l'univers</a>
 
-</nav>
+</section>
 
 </body>
 
