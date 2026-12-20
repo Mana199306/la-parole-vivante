@@ -8,6 +8,8 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<meta name="description" content="Découvre les personnages de la Bible, leurs portraits, leurs histoires et les leçons de leur vie.">
+
 <title>Les personnages de la Bible - La Parole Vivante</title>
 
 <style>
@@ -15,6 +17,12 @@
 * {
 
   box-sizing: border-box;
+
+}
+
+html {
+
+  scroll-behavior: smooth;
 
 }
 
@@ -142,7 +150,9 @@ p {
 
 .histoire-lien:focus-visible,
 
-.retour:focus-visible {
+.retour:focus-visible,
+
+.fiche-lien:focus-visible {
 
   outline: 3px solid #ffe6a1;
 
@@ -212,9 +222,9 @@ p {
 
 }
 
-/* Encadrés des histoires */
+/* Espaces des personnages avec histoires */
 
-.histoires-personnage {
+.personnage-espace {
 
   max-width: 750px;
 
@@ -230,13 +240,79 @@ p {
 
   background: #ffffff12;
 
+}
+
+.personnage-espace .portrait {
+
+  width: 170px;
+
+  height: 170px;
+
+}
+
+.personnage-espace h2 {
+
+  font-size: clamp(1.4rem, 4vw, 1.6rem);
+
+  margin: 8px 0 12px;
+
+}
+
+.fiche-lien {
+
+  display: inline-block;
+
+  margin: 12px auto 20px;
+
+  padding: 12px 22px;
+
+  border: 1px solid #d9bd7a;
+
+  border-radius: 25px;
+
+  color: #071a38;
+
+  background: #ffe6a1;
+
+  font-weight: bold;
+
+  text-decoration: none;
+
+  transition: background 0.3s ease;
+
+}
+
+.fiche-lien:hover {
+
+  background: #f2d17f;
+
+}
+
+.histoires-personnage {
+
+  max-width: 750px;
+
+  width: 100%;
+
+  margin: 20px auto 0;
+
+  padding: 20px 15px;
+
+  border: 1px solid #d9bd7a;
+
+  border-radius: 18px;
+
+  background: #071a3844;
+
   text-align: center;
 
 }
 
-.histoires-personnage h2 {
+.histoires-personnage h3 {
 
-  font-size: 1.65rem;
+  color: #ffe6a1;
+
+  font-size: 1.35rem;
 
   margin-top: 5px;
 
@@ -374,7 +450,9 @@ p {
 
   }
 
-  .portrait {
+  .portrait,
+
+  .personnage-espace .portrait {
 
     width: 155px;
 
@@ -382,9 +460,15 @@ p {
 
   }
 
-  .histoires-personnage {
+  .personnage-espace {
 
     padding: 20px 14px;
+
+  }
+
+  .histoires-personnage {
+
+    padding: 20px 12px;
 
   }
 
@@ -604,23 +688,53 @@ Exode, chapitres 1 à 20
 
 </a>
 
-<!-- HISTOIRES DE JOSUÉ -->
+<!-- JOSUÉ ET SES HISTOIRES -->
 
-<section class="histoires-personnage" id="histoires-josue">
+<section class="personnage-espace" id="josue">
 
 <div class="symbole">⚔️</div>
 
-<h2>Josué et la conquête de Canaan</h2>
+<img class="portrait"
+
+src="21A319F1-B28C-4CE9-84CD-497C15D958F3.jpg"
+
+alt="Portrait de Josué"
+
+loading="lazy">
+
+<h2>Josué</h2>
+
+<p>
+
+Après Moïse, Josué conduisit le peuple d'Israël
+
+vers la Terre promise. Il affronta de nombreux défis
+
+et accompagna le peuple dans la conquête de Canaan.
+
+</p>
+
+<p class="reference">
+
+Livre de Josué
+
+</p>
+
+<a class="fiche-lien" href="josue.html">
+
+Découvrir le personnage de Josué
+
+</a>
+
+<div class="histoires-personnage" id="histoires-josue">
+
+<h3>✨ Les histoires de Josué ✨</h3>
 
 <p class="description-histoires">
 
-Après Moïse, Josué conduit le peuple d'Israël
+Découvrons les événements marquants de sa vie
 
-vers la Terre promise.
-
-Découvrons ses aventures et les événements
-
-qui ont marqué cette période.
+et de sa mission.
 
 </p>
 
@@ -732,23 +846,57 @@ Le territoire de Juda
 
 </div>
 
+</div>
+
 </section>
 
-<!-- CALEB -->
+<!-- CALEB ET SON HISTOIRE -->
 
-<section class="histoires-personnage" id="histoires-caleb">
+<section class="personnage-espace" id="caleb">
 
 <div class="symbole">🏔️</div>
 
-<h2>Caleb, un homme de foi</h2>
+<img class="portrait"
+
+src="840B3A3F-FD1C-4BF4-A428-A4A4AD370899.jpg"
+
+alt="Portrait de Caleb"
+
+loading="lazy">
+
+<h2>Caleb</h2>
 
 <p>
 
-Caleb resta fidèle à Dieu et reçut l'héritage
+Caleb resta fidèle à Dieu pendant de longues années.
 
-qui lui avait été promis.
+Même à quatre-vingt-cinq ans, il conserva son courage
 
-Découvrons son histoire.
+et reçut l'héritage qui lui avait été promis.
+
+</p>
+
+<p class="reference">
+
+Nombres 13 et 14 ; Josué 14
+
+</p>
+
+<a class="fiche-lien" href="caleb.html">
+
+Découvrir le personnage de Caleb
+
+</a>
+
+<div class="histoires-personnage" id="histoires-caleb">
+
+<h3>✨ L'histoire de Caleb ✨</h3>
+
+<p>
+
+Découvrons comment Caleb reçut Hébron
+
+en héritage après une longue attente.
 
 </p>
 
@@ -761,6 +909,8 @@ L'héritage de Caleb à Hébron
 <span>Josué 14:6-15</span>
 
 </a>
+
+</div>
 
 </div>
 
