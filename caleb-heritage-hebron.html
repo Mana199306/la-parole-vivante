@@ -16,59 +16,149 @@
 
     * { box-sizing: border-box; }
 
+    html {
+
+      scroll-behavior: smooth;
+
+    }
+
     body {
 
       margin: 0;
 
-      font-family: Arial, sans-serif;
+      padding: 25px 15px 40px;
 
-      background: #f5f1e8;
+      font-family: Georgia, serif;
 
-      color: #302b24;
+      background: linear-gradient(180deg, #fffdf6, #f7ebc9);
+
+      color: #493719;
 
       line-height: 1.7;
 
     }
 
-    header {
+    .skip-link {
 
-      background: linear-gradient(135deg, #73502e, #c49a55);
+      position: absolute;
 
-      color: white;
+      left: -9999px;
 
-      text-align: center;
+      top: 10px;
 
-      padding: 35px 18px;
+      background: #fff;
+
+      color: #493719;
+
+      padding: 10px;
+
+      z-index: 10;
 
     }
 
-    header h1 { margin: 0 0 10px; }
+    .skip-link:focus {
 
-    main {
+      left: 10px;
 
-      max-width: 900px;
+    }
+
+    .container {
+
+      max-width: 850px;
 
       margin: auto;
 
-      padding: 20px;
+    }
+
+    header {
+
+      text-align: center;
+
+      padding: 15px 10px;
 
     }
 
-    section {
+    header .brand {
 
-      background: white;
+      color: #bd872c;
 
-      padding: 22px;
+      font-weight: bold;
 
-      margin: 20px 0;
-
-      border-radius: 14px;
-
-      box-shadow: 0 3px 12px #00000010;
+      letter-spacing: 2px;
 
     }
 
-    h2 { color: #79542d; }
+    header h1 {
+
+      color: #bd872c;
+
+      margin: 12px 0;
+
+      font-size: 2em;
+
+    }
+
+    header p {
+
+      font-style: italic;
+
+      color: #795b32;
+
+    }
+
+    .hero {
+
+      text-align: center;
+
+      padding: 30px 15px;
+
+      margin: 25px auto;
+
+      border: 9px solid #e3ad43;
+
+      border-radius: 28px;
+
+      background: linear-gradient(145deg, #fff8e9, #f4dfad);
+
+    }
+
+    .hero .symbol {
+
+      font-size: 3em;
+
+      margin-bottom: 10px;
+
+    }
+
+    main section {
+
+      background: #fffdfb;
+
+      border: 2px solid #e3ad43;
+
+      border-radius: 30px;
+
+      padding: 25px;
+
+      margin: 30px 0;
+
+      box-shadow: 0 3px 12px #8b67201a;
+
+    }
+
+    h2 {
+
+      color: #bd872c;
+
+      margin-top: 0;
+
+    }
+
+    h3 {
+
+      color: #94651b;
+
+    }
 
     .reference {
 
@@ -76,71 +166,141 @@
 
       font-weight: bold;
 
-      color: #79542d;
+      color: #bd872c;
+
+    }
+
+    .lesson {
+
+      background: #fff8e9;
+
+      border: 1px solid #e3ad43;
+
+      border-radius: 18px;
+
+      padding: 18px;
+
+      margin: 18px 0;
 
     }
 
     .question {
 
-      border-top: 1px solid #e6dfd3;
+      background: #fff6e3;
 
-      padding: 14px 0;
+      border: 1px solid #e3ad43;
 
-    }
+      border-radius: 18px;
 
-    button, .nav a {
+      padding: 18px;
 
-      display: inline-block;
-
-      background: #79542d;
-
-      color: white;
-
-      border: none;
-
-      border-radius: 9px;
-
-      padding: 12px 17px;
-
-      margin: 5px;
-
-      text-decoration: none;
-
-      font-size: 16px;
-
-      cursor: pointer;
+      margin: 18px 0;
 
     }
-
-    button:hover, .nav a:hover { background: #52391f; }
 
     .answer {
 
       display: block;
 
-      margin: 7px 0;
+      background: #fffdfb;
 
-      padding: 10px;
+      border: 1px solid #e3ad43;
 
-      border: 1px solid #ddd3c4;
+      border-radius: 12px;
 
-      border-radius: 8px;
+      padding: 12px;
 
-      background: #faf8f4;
+      margin: 9px 0;
 
       cursor: pointer;
 
     }
 
-    .answer input { margin-right: 8px; }
+    .answer input {
 
-    #resultat { font-weight: bold; margin-top: 15px; }
+      margin-right: 8px;
+
+    }
+
+    button,
+
+    .nav a {
+
+      display: inline-block;
+
+      background: #bd872c;
+
+      color: white;
+
+      border: none;
+
+      border-radius: 25px;
+
+      padding: 12px 20px;
+
+      margin: 7px;
+
+      text-decoration: none;
+
+      font-family: Georgia, serif;
+
+      font-size: 16px;
+
+      cursor: pointer;
+
+      transition: background 0.2s ease;
+
+    }
+
+    button:hover,
+
+    .nav a:hover {
+
+      background: #94651b;
+
+    }
+
+    button:focus-visible,
+
+    a:focus-visible,
+
+    input:focus-visible {
+
+      outline: 3px solid #493719;
+
+      outline-offset: 4px;
+
+    }
+
+    #resultat {
+
+      font-weight: bold;
+
+      margin-top: 15px;
+
+      color: #795719;
+
+    }
 
     .nav {
 
       text-align: center;
 
-      padding: 15px 0 30px;
+      background: #fff8e9;
+
+      border: 2px solid #e3ad43;
+
+      border-radius: 25px;
+
+      padding: 22px 15px;
+
+      margin: 30px 0;
+
+    }
+
+    .nav h2 {
+
+      margin-top: 0;
 
     }
 
@@ -150,17 +310,55 @@
 
       padding: 20px;
 
-      background: #eee5d7;
-
-      color: #554633;
+      color: #795b32;
 
     }
 
-    a:focus, button:focus, input:focus {
+    @media (max-width: 600px) {
 
-      outline: 3px solid #d39b36;
+      body {
 
-      outline-offset: 3px;
+        padding: 15px 10px 30px;
+
+      }
+
+      main section {
+
+        padding: 20px;
+
+      }
+
+      header h1 {
+
+        font-size: 1.7em;
+
+      }
+
+      .nav a {
+
+        display: block;
+
+        margin: 10px auto;
+
+        max-width: 280px;
+
+      }
+
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      html {
+
+        scroll-behavior: auto;
+
+      }
+
+      *, *::before, *::after {
+
+        transition: none !important;
+
+      }
 
     }
 
@@ -170,341 +368,389 @@
 
 <body>
 
-<header>
+<a class="skip-link" href="#contenu">Aller au contenu principal</a>
 
-  <h1>Caleb reçoit Hébron en héritage</h1>
+<div class="container">
 
-  <p>Une foi qui reste forte avec le temps</p>
+  <header>
 
-</header>
+    <p class="brand">✨ LA PAROLE VIVANTE ✨</p>
 
-<main>
+    <h1>Caleb reçoit Hébron en héritage</h1>
 
-  <section>
+    <p>Une foi qui reste forte avec le temps</p>
 
-    <p class="reference">Référence biblique : Josué 14:1-15</p>
+  </header>
 
-    <h2>1. Le partage du pays</h2>
+  <div class="hero">
 
-    <p>
+    <div class="symbol" aria-hidden="true">🏔️ ✨</div>
 
-      Après les grandes victoires d'Israël, le peuple devait recevoir
+    <h2>Une promesse accomplie</h2>
 
-      les territoires que Dieu avait promis à ses ancêtres.
+    <p>Découvrons comment Caleb a gardé confiance en Dieu pendant quarante-cinq ans.</p>
 
-      Josué, le grand prêtre Éléazar et les responsables des tribus
-
-      participèrent au partage du pays.
-
-    </p>
-
-    <p>
-
-      Chaque tribu devait recevoir sa part, selon les instructions
-
-      données par Dieu à Moïse.
-
-    </p>
-
-  </section>
-
-  <section>
-
-    <h2>2. Caleb se souvient de la promesse</h2>
-
-    <p>
-
-      Caleb, fils de Jephunné, appartenait à la tribu de Juda.
-
-      Il se présenta devant Josué pour lui rappeler ce qui s'était
-
-      passé quarante-cinq ans auparavant.
-
-    </p>
-
-    <p>
-
-      À l'époque, Moïse avait envoyé douze hommes explorer le pays
-
-      de Canaan. Caleb et Josué avaient fait confiance à Dieu,
-
-      tandis que beaucoup d'autres avaient eu peur.
-
-    </p>
-
-    <p>
-
-      Caleb était resté fidèle à Dieu de tout son cœur.
-
-      Moïse lui avait alors promis un territoire en récompense
-
-      de sa fidélité.
-
-    </p>
-
-  </section>
-
-  <section>
-
-    <h2>3. Une foi toujours aussi forte</h2>
-
-    <p>
-
-      Caleb avait maintenant quatre-vingt-cinq ans.
-
-      Pourtant, il disait être aussi fort et prêt à avancer
-
-      qu'au temps de son exploration du pays.
-
-    </p>
-
-    <p>
-
-      Il demanda à Josué de lui donner la région montagneuse
-
-      d'Hébron, où vivaient encore les descendants d'Anak.
-
-    </p>
-
-    <p>
-
-      Caleb savait que cette mission serait difficile,
-
-      mais il avait confiance en Dieu.
-
-    </p>
-
-  </section>
-
-  <section>
-
-    <h2>4. Caleb reçoit Hébron</h2>
-
-    <p>
-
-      Josué bénit Caleb et lui donna Hébron comme héritage.
-
-      Caleb avait attendu longtemps, mais il n'avait pas abandonné
-
-      sa confiance en la promesse de Dieu.
-
-    </p>
-
-    <p>
-
-      Le récit précise que le pays connut alors le repos,
-
-      après les combats décrits dans ce passage.
-
-    </p>
-
-  </section>
-
-  <section>
-
-    <h2>5. Ce que nous apprenons</h2>
-
-    <ul>
-
-      <li>La fidélité à Dieu ne dépend pas de notre âge.</li>
-
-      <li>Nous pouvons garder confiance même lorsque l'attente est longue.</li>
-
-      <li>Le courage consiste aussi à avancer malgré les difficultés.</li>
-
-      <li>Une promesse mérite d'être accueillie avec patience et confiance.</li>
-
-      <li>Nous devons nous souvenir des engagements et des bienfaits de Dieu.</li>
-
-    </ul>
-
-  </section>
-
-  <section>
-
-    <h2>6. Une leçon selon ton âge</h2>
-
-    <h3>Pour les plus jeunes</h3>
-
-    <p>
-
-      Caleb nous montre qu'il est important de faire confiance à Dieu
-
-      et de ne pas abandonner.
-
-    </p>
-
-    <h3>Pour les adolescents</h3>
-
-    <p>
-
-      Même quand les années passent et que les difficultés arrivent,
-
-      tu peux garder tes convictions et rester fidèle à tes valeurs.
-
-    </p>
-
-    <h3>Pour les adultes</h3>
-
-    <p>
-
-      L'histoire de Caleb rappelle que la persévérance et la fidélité
-
-      peuvent porter du fruit après une longue attente.
-
-    </p>
-
-  </section>
-
-  <section>
-
-    <h2>7. Questions pour réfléchir</h2>
-
-    <ol>
-
-      <li>Quel âge avait Caleb lorsqu'il demanda Hébron ?</li>
-
-      <li>Combien d'années s'étaient écoulées depuis l'exploration du pays ?</li>
-
-      <li>Quelle région Caleb demanda-t-il à Josué ?</li>
-
-      <li>Pourquoi Caleb était-il différent des autres explorateurs ?</li>
-
-      <li>Quelle qualité de Caleb aimerais-tu développer dans ta vie ?</li>
-
-    </ol>
-
-  </section>
-
-  <section>
-
-    <h2>8. Petit quiz</h2>
-
-    <p>Choisis une réponse pour chaque question.</p>
-
-    <form id="quiz">
-
-      <div class="question">
-
-        <p><strong>1. Quel était l'âge de Caleb ?</strong></p>
-
-        <label class="answer"><input type="radio" name="q1" value="a"> 60 ans</label>
-
-        <label class="answer"><input type="radio" name="q1" value="b"> 85 ans</label>
-
-        <label class="answer"><input type="radio" name="q1" value="c"> 100 ans</label>
-
-      </div>
-
-      <div class="question">
-
-        <p><strong>2. Quelle ville Caleb demanda-t-il ?</strong></p>
-
-        <label class="answer"><input type="radio" name="q2" value="a"> Jéricho</label>
-
-        <label class="answer"><input type="radio" name="q2" value="b"> Béthel</label>
-
-        <label class="answer"><input type="radio" name="q2" value="c"> Hébron</label>
-
-      </div>
-
-      <div class="question">
-
-        <p><strong>3. Combien d'années s'étaient écoulées ?</strong></p>
-
-        <label class="answer"><input type="radio" name="q3" value="a"> 45 ans</label>
-
-        <label class="answer"><input type="radio" name="q3" value="b"> 20 ans</label>
-
-        <label class="answer"><input type="radio" name="q3" value="c"> 10 ans</label>
-
-      </div>
-
-      <div class="question">
-
-        <p><strong>4. Qui donna Hébron à Caleb ?</strong></p>
-
-        <label class="answer"><input type="radio" name="q4" value="a"> Moïse</label>
-
-        <label class="answer"><input type="radio" name="q4" value="b"> Josué</label>
-
-        <label class="answer"><input type="radio" name="q4" value="c"> Aaron</label>
-
-      </div>
-
-      <div class="question">
-
-        <p><strong>5. Quelle qualité Caleb a-t-il montrée ?</strong></p>
-
-        <label class="answer"><input type="radio" name="q5" value="a"> La jalousie</label>
-
-        <label class="answer"><input type="radio" name="q5" value="b"> L'impatience</label>
-
-        <label class="answer"><input type="radio" name="q5" value="c"> La fidélité</label>
-
-      </div>
-
-      <button type="button" onclick="corrigerQuiz()">Vérifier mes réponses</button>
-
-      <p id="resultat" aria-live="polite"></p>
-
-    </form>
-
-  </section>
-
-  <section>
-
-    <h2>9. Une prière</h2>
-
-    <p>
-
-      Seigneur notre Dieu, merci pour l'exemple de Caleb.
-
-      Apprends-nous à rester fidèles, patients et courageux.
-
-      Aide-nous à te faire confiance même lorsque nous devons attendre.
-
-      Donne-nous la force de continuer à avancer avec foi.
-
-      Amen.
-
-    </p>
-
-  </section>
-
-  <section>
-
-    <h2>10. À retenir</h2>
-
-    <p>
-
-      Caleb a attendu quarante-cinq ans sans abandonner sa confiance.
-
-      Son histoire nous enseigne que la fidélité et la persévérance
-
-      sont précieuses à chaque étape de la vie.
-
-    </p>
-
-    <p class="reference">À lire : Josué 14:1-15</p>
-
-  </section>
-
-  <div class="nav">
-
-    <a href="personnages.html">Retour aux personnages</a>
-
-    <a href="index.html">Retour à l'univers</a>
+    <p class="reference">Josué 14:1-15</p>
 
   </div>
 
-</main>
+  <main id="contenu">
 
-<footer>
+    <section>
 
-  <p>La Parole Vivante – Grandir ensemble dans la foi.</p>
+      <p class="reference">Référence biblique : Josué 14:1-15</p>
 
-</footer>
+      <h2>1. Le partage du pays</h2>
+
+      <p>
+
+        Après les grandes victoires d'Israël, le peuple devait recevoir
+
+        les territoires que Dieu avait promis à ses ancêtres.
+
+        Josué, le grand prêtre Éléazar et les responsables des tribus
+
+        participèrent au partage du pays.
+
+      </p>
+
+      <p>
+
+        Chaque tribu devait recevoir sa part, selon les instructions
+
+        données par Dieu à Moïse.
+
+      </p>
+
+    </section>
+
+    <section>
+
+      <h2>2. Caleb se souvient de la promesse</h2>
+
+      <p>
+
+        Caleb, fils de Jephunné, appartenait à la tribu de Juda.
+
+        Il se présenta devant Josué pour lui rappeler ce qui s'était
+
+        passé quarante-cinq ans auparavant.
+
+      </p>
+
+      <p>
+
+        À l'époque, Moïse avait envoyé douze hommes explorer le pays
+
+        de Canaan. Caleb et Josué avaient fait confiance à Dieu,
+
+        tandis que beaucoup d'autres avaient eu peur.
+
+      </p>
+
+      <p>
+
+        Caleb était resté fidèle à Dieu de tout son cœur.
+
+        Moïse lui avait alors promis un territoire en récompense
+
+        de sa fidélité.
+
+      </p>
+
+    </section>
+
+    <section>
+
+      <h2>3. Une foi toujours aussi forte</h2>
+
+      <p>
+
+        Caleb avait maintenant quatre-vingt-cinq ans.
+
+        Pourtant, il disait être aussi fort et prêt à avancer
+
+        qu'au temps de son exploration du pays.
+
+      </p>
+
+      <p>
+
+        Il demanda à Josué de lui donner la région montagneuse
+
+        d'Hébron, où vivaient encore les descendants d'Anak.
+
+      </p>
+
+      <p>
+
+        Caleb savait que cette mission serait difficile,
+
+        mais il avait confiance en Dieu.
+
+      </p>
+
+    </section>
+
+    <section>
+
+      <h2>4. Caleb reçoit Hébron</h2>
+
+      <p>
+
+        Josué bénit Caleb et lui donna Hébron comme héritage.
+
+        Caleb avait attendu longtemps, mais il n'avait pas abandonné
+
+        sa confiance en la promesse de Dieu.
+
+      </p>
+
+      <p>
+
+        Le récit précise que le pays connut alors le repos,
+
+        après les combats décrits dans ce passage.
+
+      </p>
+
+    </section>
+
+    <section>
+
+      <h2>5. Ce que nous apprenons</h2>
+
+      <div class="lesson">
+
+        <p>La fidélité à Dieu ne dépend pas de notre âge.</p>
+
+      </div>
+
+      <div class="lesson">
+
+        <p>Nous pouvons garder confiance même lorsque l'attente est longue.</p>
+
+      </div>
+
+      <div class="lesson">
+
+        <p>Le courage consiste aussi à avancer malgré les difficultés.</p>
+
+      </div>
+
+      <div class="lesson">
+
+        <p>Une promesse mérite d'être accueillie avec patience et confiance.</p>
+
+      </div>
+
+      <div class="lesson">
+
+        <p>Nous devons nous souvenir des engagements et des bienfaits de Dieu.</p>
+
+      </div>
+
+    </section>
+
+    <section>
+
+      <h2>6. Une leçon selon ton âge</h2>
+
+      <h3>Pour les plus jeunes</h3>
+
+      <p>
+
+        Caleb nous montre qu'il est important de faire confiance à Dieu
+
+        et de ne pas abandonner.
+
+      </p>
+
+      <h3>Pour les adolescents</h3>
+
+      <p>
+
+        Même quand les années passent et que les difficultés arrivent,
+
+        tu peux garder tes convictions et rester fidèle à tes valeurs.
+
+      </p>
+
+      <h3>Pour les adultes</h3>
+
+      <p>
+
+        L'histoire de Caleb rappelle que la persévérance et la fidélité
+
+        peuvent porter du fruit après une longue attente.
+
+      </p>
+
+    </section>
+
+    <section>
+
+      <h2>7. Questions pour réfléchir</h2>
+
+      <div class="lesson">
+
+        <ol>
+
+          <li>Quel âge avait Caleb lorsqu'il demanda Hébron ?</li>
+
+          <li>Combien d'années s'étaient écoulées depuis l'exploration du pays ?</li>
+
+          <li>Quelle région Caleb demanda-t-il à Josué ?</li>
+
+          <li>Pourquoi Caleb était-il différent des autres explorateurs ?</li>
+
+          <li>Quelle qualité de Caleb aimerais-tu développer dans ta vie ?</li>
+
+        </ol>
+
+      </div>
+
+    </section>
+
+    <section>
+
+      <h2>8. Petit quiz</h2>
+
+      <p>Choisis une réponse pour chaque question.</p>
+
+      <form id="quiz">
+
+        <div class="question">
+
+          <p><strong>1. Quel était l'âge de Caleb ?</strong></p>
+
+          <label class="answer"><input type="radio" name="q1" value="a"> 60 ans</label>
+
+          <label class="answer"><input type="radio" name="q1" value="b"> 85 ans</label>
+
+          <label class="answer"><input type="radio" name="q1" value="c"> 100 ans</label>
+
+        </div>
+
+        <div class="question">
+
+          <p><strong>2. Quelle ville Caleb demanda-t-il ?</strong></p>
+
+          <label class="answer"><input type="radio" name="q2" value="a"> Jéricho</label>
+
+          <label class="answer"><input type="radio" name="q2" value="b"> Béthel</label>
+
+          <label class="answer"><input type="radio" name="q2" value="c"> Hébron</label>
+
+        </div>
+
+        <div class="question">
+
+          <p><strong>3. Combien d'années s'étaient écoulées ?</strong></p>
+
+          <label class="answer"><input type="radio" name="q3" value="a"> 45 ans</label>
+
+          <label class="answer"><input type="radio" name="q3" value="b"> 20 ans</label>
+
+          <label class="answer"><input type="radio" name="q3" value="c"> 10 ans</label>
+
+        </div>
+
+        <div class="question">
+
+          <p><strong>4. Qui donna Hébron à Caleb ?</strong></p>
+
+          <label class="answer"><input type="radio" name="q4" value="a"> Moïse</label>
+
+          <label class="answer"><input type="radio" name="q4" value="b"> Josué</label>
+
+          <label class="answer"><input type="radio" name="q4" value="c"> Aaron</label>
+
+        </div>
+
+        <div class="question">
+
+          <p><strong>5. Quelle qualité Caleb a-t-il montrée ?</strong></p>
+
+          <label class="answer"><input type="radio" name="q5" value="a"> La jalousie</label>
+
+          <label class="answer"><input type="radio" name="q5" value="b"> L'impatience</label>
+
+          <label class="answer"><input type="radio" name="q5" value="c"> La fidélité</label>
+
+        </div>
+
+        <button type="button" onclick="corrigerQuiz()">Vérifier mes réponses</button>
+
+        <button type="reset" onclick="reinitialiserQuiz()">Recommencer le quiz</button>
+
+        <p id="resultat" aria-live="polite"></p>
+
+      </form>
+
+    </section>
+
+    <section>
+
+      <h2>9. Une prière</h2>
+
+      <div class="lesson">
+
+        <p>
+
+          Seigneur notre Dieu, merci pour l'exemple de Caleb.
+
+          Apprends-nous à rester fidèles, patients et courageux.
+
+          Aide-nous à te faire confiance même lorsque nous devons attendre.
+
+          Donne-nous la force de continuer à avancer avec foi.
+
+          Amen.
+
+        </p>
+
+      </div>
+
+    </section>
+
+    <section>
+
+      <h2>10. À retenir</h2>
+
+      <p>
+
+        Caleb a attendu quarante-cinq ans sans abandonner sa confiance.
+
+        Son histoire nous enseigne que la fidélité et la persévérance
+
+        sont précieuses à chaque étape de la vie.
+
+      </p>
+
+      <p class="reference">À lire : Josué 14:1-15</p>
+
+    </section>
+
+    <div class="nav">
+
+      <h2>✨ Continuer à découvrir ✨</h2>
+
+      <a href="personnages.html">Retour aux personnages</a>
+
+      <a href="univers.html">Retour à l'univers</a>
+
+    </div>
+
+  </main>
+
+  <footer>
+
+    <p>La Parole Vivante – Grandir ensemble dans la foi.</p>
+
+  </footer>
+
+</div>
 
 <script>
 
@@ -526,7 +772,7 @@
 
     let score = 0;
 
-    let total = Object.keys(reponses).length;
+    const total = Object.keys(reponses).length;
 
     for (const question in reponses) {
 
@@ -544,7 +790,9 @@
 
     }
 
-    document.getElementById("resultat").textContent =
+    const resultat = document.getElementById("resultat");
+
+    resultat.textContent =
 
       "Tu as obtenu " + score + " bonne(s) réponse(s) sur " + total + ". " +
 
@@ -553,6 +801,12 @@
         ? "Bravo ! Excellent travail !"
 
         : "Continue à apprendre et à progresser !");
+
+  }
+
+  function reinitialiserQuiz() {
+
+    document.getElementById("resultat").textContent = "";
 
   }
 
