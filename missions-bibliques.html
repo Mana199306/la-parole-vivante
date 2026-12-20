@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Accomplis des missions bibliques interactives et découvre les grandes aventures de la Bible.">
+
+<title>Les missions bibliques - La Parole Vivante</title>
+
+<style>
+
+* {
+
+  box-sizing: border-box;
+
+}
+
+html {
+
+  scroll-behavior: smooth;
+
+}
+
+body {
+
+  margin: 0;
+
+  padding: 25px 15px 40px;
+
+  min-height: 100vh;
+
+  background: linear-gradient(180deg, #fffdf6, #f7ebc9);
+
+  color: #493719;
+
+  font-family: Georgia, serif;
+
+  line-height: 1.7;
+
+}
+
+.skip-link {
+
+  position: absolute;
+
+  left: -9999px;
+
+  top: 10px;
+
+  background: #fff;
+
+  padding: 12px;
+
+  z-index: 10;
+
+}
+
+.skip-link:focus {
+
+  left: 10px;
+
+}
+
+.container {
+
+  max-width: 850px;
+
+  margin: auto;
+
+}
+
+header {
+
+  text-align: center;
+
+  margin-bottom: 25px;
+
+}
+
+.brand {
+
+  color: #bd872c;
+
+  font-size: 1.1rem;
+
+  font-weight: bold;
+
+  letter-spacing: 2px;
+
+}
+
+h1, h2, h3 {
+
+  color: #bd872c;
+
+  text-align: center;
+
+}
+
+h1 {
+
+  font-size: 2rem;
+
+  margin-bottom: 8px;
+
+}
+
+.subtitle {
+
+  font-style: italic;
+
+  text-align: center;
+
+}
+
+.hero {
+
+  padding: 30px 20px;
+
+  margin: 25px auto;
+
+  border: 9px solid #e3ad43;
+
+  border-radius: 28px;
+
+  background: linear-gradient(145deg, #fff8e9, #f4dfad);
+
+  text-align: center;
+
+}
+
+section {
+
+  background: #fffdfb;
+
+  border: 2px solid #e3ad43;
+
+  border-radius: 30px;
+
+  padding: 25px;
+
+  margin: 30px 0;
+
+}
+
+.lesson {
+
+  background: #fff8e9;
+
+  border: 1px solid #e3ad43;
+
+  border-radius: 18px;
+
+  padding: 18px;
+
+  margin: 18px 0;
+
+}
+
+.mission-step {
+
+  display: none;
+
+}
+
+.mission-step.active {
+
+  display: block;
+
+}
+
+.question {
+
+  background: #fff6e3;
+
+  border: 1px solid #e3ad43;
+
+  border-radius: 18px;
+
+  padding: 18px;
+
+  margin: 20px 0;
+
+}
+
+.answers {
+
+  display: grid;
+
+  gap: 12px;
+
+  margin-top: 18px;
+
+}
+
+button, .nav-button {
+
+  display: inline-block;
+
+  border: none;
+
+  border-radius: 25px;
+
+  background: #bd872c;
+
+  color: white;
+
+  padding: 13px 22px;
+
+  font-family: Georgia, serif;
+
+  font-size: 1rem;
+
+  cursor: pointer;
+
+  text-decoration: none;
+
+  text-align: center;
+
+}
+
+.answers button {
+
+  width: 100%;
+
+  background: #fffdfb;
+
+  color: #493719;
+
+  border: 2px solid #d9ad55;
+
+}
+
+button:hover, .nav-button:hover {
+
+  background: #94651b;
+
+  color: white;
+
+}
+
+.answers button:hover {
+
+  background: #fff0cc;
+
+  color: #493719;
+
+}
+
+button:focus-visible, a:focus-visible {
+
+  outline: 4px solid #493719;
+
+  outline-offset: 4px;
+
+}
+
+button:disabled {
+
+  opacity: 0.65;
+
+  cursor: not-allowed;
+
+}
+
+.feedback {
+
+  min-height: 55px;
+
+  padding: 12px;
+
+  margin-top: 15px;
+
+  border-radius: 12px;
+
+  background: #fff8e9;
+
+}
+
+.progress-container {
+
+  background: #eadbbd;
+
+  border-radius: 20px;
+
+  height: 14px;
+
+  overflow: hidden;
+
+  margin: 15px 0;
+
+}
+
+.progress-bar {
+
+  height: 100%;
+
+  width: 0%;
+
+  background: #bd872c;
+
+  transition: width 0.3s ease;
+
+}
+
+.score {
+
+  text-align: center;
+
+  font-weight: bold;
+
+  color: #94651b;
+
+}
+
+.result {
+
+  display: none;
+
+  text-align: center;
+
+}
+
+.verse {
+
+  background: #fff8e9;
+
+  border-left: 4px solid #bd872c;
+
+  padding: 15px;
+
+  font-style: italic;
+
+  margin: 20px 0;
+
+}
+
+.navigation {
+
+  text-align: center;
+
+  background: #fffdfb;
+
+  border: 2px solid #e3ad43;
+
+  border-radius: 25px;
+
+  padding: 25px;
+
+  margin-top: 35px;
+
+}
+
+.navigation a {
+
+  margin: 8px;
+
+}
+
+footer {
+
+  text-align: center;
+
+  margin-top: 35px;
+
+  color: #80632f;
+
+}
+
+@media (max-width: 600px) {
+
+  h1 {
+
+    font-size: 1.6rem;
+
+  }
+
+  section {
+
+    padding: 18px;
+
+  }
+
+  .hero {
+
+    padding: 22px 15px;
+
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  html {
+
+    scroll-behavior: auto;
+
+  }
+
+  * {
+
+    transition: none !important;
+
+  }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+<div class="container">
+
+<header>
+
+  <div class="brand">✨ LA PAROLE VIVANTE ✨</div>
+
+  <h1>Les missions bibliques</h1>
+
+  <p class="subtitle">Des aventures pour découvrir la Bible autrement</p>
+
+</header>
+
+<main id="contenu">
+
+<div class="hero">
+
+  <h2>🌟 Mission 1 : Sur les traces de Noé</h2>
+
+  <p>
+
+    Une grande aventure commence !
+
+    Découvre l'histoire de Noé, relève les défis et accomplis ta mission.
+
+  </p>
+
+  <p><strong>Es-tu prêt à partir à l'aventure ?</strong></p>
+
+  <button type="button" id="startButton">Commencer la mission</button>
+
+</div>
+
+<section id="mission">
+
+  <h2>📜 Ton carnet de mission</h2>
+
+  <p>
+
+    Lis attentivement chaque étape et choisis la bonne réponse.
+
+    Chaque défi te rapprochera de la réussite de ta mission.
+
+  </p>
+
+  <div class="progress-container"
+
+       role="progressbar"
+
+       aria-label="Progression de la mission"
+
+       aria-valuemin="0"
+
+       aria-valuemax="5"
+
+       aria-valuenow="0"
+
+       id="progressContainer">
+
+    <div class="progress-bar" id="progressBar"></div>
+
+  </div>
+
+  <p class="score" id="progressText">Mission non commencée</p>
+
+  <p class="score" id="scoreText" aria-live="polite">Étoiles gagnées : 0 / 5</p>
+
+  <div id="steps">
+
+    <div class="mission-step active">
+
+      <h3>Étape 1 — Le message de Dieu</h3>
+
+      <div class="lesson">
+
+        Dieu voit que la méchanceté s'est répandue sur la terre.
+
+        Il décide d'avertir Noé et lui confie une mission particulière.
+
+      </div>
+
+      <div class="question">
+
+        <p><strong>Quelle mission Dieu confie-t-il à Noé ?</strong></p>
+
+        <div class="answers">
+
+          <button type="button" data-correct="false">Construire une grande ville</button>
+
+          <button type="button" data-correct="true">Construire une arche</button>
+
+          <button type="button" data-correct="false">Partir vivre dans un palais</button>
+
+        </div>
+
+        <p class="feedback" aria-live="polite"></p>
+
+      </div>
+
+    </div>
+
+    <div class="mission-step">
+
+      <h3>Étape 2 — La construction</h3>
+
+      <div class="lesson">
+
+        Noé écoute les instructions de Dieu et se met au travail.
+
+        Il construit l'arche comme Dieu le lui a demandé.
+
+      </div>
+
+      <div class="question">
+
+        <p><strong>Comment Noé réagit-il à la demande de Dieu ?</strong></p>
+
+        <div class="answers">
+
+          <button type="button" data-correct="false">Il refuse d'écouter</button>
+
+          <button type="button" data-correct="false">Il abandonne sa mission</button>
+
+          <button type="button" data-correct="true">Il obéit à Dieu</button>
+
+        </div>
+
+        <p class="feedback" aria-live="polite"></p>
+
+      </div>
+
+    </div>
+
+    <div class="mission-step">
+
+      <h3>Étape 3 — Les animaux</h3>
+
+      <div class="lesson">
+
+        Dieu demande à Noé de faire entrer dans l'arche des animaux
+
+        afin de préserver la vie pendant le déluge.
+
+      </div>
+
+      <div class="question">
+
+        <p><strong>Qui entre également dans l'arche avec Noé ?</strong></p>
+
+        <div class="answers">
+
+          <button type="button" data-correct="false">Uniquement les oiseaux</button>
+
+          <button type="button" data-correct="true">Des animaux de différentes espèces</button>
+
+          <button type="button" data-correct="false">Aucun animal</button>
+
+        </div>
+
+        <p class="feedback" aria-live="polite"></p>
+
+      </div>
+
+    </div>
+
+    <div class="mission-step">
+
+      <h3>Étape 4 — Le signe d'espérance</h3>
+
+      <div class="lesson">
+
+        Après le déluge, Noé quitte l'arche.
+
+        Dieu établit une alliance et donne un signe dans le ciel.
+
+      </div>
+
+      <div class="question">
+
+        <p><strong>Quel signe Dieu donne-t-il comme symbole de son alliance ?</strong></p>
+
+        <div class="answers">
+
+          <button type="button" data-correct="false">Une étoile filante</button>
+
+          <button type="button" data-correct="false">Un éclair</button>
+
+          <button type="button" data-correct="true">Un arc-en-ciel</button>
+
+        </div>
+
+        <p class="feedback" aria-live="polite"></p>
+
+      </div>
+
+    </div>
+
+    <div class="mission-step">
+
+      <h3>Étape 5 — La leçon de Noé</h3>
+
+      <div class="lesson">
+
+        L'histoire de Noé nous invite à réfléchir à la confiance,
+
+        à l'obéissance et à la fidélité.
+
+      </div>
+
+      <div class="question">
+
+        <p><strong>Quelle qualité Noé nous montre-t-il particulièrement ?</strong></p>
+
+        <div class="answers">
+
+          <button type="button" data-correct="false">L'orgueil</button>
+
+          <button type="button" data-correct="true">La confiance en Dieu</button>
+
+          <button type="button" data-correct="false">La colère</button>
+
+        </div>
+
+        <p class="feedback" aria-live="polite"></p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="result" id="result" aria-live="polite">
+
+    <h2>🏆 Mission accomplie !</h2>
+
+    <p id="finalScore"></p>
+
+    <p id="finalMessage"></p>
+
+    <div class="verse">
+
+      « Noé trouva grâce aux yeux de l'Éternel. »
+
+      <br>
+
+      <strong>Genèse 6:8</strong>
+
+    </div>
+
+    <div class="lesson">
+
+      <h3>Ce que nous retenons</h3>
+
+      <p>
+
+        L'histoire de Noé nous rappelle l'importance de faire confiance
+
+        à Dieu, de lui obéir et de garder l'espérance.
+
+      </p>
+
+    </div>
+
+    <button type="button" id="restartButton">Recommencer la mission</button>
+
+  </div>
+
+</section>
+
+<section>
+
+  <h2>📖 Pour aller plus loin</h2>
+
+  <p>
+
+    Tu peux retrouver toute l'histoire de Noé dans la Bible,
+
+    dans le livre de la Genèse, chapitres 6 à 9.
+
+  </p>
+
+  <p>
+
+    Prends le temps de lire le récit et de découvrir les détails
+
+    de cette grande aventure.
+
+  </p>
+
+</section>
+
+<div class="navigation">
+
+  <h2>Continuer l'aventure</h2>
+
+  <a class="nav-button" href="aventures.html">Retour aux aventures</a>
+
+  <a class="nav-button" href="univers.html">Retour à l'univers</a>
+
+</div>
+
+</main>
+
+<footer>
+
+  ✨ La Parole Vivante — Découvrir, apprendre et grandir ensemble ✨
+
+</footer>
+
+</div>
+
+<script>
+
+const steps = Array.from(document.querySelectorAll(".mission-step"));
+
+const startButton = document.getElementById("startButton");
+
+const restartButton = document.getElementById("restartButton");
+
+const progressBar = document.getElementById("progressBar");
+
+const progressText = document.getElementById("progressText");
+
+const scoreText = document.getElementById("scoreText");
+
+const progressContainer = document.getElementById("progressContainer");
+
+const result = document.getElementById("result");
+
+let currentStep = 0;
+
+let score = 0;
+
+let answered = false;
+
+function updateProgress() {
+
+  const completed = currentStep;
+
+  const percentage = (completed / steps.length) * 100;
+
+  progressBar.style.width = percentage + "%";
+
+  progressContainer.setAttribute("aria-valuenow", completed);
+
+  progressText.textContent =
+
+    "Étape " + completed + " sur " + steps.length;
+
+  scoreText.textContent =
+
+    "Étoiles gagnées : " + score + " / " + steps.length;
+
+}
+
+function showStep(index) {
+
+  steps.forEach((step, i) => {
+
+    step.classList.toggle("active", i === index);
+
+  });
+
+  updateProgress();
+
+}
+
+function startMission() {
+
+  currentStep = 0;
+
+  score = 0;
+
+  answered = false;
+
+  result.style.display = "none";
+
+  steps.forEach(step => {
+
+    step.querySelectorAll("button").forEach(button => {
+
+      button.disabled = false;
+
+    });
+
+    const feedback = step.querySelector(".feedback");
+
+    feedback.textContent = "";
+
+  });
+
+  showStep(0);
+
+  document.getElementById("mission").scrollIntoView();
+
+}
+
+startButton.addEventListener("click", startMission);
+
+restartButton.addEventListener("click", startMission);
+
+steps.forEach((step, index) => {
+
+  const buttons = step.querySelectorAll(".answers button");
+
+  const feedback = step.querySelector(".feedback");
+
+  buttons.forEach(button => {
+
+    button.addEventListener("click", () => {
+
+      if (answered || index !== currentStep) return;
+
+      answered = true;
+
+      const correct = button.dataset.correct === "true";
+
+      buttons.forEach(choice => {
+
+        choice.disabled = true;
+
+      });
+
+      if (correct) {
+
+        score++;
+
+        feedback.textContent =
+
+          "✨ Bravo ! Bonne réponse. Tu gagnes une étoile !";
+
+      } else {
+
+        feedback.textContent =
+
+          "Continue ton aventure ! La bonne réponse est : " +
+
+          step.querySelector('[data-correct="true"]').textContent +
+
+          ".";
+
+      }
+
+      updateProgress();
+
+      const nextButton = document.createElement("button");
+
+      nextButton.type = "button";
+
+      nextButton.textContent =
+
+        index === steps.length - 1
+
+          ? "Voir le résultat"
+
+          : "Étape suivante";
+
+      nextButton.addEventListener("click", () => {
+
+        currentStep++;
+
+        answered = false;
+
+        if (currentStep < steps.length) {
+
+          showStep(currentStep);
+
+          document.getElementById("mission").scrollIntoView();
+
+        } else {
+
+          finishMission();
+
+        }
+
+        nextButton.remove();
+
+      });
+
+      feedback.appendChild(document.createElement("br"));
+
+      feedback.appendChild(nextButton);
+
+    });
+
+  });
+
+});
+
+function finishMission() {
+
+  steps.forEach(step => {
+
+    step.classList.remove("active");
+
+  });
+
+  progressBar.style.width = "100%";
+
+  progressContainer.setAttribute("aria-valuenow", steps.length);
+
+  progressText.textContent = "Mission terminée !";
+
+  scoreText.textContent =
+
+    "Étoiles gagnées : " + score + " / " + steps.length;
+
+  document.getElementById("finalScore").textContent =
+
+    "Ton résultat : " + score + " bonne(s) réponse(s) sur 5.";
+
+  let message = "";
+
+  if (score === 5) {
+
+    message = "Excellent ! Tu as réussi tous les défis. Bravo !";
+
+  } else if (score >= 3) {
+
+    message = "Très bien ! Tu as accompli une belle mission.";
+
+  } else {
+
+    message = "Bravo d'avoir participé ! Tu peux recommencer pour apprendre encore.";
+
+  }
+
+  document.getElementById("finalMessage").textContent = message;
+
+  result.style.display = "block";
+
+  result.scrollIntoView();
+
+}
+
+</script>
+
+</body>
+
+</html>
