@@ -8,7 +8,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<meta name="description" content="Participe au grand défi biblique de La Parole Vivante.">
+<meta name="description" content="Joue au grand défi biblique et découvre la Bible à travers trois niveaux de questions.">
 
 <title>Le grand défi biblique - La Parole Vivante</title>
 
@@ -42,7 +42,13 @@ body {
 
   line-height: 1.7;
 
-  text-align: center;
+}
+
+.container {
+
+  max-width: 850px;
+
+  margin: auto;
 
 }
 
@@ -50,15 +56,15 @@ body {
 
   position: absolute;
 
-  top: -100px;
+  left: -9999px;
 
-  left: 15px;
-
-  padding: 12px;
+  top: 10px;
 
   background: #fff;
 
   color: #493719;
+
+  padding: 12px;
 
   z-index: 10;
 
@@ -66,21 +72,15 @@ body {
 
 .skip-link:focus {
 
-  top: 10px;
-
-}
-
-.container {
-
-  max-width: 800px;
-
-  margin: auto;
+  left: 10px;
 
 }
 
 header {
 
-  margin: 15px auto 30px;
+  text-align: center;
+
+  margin-bottom: 25px;
 
 }
 
@@ -94,81 +94,191 @@ header {
 
 }
 
-h1 {
+h1, h2, h3 {
 
   color: #bd872c;
 
-  font-size: clamp(2rem, 7vw, 2.8rem);
+  text-align: center;
 
-  line-height: 1.3;
+}
+
+h1 {
+
+  font-size: clamp(1.8rem, 5vw, 2.6rem);
+
+  margin-bottom: 5px;
 
 }
 
 .subtitle {
 
+  text-align: center;
+
   font-style: italic;
-
-}
-
-.hero,
-
-.game,
-
-.result,
-
-.navigation {
-
-  margin: 25px 0;
-
-  padding: 25px 20px;
-
-  border: 2px solid #e3ad43;
-
-  border-radius: 25px;
-
-  background: #fffdfb;
-
-  box-shadow: 0 5px 18px #7a5a2512;
 
 }
 
 .hero {
 
+  padding: 30px 20px;
+
+  margin: 25px auto;
+
+  border: 9px solid #e3ad43;
+
+  border-radius: 28px;
+
   background: linear-gradient(145deg, #fff8e9, #f4dfad);
 
-}
-
-.hero-symbol {
-
-  font-size: 3.5rem;
+  text-align: center;
 
 }
 
-h2 {
+section {
 
-  color: #bd872c;
+  background: #fffdfb;
+
+  border: 2px solid #e3ad43;
+
+  border-radius: 30px;
+
+  padding: 25px;
+
+  margin: 30px 0;
 
 }
 
-.progress {
+.levels {
 
-  margin: 20px 0;
+  display: grid;
 
-  font-weight: bold;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+
+  gap: 16px;
 
 }
 
-.progress-track {
+.level-card {
 
-  width: 100%;
+  background: #fff8e9;
 
-  height: 12px;
-
-  overflow: hidden;
+  border: 2px solid #e3ad43;
 
   border-radius: 20px;
 
-  background: #eee2c9;
+  padding: 20px 15px;
+
+  text-align: center;
+
+}
+
+.level-card h3 {
+
+  margin-top: 5px;
+
+}
+
+.level-icon {
+
+  font-size: 2.5rem;
+
+}
+
+button, .nav-button {
+
+  display: inline-block;
+
+  border: none;
+
+  border-radius: 25px;
+
+  background: #bd872c;
+
+  color: white;
+
+  padding: 12px 22px;
+
+  margin: 8px 4px;
+
+  font-family: Georgia, serif;
+
+  font-size: 1rem;
+
+  font-weight: bold;
+
+  text-decoration: none;
+
+  cursor: pointer;
+
+  transition: background 0.2s;
+
+}
+
+button:hover, .nav-button:hover {
+
+  background: #94651b;
+
+}
+
+button:focus-visible, a:focus-visible {
+
+  outline: 4px solid #493719;
+
+  outline-offset: 4px;
+
+}
+
+button:disabled {
+
+  opacity: 0.65;
+
+  cursor: not-allowed;
+
+}
+
+.center {
+
+  text-align: center;
+
+}
+
+.hidden {
+
+  display: none !important;
+
+}
+
+.progress-area {
+
+  margin: 15px 0 25px;
+
+}
+
+.progress-text {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  gap: 10px;
+
+  font-weight: bold;
+
+  flex-wrap: wrap;
+
+}
+
+.progress-bar {
+
+  height: 13px;
+
+  border-radius: 20px;
+
+  background: #eadbbd;
+
+  overflow: hidden;
+
+  margin-top: 8px;
 
 }
 
@@ -176,25 +286,31 @@ h2 {
 
   height: 100%;
 
-  width: 0%;
+  width: 0;
 
   background: #bd872c;
 
-  transition: width 0.3s ease;
+  transition: width 0.3s;
 
 }
 
-.question {
+.question-box {
 
-  margin: 20px 0;
-
-  padding: 20px;
+  background: #fff8e9;
 
   border: 1px solid #e3ad43;
 
-  border-radius: 18px;
+  border-radius: 20px;
 
-  background: #fff8e9;
+  padding: 20px;
+
+  margin: 20px 0;
+
+}
+
+.question-box h3 {
+
+  text-align: left;
 
 }
 
@@ -208,157 +324,157 @@ h2 {
 
 }
 
-.answer-button,
-
-.main-button {
+.answer-button {
 
   width: 100%;
 
-  padding: 14px 18px;
-
-  border: 2px solid #bd872c;
-
-  border-radius: 18px;
+  margin: 0;
 
   background: #fffdfb;
 
   color: #493719;
 
-  font-family: Georgia, serif;
+  border: 2px solid #d8b36e;
 
-  font-size: 1rem;
+  border-radius: 15px;
 
-  cursor: pointer;
+  text-align: left;
+
+  padding: 15px;
+
+  font-weight: normal;
 
 }
 
 .answer-button:hover:not(:disabled) {
 
-  background: #fff0ca;
+  background: #f8edda;
 
-}
-
-.answer-button:disabled {
-
-  cursor: default;
-
-  opacity: 1;
+  color: #493719;
 
 }
 
 .answer-button.correct {
 
-  background: #e3f3df;
+  background: #e2f2df;
 
-  border-color: #4c8a45;
+  border-color: #458348;
 
-}
-
-.answer-button.wrong {
-
-  background: #f9e2df;
-
-  border-color: #b94b3c;
+  color: #244d27;
 
 }
 
-.main-button {
+.answer-button.incorrect {
 
-  margin-top: 18px;
+  background: #f9e1dc;
 
-  background: #bd872c;
+  border-color: #b84a3a;
 
-  color: white;
-
-  font-weight: bold;
-
-}
-
-.main-button:hover {
-
-  background: #94651b;
-
-}
-
-button:focus-visible,
-
-a:focus-visible {
-
-  outline: 3px solid #493719;
-
-  outline-offset: 4px;
+  color: #782b22;
 
 }
 
 .feedback {
 
+  background: #fff6e3;
+
+  border: 2px solid #e3ad43;
+
+  border-radius: 18px;
+
+  padding: 18px;
+
   margin-top: 20px;
 
-  padding: 15px;
+}
 
-  border-radius: 15px;
-
-  background: #fff8e9;
-
-  border-left: 4px solid #bd872c;
+.feedback h3 {
 
   text-align: left;
 
 }
 
-.hidden {
-
-  display: none;
-
-}
-
-.result {
+.lesson {
 
   background: #fff8e9;
 
+  border: 1px solid #e3ad43;
+
+  padding: 18px;
+
+  border-radius: 18px;
+
+  margin: 18px 0;
+
 }
 
-.navigation a {
+.score {
 
-  display: inline-block;
+  font-size: 2rem;
 
-  margin: 8px;
+  color: #bd872c;
 
-  padding: 12px 22px;
+  font-weight: bold;
+
+  text-align: center;
+
+}
+
+.navigation {
+
+  background: #fffdfb;
+
+  border: 2px solid #e3ad43;
 
   border-radius: 25px;
 
-  background: #bd872c;
+  padding: 20px;
 
-  color: white;
+  margin-top: 35px;
 
-  text-decoration: none;
+  text-align: center;
 
 }
 
 footer {
 
-  margin-top: 35px;
+  text-align: center;
 
-  color: #806b48;
+  margin-top: 30px;
 
-  font-size: 0.9rem;
+  color: #795c2d;
+
+}
+
+@media (max-width: 500px) {
+
+  section {
+
+    padding: 18px;
+
+  }
+
+  .hero {
+
+    padding: 25px 12px;
+
+    border-width: 6px;
+
+  }
+
+  button, .nav-button {
+
+    max-width: 100%;
+
+  }
 
 }
 
 @media (prefers-reduced-motion: reduce) {
 
-  html {
+  *, *::before, *::after {
 
-    scroll-behavior: auto;
-
-  }
-
-  *,
-
-  *::before,
-
-  *::after {
+    scroll-behavior: auto !important;
 
     transition: none !important;
 
@@ -372,133 +488,237 @@ footer {
 
 <body>
 
-<a class="skip-link" href="#contenu">
-
-  Aller au contenu principal
-
-</a>
+<a class="skip-link" href="#contenu">Aller au contenu principal</a>
 
 <div class="container">
 
 <header>
 
-  <p class="brand">✨ LA PAROLE VIVANTE ✨</p>
+  <div class="brand">✨ LA PAROLE VIVANTE ✨</div>
 
-  <h1>🎮 Le grand défi biblique</h1>
+  <h1>Le grand défi biblique</h1>
 
-  <p class="subtitle">Mission 1 — À la découverte de la Bible</p>
+  <p class="subtitle">Apprends, découvre et grandis dans la Parole de Dieu.</p>
 
 </header>
 
 <main id="contenu">
 
-<section class="hero" id="welcome">
+<div class="hero">
 
-  <div class="hero-symbol">📖⭐</div>
-
-  <h2>Es-tu prêt pour la mission ?</h2>
+  <h2>Bienvenue dans le défi !</h2>
 
   <p>
 
-    Teste tes connaissances sur la Bible !
+    Mets tes connaissances bibliques à l'épreuve !
 
-    Réponds aux questions, découvre les bonnes réponses
+    Choisis ton niveau et réponds aux cinq questions.
 
-    et accumule des points.
+    Chaque réponse te permettra de découvrir un peu plus la Bible.
 
   </p>
 
-  <p><strong>5 questions t'attendent !</strong></p>
+  <p><strong>Un jeu gratuit, ouvert à tous les âges !</strong></p>
 
-  <button class="main-button" id="startButton" type="button">
+</div>
 
-    Commencer la mission
+<section id="selection">
 
-  </button>
+  <h2>Choisis ton niveau</h2>
+
+  <div class="levels">
+
+    <div class="level-card">
+
+      <div class="level-icon" aria-hidden="true">🌱</div>
+
+      <h3>Débutant</h3>
+
+      <p>Pour découvrir les grandes histoires de la Bible.</p>
+
+      <button type="button" onclick="startGame('debutant')">
+
+        Commencer
+
+      </button>
+
+    </div>
+
+    <div class="level-card">
+
+      <div class="level-icon" aria-hidden="true">⭐</div>
+
+      <h3>Intermédiaire</h3>
+
+      <p>Pour approfondir tes connaissances bibliques.</p>
+
+      <button type="button" onclick="startGame('intermediaire')">
+
+        Commencer
+
+      </button>
+
+    </div>
+
+    <div class="level-card">
+
+      <div class="level-icon" aria-hidden="true">🏆</div>
+
+      <h3>Avancé</h3>
+
+      <p>Pour relever un défi biblique plus difficile.</p>
+
+      <button type="button" onclick="startGame('avance')">
+
+        Commencer
+
+      </button>
+
+    </div>
+
+  </div>
 
 </section>
 
-<section class="game hidden" id="game" aria-live="polite">
+<section id="game" class="hidden" aria-live="polite">
 
-  <div class="progress">
+  <h2 id="levelTitle">Le défi biblique</h2>
 
-    Question <span id="questionNumber">1</span> sur 5
+  <div class="progress-area">
 
-    <br>
+    <div class="progress-text">
 
-    ⭐ Score : <span id="score">0</span> point(s)
+      <span id="questionNumber">Question 1 sur 5</span>
+
+      <span id="scoreDisplay">Score : 0</span>
+
+    </div>
+
+    <div
+
+      class="progress-bar"
+
+      role="progressbar"
+
+      aria-label="Progression du jeu"
+
+      aria-valuemin="0"
+
+      aria-valuemax="5"
+
+      aria-valuenow="0"
+
+      id="progressBar">
+
+      <div class="progress-fill" id="progressFill"></div>
+
+    </div>
 
   </div>
 
-  <div class="progress-track"
+  <div class="question-box">
 
-       role="progressbar"
-
-       aria-label="Progression de la mission"
-
-       aria-valuemin="0"
-
-       aria-valuemax="5"
-
-       aria-valuenow="0"
-
-       id="progressTrack">
-
-    <div class="progress-fill" id="progressFill"></div>
-
-  </div>
-
-  <div class="question">
-
-    <h2 id="questionText"></h2>
+    <h3 id="questionText"></h3>
 
     <div class="answers" id="answers"></div>
 
   </div>
 
-  <div id="feedback" class="feedback hidden" aria-live="polite"></div>
+  <div id="feedback" class="feedback hidden" aria-live="polite">
 
-  <button class="main-button hidden" id="nextButton" type="button">
+    <h3 id="feedbackTitle"></h3>
 
-    Question suivante
+    <p id="feedbackText"></p>
 
-  </button>
+    <p><strong>Référence biblique :</strong> <span id="feedbackReference"></span></p>
 
-</section>
+    <div class="center">
 
-<section class="result hidden" id="result" aria-live="polite">
+      <button type="button" id="nextButton" onclick="nextQuestion()">
 
-  <div class="hero-symbol">🏆</div>
+        Question suivante
 
-  <h2>Mission terminée !</h2>
+      </button>
 
-  <p id="finalScore"></p>
+    </div>
 
-  <p id="finalMessage"></p>
-
-  <button class="main-button" id="restartButton" type="button">
-
-    Recommencer la mission
-
-  </button>
+  </div>
 
 </section>
 
-<section class="navigation">
+<section id="result" class="hidden" aria-live="polite">
 
-  <h2>Continuer l'aventure</h2>
+  <h2>Défi terminé !</h2>
 
-  <a href="aventures.html">Retour aux aventures</a>
+  <p class="score" id="finalScore"></p>
 
-  <a href="univers.html">Retour à l'univers</a>
+  <p class="center" id="resultMessage"></p>
+
+  <div class="lesson">
+
+    <h3>Continue à découvrir la Bible</h3>
+
+    <p>
+
+      Chaque question est une occasion d'apprendre.
+
+      Le plus important n'est pas seulement le score,
+
+      mais de grandir dans la connaissance de la Parole de Dieu.
+
+    </p>
+
+  </div>
+
+  <div class="center">
+
+    <button type="button" onclick="restartGame()">
+
+      Rejouer ce niveau
+
+    </button>
+
+    <button type="button" onclick="chooseLevel()">
+
+      Choisir un autre niveau
+
+    </button>
+
+  </div>
 
 </section>
+
+<section>
+
+  <h2>Une parole à retenir</h2>
+
+  <blockquote class="center">
+
+    « Ta parole est une lampe à mes pieds,
+
+    et une lumière sur mon sentier. »
+
+  </blockquote>
+
+  <p class="center"><strong>Psaume 119:105</strong></p>
+
+</section>
+
+<div class="navigation">
+
+  <h3>Continuer l'aventure</h3>
+
+  <a class="nav-button" href="aventures.html">Retour aux aventures</a>
+
+  <a class="nav-button" href="univers.html">Retour à l'univers</a>
+
+</div>
 
 </main>
 
 <footer>
 
-  <p>La Parole Vivante — Découvrir, apprendre et grandir dans la foi.</p>
+  <p>✨ La Parole Vivante — Découvrir la Bible ensemble ✨</p>
 
 </footer>
 
@@ -506,111 +726,275 @@ footer {
 
 <script>
 
-const questions = [
+const questions = {
 
-  {
+  debutant: [
 
-    question: "Qui a construit une arche pour sauver sa famille et les animaux ?",
+    {
 
-    answers: ["Abraham", "Noé", "Moïse"],
+      question: "Qui a construit une arche pour échapper au déluge ?",
 
-    correct: 1,
+      answers: ["Abraham", "Noé", "Moïse"],
 
-    explanation: "Noé a construit une arche selon les instructions de Dieu. Tu peux lire cette histoire dans Genèse 6 à 9."
+      correct: 1,
 
-  },
+      explanation: "Dieu demanda à Noé de construire une arche pour sauver sa famille et les animaux du déluge.",
 
-  {
+      reference: "Genèse 6 à 9"
 
-    question: "En combien de jours Dieu a-t-il créé le monde, avant de se reposer le septième jour ?",
+    },
 
-    answers: ["Six jours", "Sept jours", "Douze jours"],
+    {
 
-    correct: 0,
+      question: "En combien de jours Dieu accomplit-il l'œuvre de la création avant de se reposer le septième jour ?",
 
-    explanation: "Selon Genèse 1 et 2, Dieu a créé le monde en six jours et s'est reposé le septième jour."
+      answers: ["Trois jours", "Six jours", "Sept jours"],
 
-  },
+      correct: 1,
 
-  {
+      explanation: "Le récit de la Genèse présente Dieu créant le monde en six jours et se reposant le septième jour.",
 
-    question: "Qui a conduit le peuple d'Israël hors d'Égypte ?",
+      reference: "Genèse 1:1 à 2:3"
 
-    answers: ["David", "Josué", "Moïse"],
+    },
 
-    correct: 2,
+    {
 
-    explanation: "Dieu a choisi Moïse pour conduire les Israélites hors d'Égypte. Lis Exode 3 et la suite du récit."
+      question: "Qui a conduit le peuple d'Israël hors d'Égypte ?",
 
-  },
+      answers: ["Moïse", "David", "Salomon"],
 
-  {
+      correct: 0,
 
-    question: "Quel jeune berger a affronté Goliath ?",
+      explanation: "Dieu a appelé Moïse pour conduire les Israélites hors de l'esclavage en Égypte.",
 
-    answers: ["David", "Joseph", "Caleb"],
+      reference: "Exode 3 et Exode 12 à 14"
 
-    correct: 0,
+    },
 
-    explanation: "David a affronté Goliath avec confiance en Dieu. Cette histoire se trouve dans 1 Samuel 17."
+    {
 
-  },
+      question: "Quel jeune berger a affronté le géant Goliath ?",
 
-  {
+      answers: ["Joseph", "Samuel", "David"],
 
-    question: "Qui a succédé à Moïse pour conduire le peuple d'Israël ?",
+      correct: 2,
 
-    answers: ["Aaron", "Josué", "Salomon"],
+      explanation: "David a affronté Goliath avec confiance en Dieu, et il l'a vaincu.",
 
-    correct: 1,
+      reference: "1 Samuel 17"
 
-    explanation: "Josué a reçu la mission de conduire le peuple après Moïse. Tu peux lire ce récit dans Josué 1."
+    },
 
-  }
+    {
 
-];
+      question: "Qui a succédé à Moïse pour conduire le peuple d'Israël ?",
+
+      answers: ["Caleb", "Josué", "Aaron"],
+
+      correct: 1,
+
+      explanation: "Dieu a choisi Josué pour conduire le peuple après la mort de Moïse.",
+
+      reference: "Josué 1:1-9"
+
+    }
+
+  ],
+
+  intermediaire: [
+
+    {
+
+      question: "Quel fils de Jacob a été vendu par ses frères et emmené en Égypte ?",
+
+      answers: ["Benjamin", "Joseph", "Ruben"],
+
+      correct: 1,
+
+      explanation: "Les frères de Joseph l'ont vendu. Il est finalement devenu un personnage important en Égypte.",
+
+      reference: "Genèse 37 et Genèse 41"
+
+    },
+
+    {
+
+      question: "Quel événement a permis aux Israélites de traverser la mer à pied sec ?",
+
+      answers: ["La mer s'est ouverte", "Un pont a été construit", "Un bateau les a transportés"],
+
+      correct: 0,
+
+      explanation: "Dieu a ouvert un chemin au milieu de la mer, permettant au peuple de traverser à pied sec.",
+
+      reference: "Exode 14:21-22"
+
+    },
+
+    {
+
+      question: "Comment s'appelait la femme qui a choisi de rester avec sa belle-mère Naomi ?",
+
+      answers: ["Esther", "Ruth", "Débora"],
+
+      correct: 1,
+
+      explanation: "Ruth a choisi de rester auprès de Naomi et de partir avec elle vers Bethléhem.",
+
+      reference: "Ruth 1:14-18"
+
+    },
+
+    {
+
+      question: "Dans quelle fosse Daniel a-t-il été jeté ?",
+
+      answers: ["Une fosse aux lions", "Une fosse aux serpents", "Une fosse aux ours"],
+
+      correct: 0,
+
+      explanation: "Daniel a été jeté dans une fosse aux lions, mais Dieu a envoyé son ange pour fermer la gueule des lions.",
+
+      reference: "Daniel 6"
+
+    },
+
+    {
+
+      question: "Qui a annoncé aux femmes que Jésus était ressuscité ?",
+
+      answers: ["Les soldats", "Les anges", "Les disciples de Jean"],
+
+      correct: 1,
+
+      explanation: "Les récits des Évangiles rapportent que des anges ont annoncé aux femmes que Jésus était ressuscité.",
+
+      reference: "Matthieu 28:1-7 ; Luc 24:1-8"
+
+    }
+
+  ],
+
+  avance: [
+
+    {
+
+      question: "Quel roi de Salem est présenté comme prêtre du Dieu Très-Haut et bénit Abraham ?",
+
+      answers: ["Abimélec", "Melchisédek", "Saül"],
+
+      correct: 1,
+
+      explanation: "Melchisédek, roi de Salem et prêtre du Dieu Très-Haut, a béni Abraham après son retour de victoire.",
+
+      reference: "Genèse 14:17-20"
+
+    },
+
+    {
+
+      question: "Combien d'hommes Gédéon a-t-il gardés pour combattre les Madianites ?",
+
+      answers: ["300", "1 000", "10 000"],
+
+      correct: 0,
+
+      explanation: "Dieu a réduit l'armée de Gédéon à 300 hommes afin de montrer que la victoire venait de Lui.",
+
+      reference: "Juges 7:1-8"
+
+    },
+
+    {
+
+      question: "Quel roi a lancé une réforme après la découverte du livre de la loi dans le Temple ?",
+
+      answers: ["Ézéchias", "Josias", "Roboam"],
+
+      correct: 1,
+
+      explanation: "Sous le règne de Josias, le livre de la loi a été retrouvé dans le Temple. Le roi a ensuite renouvelé son engagement envers Dieu.",
+
+      reference: "2 Rois 22 à 23"
+
+    },
+
+    {
+
+      question: "Sur quelle route Saul se rendait-il lorsqu'il a rencontré Jésus ?",
+
+      answers: ["La route de Jéricho", "La route de Damas", "La route de Bethléhem"],
+
+      correct: 1,
+
+      explanation: "Saul se rendait à Damas lorsqu'une lumière venant du ciel l'a entouré et que Jésus lui a parlé.",
+
+      reference: "Actes 9:1-9"
+
+    },
+
+    {
+
+      question: "Quelle femme, marchande de pourpre, a accueilli Paul et ses compagnons chez elle ?",
+
+      answers: ["Lydie", "Priscille", "Phoebé"],
+
+      correct: 0,
+
+      explanation: "Lydie, marchande de pourpre de la ville de Thyatire, a cru au message de Paul et a accueilli les missionnaires chez elle.",
+
+      reference: "Actes 16:11-15"
+
+    }
+
+  ]
+
+};
+
+const levelNames = {
+
+  debutant: "🌱 Niveau débutant",
+
+  intermediaire: "⭐ Niveau intermédiaire",
+
+  avance: "🏆 Niveau avancé"
+
+};
+
+let currentLevel = "debutant";
 
 let currentQuestion = 0;
 
 let score = 0;
 
+let selectedQuestions = [];
+
 let answered = false;
 
-const welcome = document.getElementById("welcome");
+function startGame(level) {
 
-const game = document.getElementById("game");
+  currentLevel = level;
 
-const result = document.getElementById("result");
-
-const questionText = document.getElementById("questionText");
-
-const answers = document.getElementById("answers");
-
-const feedback = document.getElementById("feedback");
-
-const nextButton = document.getElementById("nextButton");
-
-const scoreDisplay = document.getElementById("score");
-
-const questionNumber = document.getElementById("questionNumber");
-
-const progressFill = document.getElementById("progressFill");
-
-const progressTrack = document.getElementById("progressTrack");
-
-function startGame() {
+  selectedQuestions = questions[level];
 
   currentQuestion = 0;
 
   score = 0;
 
-  welcome.classList.add("hidden");
+  answered = false;
 
-  result.classList.add("hidden");
+  document.getElementById("selection").classList.add("hidden");
 
-  game.classList.remove("hidden");
+  document.getElementById("result").classList.add("hidden");
+
+  document.getElementById("game").classList.remove("hidden");
+
+  document.getElementById("levelTitle").textContent = levelNames[level];
 
   showQuestion();
+
+  document.getElementById("game").scrollIntoView({ behavior: "smooth" });
 
 }
 
@@ -618,25 +1002,37 @@ function showQuestion() {
 
   answered = false;
 
-  const q = questions[currentQuestion];
+  const q = selectedQuestions[currentQuestion];
 
-  questionNumber.textContent = currentQuestion + 1;
+  document.getElementById("questionNumber").textContent =
 
-  scoreDisplay.textContent = score;
+    "Question " + (currentQuestion + 1) + " sur " + selectedQuestions.length;
 
-  questionText.textContent = q.question;
+  document.getElementById("scoreDisplay").textContent =
 
-  answers.innerHTML = "";
+    "Score : " + score;
 
-  feedback.classList.add("hidden");
+  document.getElementById("questionText").textContent =
 
-  nextButton.classList.add("hidden");
+    q.question;
 
-  progressFill.style.width =
+  document.getElementById("progressFill").style.width =
 
-    (currentQuestion / questions.length * 100) + "%";
+    (currentQuestion / selectedQuestions.length * 100) + "%";
 
-  progressTrack.setAttribute("aria-valuenow", currentQuestion);
+  document.getElementById("progressBar").setAttribute(
+
+    "aria-valuenow",
+
+    currentQuestion
+
+  );
+
+  document.getElementById("feedback").classList.add("hidden");
+
+  const answersContainer = document.getElementById("answers");
+
+  answersContainer.innerHTML = "";
 
   q.answers.forEach((answer, index) => {
 
@@ -648,33 +1044,29 @@ function showQuestion() {
 
     button.textContent = answer;
 
-    button.addEventListener("click", () => {
+    button.onclick = () => checkAnswer(index, button);
 
-      checkAnswer(index, button);
-
-    });
-
-    answers.appendChild(button);
+    answersContainer.appendChild(button);
 
   });
 
 }
 
-function checkAnswer(selected, selectedButton) {
+function checkAnswer(index, selectedButton) {
 
   if (answered) return;
 
   answered = true;
 
-  const q = questions[currentQuestion];
+  const q = selectedQuestions[currentQuestion];
 
-  const buttons = answers.querySelectorAll("button");
+  const buttons = document.querySelectorAll(".answer-button");
 
-  buttons.forEach((button, index) => {
+  buttons.forEach((button, i) => {
 
     button.disabled = true;
 
-    if (index === q.correct) {
+    if (i === q.correct) {
 
       button.classList.add("correct");
 
@@ -682,37 +1074,45 @@ function checkAnswer(selected, selectedButton) {
 
   });
 
-  if (selected === q.correct) {
+  const feedbackTitle = document.getElementById("feedbackTitle");
+
+  if (index === q.correct) {
 
     score++;
 
-    feedback.textContent = "Bravo ! Bonne réponse ! ⭐ " + q.explanation;
+    feedbackTitle.textContent = "👏 Bravo ! Bonne réponse !";
 
   } else {
 
-    selectedButton.classList.add("wrong");
+    selectedButton.classList.add("incorrect");
 
-    feedback.textContent =
-
-      "Ce n'est pas la bonne réponse. La bonne réponse était : " +
-
-      q.answers[q.correct] + ". " + q.explanation;
+    feedbackTitle.textContent = "Continue à apprendre !";
 
   }
 
-  scoreDisplay.textContent = score;
+  document.getElementById("scoreDisplay").textContent =
 
-  feedback.classList.remove("hidden");
+    "Score : " + score;
+
+  document.getElementById("feedbackText").textContent =
+
+    q.explanation;
+
+  document.getElementById("feedbackReference").textContent =
+
+    q.reference;
+
+  document.getElementById("feedback").classList.remove("hidden");
+
+  const nextButton = document.getElementById("nextButton");
 
   nextButton.textContent =
 
-    currentQuestion === questions.length - 1
+    currentQuestion === selectedQuestions.length - 1
 
       ? "Voir mon résultat"
 
       : "Question suivante";
-
-  nextButton.classList.remove("hidden");
 
 }
 
@@ -720,7 +1120,7 @@ function nextQuestion() {
 
   currentQuestion++;
 
-  if (currentQuestion < questions.length) {
+  if (currentQuestion < selectedQuestions.length) {
 
     showQuestion();
 
@@ -734,43 +1134,57 @@ function nextQuestion() {
 
 function showResult() {
 
-  game.classList.add("hidden");
+  document.getElementById("game").classList.add("hidden");
 
-  result.classList.remove("hidden");
+  document.getElementById("result").classList.remove("hidden");
 
-  progressFill.style.width = "100%";
+  document.getElementById("progressFill").style.width = "100%";
 
-  progressTrack.setAttribute("aria-valuenow", questions.length);
+  document.getElementById("progressBar").setAttribute("aria-valuenow", 5);
 
   document.getElementById("finalScore").textContent =
 
-    "Ton score : " + score + " / " + questions.length;
+    score + " / " + selectedQuestions.length;
 
   let message = "";
 
   if (score === 5) {
 
-    message = "Excellent ! Tu as répondu correctement à toutes les questions !";
+    message = "Magnifique ! Tu as répondu correctement à toutes les questions !";
 
   } else if (score >= 3) {
 
-    message = "Bravo ! Tu progresses dans ta découverte de la Bible !";
+    message = "Très bien ! Tu progresses dans ta découverte de la Bible.";
 
   } else {
 
-    message = "Continue à découvrir les histoires bibliques. Tu peux réessayer !";
+    message = "Bravo d'avoir participé ! Continue à lire la Bible et à apprendre.";
 
   }
 
-  document.getElementById("finalMessage").textContent = message;
+  document.getElementById("resultMessage").textContent = message;
+
+  document.getElementById("result").scrollIntoView({ behavior: "smooth" });
 
 }
 
-document.getElementById("startButton").addEventListener("click", startGame);
+function restartGame() {
 
-nextButton.addEventListener("click", nextQuestion);
+  startGame(currentLevel);
 
-document.getElementById("restartButton").addEventListener("click", startGame);
+}
+
+function chooseLevel() {
+
+  document.getElementById("game").classList.add("hidden");
+
+  document.getElementById("result").classList.add("hidden");
+
+  document.getElementById("selection").classList.remove("hidden");
+
+  document.getElementById("selection").scrollIntoView({ behavior: "smooth" });
+
+}
 
 </script>
 
