@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Participe au grand défi biblique de La Parole Vivante.">
+
+<title>Le grand défi biblique - La Parole Vivante</title>
+
+<style>
+
+* {
+
+  box-sizing: border-box;
+
+}
+
+html {
+
+  scroll-behavior: smooth;
+
+}
+
+body {
+
+  margin: 0;
+
+  padding: 25px 15px 40px;
+
+  min-height: 100vh;
+
+  background: linear-gradient(180deg, #fffdf6, #f7ebc9);
+
+  color: #493719;
+
+  font-family: Georgia, serif;
+
+  line-height: 1.7;
+
+  text-align: center;
+
+}
+
+.skip-link {
+
+  position: absolute;
+
+  top: -100px;
+
+  left: 15px;
+
+  padding: 12px;
+
+  background: #fff;
+
+  color: #493719;
+
+  z-index: 10;
+
+}
+
+.skip-link:focus {
+
+  top: 10px;
+
+}
+
+.container {
+
+  max-width: 800px;
+
+  margin: auto;
+
+}
+
+header {
+
+  margin: 15px auto 30px;
+
+}
+
+.brand {
+
+  color: #bd872c;
+
+  font-weight: bold;
+
+  letter-spacing: 2px;
+
+}
+
+h1 {
+
+  color: #bd872c;
+
+  font-size: clamp(2rem, 7vw, 2.8rem);
+
+  line-height: 1.3;
+
+}
+
+.subtitle {
+
+  font-style: italic;
+
+}
+
+.hero,
+
+.game,
+
+.result,
+
+.navigation {
+
+  margin: 25px 0;
+
+  padding: 25px 20px;
+
+  border: 2px solid #e3ad43;
+
+  border-radius: 25px;
+
+  background: #fffdfb;
+
+  box-shadow: 0 5px 18px #7a5a2512;
+
+}
+
+.hero {
+
+  background: linear-gradient(145deg, #fff8e9, #f4dfad);
+
+}
+
+.hero-symbol {
+
+  font-size: 3.5rem;
+
+}
+
+h2 {
+
+  color: #bd872c;
+
+}
+
+.progress {
+
+  margin: 20px 0;
+
+  font-weight: bold;
+
+}
+
+.progress-track {
+
+  width: 100%;
+
+  height: 12px;
+
+  overflow: hidden;
+
+  border-radius: 20px;
+
+  background: #eee2c9;
+
+}
+
+.progress-fill {
+
+  height: 100%;
+
+  width: 0%;
+
+  background: #bd872c;
+
+  transition: width 0.3s ease;
+
+}
+
+.question {
+
+  margin: 20px 0;
+
+  padding: 20px;
+
+  border: 1px solid #e3ad43;
+
+  border-radius: 18px;
+
+  background: #fff8e9;
+
+}
+
+.answers {
+
+  display: grid;
+
+  gap: 12px;
+
+  margin-top: 20px;
+
+}
+
+.answer-button,
+
+.main-button {
+
+  width: 100%;
+
+  padding: 14px 18px;
+
+  border: 2px solid #bd872c;
+
+  border-radius: 18px;
+
+  background: #fffdfb;
+
+  color: #493719;
+
+  font-family: Georgia, serif;
+
+  font-size: 1rem;
+
+  cursor: pointer;
+
+}
+
+.answer-button:hover:not(:disabled) {
+
+  background: #fff0ca;
+
+}
+
+.answer-button:disabled {
+
+  cursor: default;
+
+  opacity: 1;
+
+}
+
+.answer-button.correct {
+
+  background: #e3f3df;
+
+  border-color: #4c8a45;
+
+}
+
+.answer-button.wrong {
+
+  background: #f9e2df;
+
+  border-color: #b94b3c;
+
+}
+
+.main-button {
+
+  margin-top: 18px;
+
+  background: #bd872c;
+
+  color: white;
+
+  font-weight: bold;
+
+}
+
+.main-button:hover {
+
+  background: #94651b;
+
+}
+
+button:focus-visible,
+
+a:focus-visible {
+
+  outline: 3px solid #493719;
+
+  outline-offset: 4px;
+
+}
+
+.feedback {
+
+  margin-top: 20px;
+
+  padding: 15px;
+
+  border-radius: 15px;
+
+  background: #fff8e9;
+
+  border-left: 4px solid #bd872c;
+
+  text-align: left;
+
+}
+
+.hidden {
+
+  display: none;
+
+}
+
+.result {
+
+  background: #fff8e9;
+
+}
+
+.navigation a {
+
+  display: inline-block;
+
+  margin: 8px;
+
+  padding: 12px 22px;
+
+  border-radius: 25px;
+
+  background: #bd872c;
+
+  color: white;
+
+  text-decoration: none;
+
+}
+
+footer {
+
+  margin-top: 35px;
+
+  color: #806b48;
+
+  font-size: 0.9rem;
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  html {
+
+    scroll-behavior: auto;
+
+  }
+
+  *,
+
+  *::before,
+
+  *::after {
+
+    transition: none !important;
+
+  }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<a class="skip-link" href="#contenu">
+
+  Aller au contenu principal
+
+</a>
+
+<div class="container">
+
+<header>
+
+  <p class="brand">✨ LA PAROLE VIVANTE ✨</p>
+
+  <h1>🎮 Le grand défi biblique</h1>
+
+  <p class="subtitle">Mission 1 — À la découverte de la Bible</p>
+
+</header>
+
+<main id="contenu">
+
+<section class="hero" id="welcome">
+
+  <div class="hero-symbol">📖⭐</div>
+
+  <h2>Es-tu prêt pour la mission ?</h2>
+
+  <p>
+
+    Teste tes connaissances sur la Bible !
+
+    Réponds aux questions, découvre les bonnes réponses
+
+    et accumule des points.
+
+  </p>
+
+  <p><strong>5 questions t'attendent !</strong></p>
+
+  <button class="main-button" id="startButton" type="button">
+
+    Commencer la mission
+
+  </button>
+
+</section>
+
+<section class="game hidden" id="game" aria-live="polite">
+
+  <div class="progress">
+
+    Question <span id="questionNumber">1</span> sur 5
+
+    <br>
+
+    ⭐ Score : <span id="score">0</span> point(s)
+
+  </div>
+
+  <div class="progress-track"
+
+       role="progressbar"
+
+       aria-label="Progression de la mission"
+
+       aria-valuemin="0"
+
+       aria-valuemax="5"
+
+       aria-valuenow="0"
+
+       id="progressTrack">
+
+    <div class="progress-fill" id="progressFill"></div>
+
+  </div>
+
+  <div class="question">
+
+    <h2 id="questionText"></h2>
+
+    <div class="answers" id="answers"></div>
+
+  </div>
+
+  <div id="feedback" class="feedback hidden" aria-live="polite"></div>
+
+  <button class="main-button hidden" id="nextButton" type="button">
+
+    Question suivante
+
+  </button>
+
+</section>
+
+<section class="result hidden" id="result" aria-live="polite">
+
+  <div class="hero-symbol">🏆</div>
+
+  <h2>Mission terminée !</h2>
+
+  <p id="finalScore"></p>
+
+  <p id="finalMessage"></p>
+
+  <button class="main-button" id="restartButton" type="button">
+
+    Recommencer la mission
+
+  </button>
+
+</section>
+
+<section class="navigation">
+
+  <h2>Continuer l'aventure</h2>
+
+  <a href="aventures.html">Retour aux aventures</a>
+
+  <a href="univers.html">Retour à l'univers</a>
+
+</section>
+
+</main>
+
+<footer>
+
+  <p>La Parole Vivante — Découvrir, apprendre et grandir dans la foi.</p>
+
+</footer>
+
+</div>
+
+<script>
+
+const questions = [
+
+  {
+
+    question: "Qui a construit une arche pour sauver sa famille et les animaux ?",
+
+    answers: ["Abraham", "Noé", "Moïse"],
+
+    correct: 1,
+
+    explanation: "Noé a construit une arche selon les instructions de Dieu. Tu peux lire cette histoire dans Genèse 6 à 9."
+
+  },
+
+  {
+
+    question: "En combien de jours Dieu a-t-il créé le monde, avant de se reposer le septième jour ?",
+
+    answers: ["Six jours", "Sept jours", "Douze jours"],
+
+    correct: 0,
+
+    explanation: "Selon Genèse 1 et 2, Dieu a créé le monde en six jours et s'est reposé le septième jour."
+
+  },
+
+  {
+
+    question: "Qui a conduit le peuple d'Israël hors d'Égypte ?",
+
+    answers: ["David", "Josué", "Moïse"],
+
+    correct: 2,
+
+    explanation: "Dieu a choisi Moïse pour conduire les Israélites hors d'Égypte. Lis Exode 3 et la suite du récit."
+
+  },
+
+  {
+
+    question: "Quel jeune berger a affronté Goliath ?",
+
+    answers: ["David", "Joseph", "Caleb"],
+
+    correct: 0,
+
+    explanation: "David a affronté Goliath avec confiance en Dieu. Cette histoire se trouve dans 1 Samuel 17."
+
+  },
+
+  {
+
+    question: "Qui a succédé à Moïse pour conduire le peuple d'Israël ?",
+
+    answers: ["Aaron", "Josué", "Salomon"],
+
+    correct: 1,
+
+    explanation: "Josué a reçu la mission de conduire le peuple après Moïse. Tu peux lire ce récit dans Josué 1."
+
+  }
+
+];
+
+let currentQuestion = 0;
+
+let score = 0;
+
+let answered = false;
+
+const welcome = document.getElementById("welcome");
+
+const game = document.getElementById("game");
+
+const result = document.getElementById("result");
+
+const questionText = document.getElementById("questionText");
+
+const answers = document.getElementById("answers");
+
+const feedback = document.getElementById("feedback");
+
+const nextButton = document.getElementById("nextButton");
+
+const scoreDisplay = document.getElementById("score");
+
+const questionNumber = document.getElementById("questionNumber");
+
+const progressFill = document.getElementById("progressFill");
+
+const progressTrack = document.getElementById("progressTrack");
+
+function startGame() {
+
+  currentQuestion = 0;
+
+  score = 0;
+
+  welcome.classList.add("hidden");
+
+  result.classList.add("hidden");
+
+  game.classList.remove("hidden");
+
+  showQuestion();
+
+}
+
+function showQuestion() {
+
+  answered = false;
+
+  const q = questions[currentQuestion];
+
+  questionNumber.textContent = currentQuestion + 1;
+
+  scoreDisplay.textContent = score;
+
+  questionText.textContent = q.question;
+
+  answers.innerHTML = "";
+
+  feedback.classList.add("hidden");
+
+  nextButton.classList.add("hidden");
+
+  progressFill.style.width =
+
+    (currentQuestion / questions.length * 100) + "%";
+
+  progressTrack.setAttribute("aria-valuenow", currentQuestion);
+
+  q.answers.forEach((answer, index) => {
+
+    const button = document.createElement("button");
+
+    button.type = "button";
+
+    button.className = "answer-button";
+
+    button.textContent = answer;
+
+    button.addEventListener("click", () => {
+
+      checkAnswer(index, button);
+
+    });
+
+    answers.appendChild(button);
+
+  });
+
+}
+
+function checkAnswer(selected, selectedButton) {
+
+  if (answered) return;
+
+  answered = true;
+
+  const q = questions[currentQuestion];
+
+  const buttons = answers.querySelectorAll("button");
+
+  buttons.forEach((button, index) => {
+
+    button.disabled = true;
+
+    if (index === q.correct) {
+
+      button.classList.add("correct");
+
+    }
+
+  });
+
+  if (selected === q.correct) {
+
+    score++;
+
+    feedback.textContent = "Bravo ! Bonne réponse ! ⭐ " + q.explanation;
+
+  } else {
+
+    selectedButton.classList.add("wrong");
+
+    feedback.textContent =
+
+      "Ce n'est pas la bonne réponse. La bonne réponse était : " +
+
+      q.answers[q.correct] + ". " + q.explanation;
+
+  }
+
+  scoreDisplay.textContent = score;
+
+  feedback.classList.remove("hidden");
+
+  nextButton.textContent =
+
+    currentQuestion === questions.length - 1
+
+      ? "Voir mon résultat"
+
+      : "Question suivante";
+
+  nextButton.classList.remove("hidden");
+
+}
+
+function nextQuestion() {
+
+  currentQuestion++;
+
+  if (currentQuestion < questions.length) {
+
+    showQuestion();
+
+  } else {
+
+    showResult();
+
+  }
+
+}
+
+function showResult() {
+
+  game.classList.add("hidden");
+
+  result.classList.remove("hidden");
+
+  progressFill.style.width = "100%";
+
+  progressTrack.setAttribute("aria-valuenow", questions.length);
+
+  document.getElementById("finalScore").textContent =
+
+    "Ton score : " + score + " / " + questions.length;
+
+  let message = "";
+
+  if (score === 5) {
+
+    message = "Excellent ! Tu as répondu correctement à toutes les questions !";
+
+  } else if (score >= 3) {
+
+    message = "Bravo ! Tu progresses dans ta découverte de la Bible !";
+
+  } else {
+
+    message = "Continue à découvrir les histoires bibliques. Tu peux réessayer !";
+
+  }
+
+  document.getElementById("finalMessage").textContent = message;
+
+}
+
+document.getElementById("startButton").addEventListener("click", startGame);
+
+nextButton.addEventListener("click", nextQuestion);
+
+document.getElementById("restartButton").addEventListener("click", startGame);
+
+</script>
+
+</body>
+
+</html>
