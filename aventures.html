@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Découvre les aventures bibliques : jeux, missions, défis et aventures à partager avec le monde entier.">
+
+  <title>Les Aventures bibliques - La Parole Vivante</title>
+
+  <style>
+
+    * {
+
+      box-sizing: border-box;
+
+    }
+
+    html {
+
+      scroll-behavior: smooth;
+
+    }
+
+    body {
+
+      margin: 0;
+
+      padding: 30px 18px 40px;
+
+      min-height: 100vh;
+
+      background:
+
+        radial-gradient(circle at top, #263f69 0%, transparent 45%),
+
+        linear-gradient(180deg, #071a38, #142e52);
+
+      color: white;
+
+      font-family: Georgia, serif;
+
+      text-align: center;
+
+      line-height: 1.7;
+
+    }
+
+    .skip-link {
+
+      position: absolute;
+
+      top: -100px;
+
+      left: 15px;
+
+      padding: 12px 18px;
+
+      background: #ffe6a1;
+
+      color: #071a38;
+
+      border-radius: 10px;
+
+      z-index: 10;
+
+    }
+
+    .skip-link:focus {
+
+      top: 15px;
+
+    }
+
+    header {
+
+      max-width: 850px;
+
+      margin: 20px auto 40px;
+
+    }
+
+    .brand {
+
+      color: #ffe6a1;
+
+      font-weight: bold;
+
+      letter-spacing: 2px;
+
+    }
+
+    h1 {
+
+      color: #ffe6a1;
+
+      font-size: clamp(2rem, 7vw, 3rem);
+
+      line-height: 1.25;
+
+      text-shadow: 0 0 18px #ffe6a155;
+
+    }
+
+    .subtitle {
+
+      color: #f5e8c7;
+
+      font-size: clamp(1.05rem, 4vw, 1.3rem);
+
+    }
+
+    main {
+
+      max-width: 1050px;
+
+      margin: auto;
+
+    }
+
+    .intro {
+
+      max-width: 750px;
+
+      margin: 0 auto 35px;
+
+      color: #e9edf7;
+
+      font-size: 1.08rem;
+
+    }
+
+    .welcome {
+
+      margin: 25px auto 40px;
+
+      padding: 30px 20px;
+
+      border: 2px solid #d9bd7a;
+
+      border-radius: 28px;
+
+      background: linear-gradient(145deg, #ffffff18, #ffffff08);
+
+      box-shadow: 0 8px 25px #00000025;
+
+    }
+
+    .welcome-symbol {
+
+      font-size: 4rem;
+
+    }
+
+    .welcome h2 {
+
+      color: #ffe6a1;
+
+      font-size: clamp(1.5rem, 5vw, 2rem);
+
+    }
+
+    .cards {
+
+      display: grid;
+
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+
+      gap: 24px;
+
+      align-items: stretch;
+
+    }
+
+    .card {
+
+      display: flex;
+
+      flex-direction: column;
+
+      justify-content: space-between;
+
+      padding: 27px 22px;
+
+      min-height: 250px;
+
+      border: 1px solid #d9bd7a;
+
+      border-radius: 22px;
+
+      background: linear-gradient(145deg, #ffffff18, #ffffff08);
+
+      box-shadow: 0 8px 25px #00000025;
+
+    }
+
+    .card-symbol {
+
+      font-size: 2.8rem;
+
+      margin-bottom: 10px;
+
+    }
+
+    .card h2 {
+
+      margin: 0 0 12px;
+
+      color: #ffe6a1;
+
+      font-size: 1.4rem;
+
+    }
+
+    .card p {
+
+      color: #f2f3f8;
+
+      font-size: 1.02rem;
+
+    }
+
+    .status {
+
+      display: inline-block;
+
+      align-self: center;
+
+      margin-top: 15px;
+
+      padding: 9px 20px;
+
+      border: 1px solid #d9bd7a;
+
+      border-radius: 30px;
+
+      color: #ffe6a1;
+
+      font-size: 0.95rem;
+
+    }
+
+    .values {
+
+      margin: 40px auto 25px;
+
+      padding: 25px;
+
+      border: 1px solid #d9bd7a;
+
+      border-radius: 22px;
+
+      background: #ffffff12;
+
+    }
+
+    .values h2 {
+
+      color: #ffe6a1;
+
+    }
+
+    .values p {
+
+      color: #f2f3f8;
+
+    }
+
+    .back {
+
+      margin-top: 40px;
+
+      padding: 25px;
+
+      border: 1px solid #d9bd7a;
+
+      border-radius: 22px;
+
+      background: #ffffff12;
+
+    }
+
+    .back a {
+
+      display: inline-block;
+
+      margin: 8px;
+
+      padding: 12px 24px;
+
+      border: 1px solid #ffe6a1;
+
+      border-radius: 30px;
+
+      background: #ffe6a1;
+
+      color: #071a38;
+
+      font-weight: bold;
+
+      text-decoration: none;
+
+    }
+
+    .back a:hover {
+
+      background: transparent;
+
+      color: #ffe6a1;
+
+    }
+
+    a:focus-visible {
+
+      outline: 3px solid white;
+
+      outline-offset: 5px;
+
+    }
+
+    footer {
+
+      margin-top: 40px;
+
+      color: #cbd4e5;
+
+      font-size: 0.9rem;
+
+    }
+
+    @media (max-width: 600px) {
+
+      body {
+
+        padding: 20px 15px 35px;
+
+      }
+
+      .card {
+
+        min-height: 220px;
+
+      }
+
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      html {
+
+        scroll-behavior: auto;
+
+      }
+
+      *,
+
+      *::before,
+
+      *::after {
+
+        transition: none !important;
+
+        animation: none !important;
+
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <a class="skip-link" href="#contenu">
+
+    Aller au contenu principal
+
+  </a>
+
+  <header>
+
+    <p class="brand">✨ LA PAROLE VIVANTE ✨</p>
+
+    <h1>🌍 Les Aventures bibliques</h1>
+
+    <p class="subtitle">
+
+      Apprendre, jouer, découvrir et partager la Parole de Dieu.
+
+    </p>
+
+  </header>
+
+  <main id="contenu">
+
+    <section class="welcome">
+
+      <div class="welcome-symbol">📖✨</div>
+
+      <h2>Bienvenue dans les aventures !</h2>
+
+      <p>
+
+        Entre dans un univers de découvertes où les histoires
+
+        de la Bible deviennent des expériences à vivre.
+
+      </p>
+
+      <p>
+
+        Relève des défis, découvre des missions et apprends
+
+        avec des participants du monde entier.
+
+      </p>
+
+    </section>
+
+    <p class="intro">
+
+      Choisis ton aventure et prépare-toi à découvrir
+
+      la Bible d'une nouvelle manière !
+
+    </p>
+
+    <div class="cards">
+
+      <section class="card">
+
+        <div>
+
+          <div class="card-symbol">🎮</div>
+
+          <h2>Les jeux bibliques</h2>
+
+          <p>
+
+            Découvre des jeux amusants pour apprendre
+
+            les histoires et les personnages de la Bible.
+
+          </p>
+
+        </div>
+
+        <span class="status">Bientôt disponible</span>
+
+      </section>
+
+      <section class="card">
+
+        <div>
+
+          <div class="card-symbol">🧩</div>
+
+          <h2>Défis et énigmes</h2>
+
+          <p>
+
+            Résous des énigmes, réponds aux questions
+
+            et relève des défis inspirés de la Bible.
+
+          </p>
+
+        </div>
+
+        <span class="status">Bientôt disponible</span>
+
+      </section>
+
+      <section class="card">
+
+        <div>
+
+          <div class="card-symbol">📜</div>
+
+          <h2>Les missions bibliques</h2>
+
+          <p>
+
+            Pars à la découverte de missions inspirées
+
+            des grandes histoires de la Parole de Dieu.
+
+          </p>
+
+        </div>
+
+        <span class="status">Bientôt disponible</span>
+
+      </section>
+
+      <section class="card">
+
+        <div>
+
+          <div class="card-symbol">🤝</div>
+
+          <h2>Les aventures en équipe</h2>
+
+          <p>
+
+            Apprends à coopérer et à relever des défis
+
+            avec d'autres participants.
+
+          </p>
+
+        </div>
+
+        <span class="status">Bientôt disponible</span>
+
+      </section>
+
+      <section class="card">
+
+        <div>
+
+          <div class="card-symbol">🌍</div>
+
+          <h2>Rencontres internationales</h2>
+
+          <p>
+
+            Découvre des personnes d'autres pays
+
+            et partage des expériences autour de la Bible.
+
+          </p>
+
+        </div>
+
+        <span class="status">Bientôt disponible</span>
+
+      </section>
+
+      <section class="card">
+
+        <div>
+
+          <div class="card-symbol">⭐</div>
+
+          <h2>Les niveaux et découvertes</h2>
+
+          <p>
+
+            Progresse à ton rythme avec des activités
+
+            adaptées aux différents âges.
+
+          </p>
+
+        </div>
+
+        <span class="status">Bientôt disponible</span>
+
+      </section>
+
+    </div>
+
+    <section class="values">
+
+      <h2>❤️ Un univers ouvert à tous</h2>
+
+      <p>
+
+        Les aventures bibliques sont pensées pour être
+
+        gratuites, accessibles et accueillantes pour tous.
+
+      </p>
+
+      <p>
+
+        Chacun doit pouvoir participer dans le respect,
+
+        la bienveillance et la sécurité.
+
+      </p>
+
+    </section>
+
+    <section class="back">
+
+      <h2>✨ Continuer la découverte</h2>
+
+      <a href="univers.html">← Retour à l'univers</a>
+
+      <a href="personnages.html">Découvrir les personnages</a>
+
+    </section>
+
+  </main>
+
+  <footer>
+
+    <p>
+
+      La Parole Vivante — Découvrir, apprendre et grandir dans la foi.
+
+    </p>
+
+  </footer>
+
+</body>
+
+</html>
