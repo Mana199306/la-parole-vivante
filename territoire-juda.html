@@ -10,127 +10,381 @@
 
   <meta name="description" content="Découvre le territoire attribué à la tribu de Juda dans Josué 15.">
 
-  <title>Le territoire de Juda - La Parole Vivante</title>
+  <title>Le territoire de Juda – La Parole Vivante</title>
 
   <style>
 
-    * { box-sizing: border-box; }
+    * {
+
+      box-sizing: border-box;
+
+    }
+
+    html {
+
+      scroll-behavior: smooth;
+
+    }
 
     body {
 
       margin: 0;
 
-      font-family: Arial, sans-serif;
+      padding: 25px 15px 40px;
 
-      background: #f5f1e8;
+      font-family: Georgia, serif;
 
-      color: #302b24;
+      background: linear-gradient(180deg, #fffdf6, #f7ebc9);
+
+      color: #493719;
 
       line-height: 1.7;
 
     }
 
+    a:focus-visible,
+
+    button:focus-visible,
+
+    input:focus-visible {
+
+      outline: 3px solid #bd872c;
+
+      outline-offset: 4px;
+
+    }
+
+    .skip-link {
+
+      position: absolute;
+
+      left: -9999px;
+
+      top: 10px;
+
+      background: #fff;
+
+      color: #493719;
+
+      padding: 12px;
+
+      z-index: 1000;
+
+    }
+
+    .skip-link:focus {
+
+      left: 10px;
+
+    }
+
+    .container {
+
+      max-width: 850px;
+
+      margin: auto;
+
+    }
+
     header {
-
-      background: linear-gradient(135deg, #67442d, #bd9254);
-
-      color: white;
 
       text-align: center;
 
-      padding: 35px 18px;
+      padding: 15px 10px;
 
     }
 
-    main { max-width: 900px; margin: auto; padding: 20px; }
+    header .brand {
+
+      color: #bd872c;
+
+      font-size: 1.05em;
+
+      font-weight: bold;
+
+      letter-spacing: 2px;
+
+    }
+
+    h1 {
+
+      color: #bd872c;
+
+      font-size: 2.2em;
+
+      margin: 12px 0;
+
+    }
+
+    header p {
+
+      font-style: italic;
+
+      margin: 0;
+
+    }
+
+    .hero {
+
+      text-align: center;
+
+      padding: 30px 15px;
+
+      margin: 25px auto;
+
+      border: 9px solid #e3ad43;
+
+      border-radius: 28px;
+
+      background: linear-gradient(145deg, #fff8e9, #f4dfad);
+
+    }
+
+    .hero h2 {
+
+      color: #bd872c;
+
+      margin-top: 0;
+
+    }
 
     section {
 
-      background: white;
+      background: #fffdfb;
 
-      padding: 22px;
+      border: 2px solid #e3ad43;
+
+      border-radius: 30px;
+
+      padding: 25px;
+
+      margin: 30px 0;
+
+      box-shadow: 0 4px 12px #9b762015;
+
+    }
+
+    h2 {
+
+      color: #bd872c;
+
+      margin-top: 0;
+
+    }
+
+    h3 {
+
+      color: #94651b;
+
+    }
+
+    p {
+
+      margin: 12px 0;
+
+    }
+
+    .reference {
+
+      text-align: center;
+
+      font-weight: bold;
+
+      color: #bd872c;
+
+    }
+
+    .lesson {
+
+      background: #fff8e9;
+
+      border: 1px solid #e3ad43;
+
+      padding: 18px;
+
+      border-radius: 18px;
+
+      margin: 18px 0;
+
+    }
+
+    .verse {
+
+      background: #fff8e9;
+
+      border-left: 4px solid #bd872c;
+
+      padding: 15px;
+
+      font-style: italic;
 
       margin: 20px 0;
 
-      border-radius: 14px;
-
-      box-shadow: 0 3px 12px #00000010;
-
     }
 
-    h2 { color: #79542d; }
+    .question {
 
-    .reference { text-align: center; font-weight: bold; color: #79542d; }
+      background: #fff6e3;
 
-    .question { border-top: 1px solid #e6dfd3; padding: 14px 0; }
+      border: 1px solid #e3ad43;
 
-    button, .nav a {
+      border-radius: 18px;
 
-      display: inline-block;
+      padding: 18px;
 
-      background: #79542d;
-
-      color: white;
-
-      border: none;
-
-      border-radius: 9px;
-
-      padding: 12px 17px;
-
-      margin: 5px;
-
-      text-decoration: none;
-
-      font-size: 16px;
-
-      cursor: pointer;
+      margin: 18px 0;
 
     }
-
-    button:hover, .nav a:hover { background: #52391f; }
 
     .answer {
 
       display: block;
 
-      margin: 7px 0;
+      background: #fffdfb;
+
+      border: 1px solid #e3ad43;
+
+      border-radius: 12px;
 
       padding: 10px;
 
-      border: 1px solid #ddd3c4;
-
-      border-radius: 8px;
-
-      background: #faf8f4;
+      margin: 9px 0;
 
       cursor: pointer;
 
     }
 
-    .answer input { margin-right: 8px; }
+    .answer input {
 
-    #resultat { font-weight: bold; margin-top: 15px; }
+      margin-right: 8px;
 
-    .nav { text-align: center; padding: 15px 0 30px; }
+      accent-color: #bd872c;
+
+    }
+
+    button,
+
+    .nav a {
+
+      display: inline-block;
+
+      background: #bd872c;
+
+      color: white;
+
+      border: none;
+
+      border-radius: 25px;
+
+      padding: 12px 20px;
+
+      margin: 7px;
+
+      text-decoration: none;
+
+      font-family: Georgia, serif;
+
+      font-size: 16px;
+
+      cursor: pointer;
+
+      transition: background 0.2s ease;
+
+    }
+
+    button:hover,
+
+    .nav a:hover {
+
+      background: #94651b;
+
+    }
+
+    #resultat {
+
+      font-weight: bold;
+
+      margin-top: 18px;
+
+      color: #79551f;
+
+    }
+
+    .nav-box {
+
+      background: #fff8e9;
+
+      border: 2px solid #e3ad43;
+
+      border-radius: 25px;
+
+      padding: 22px 15px;
+
+      margin: 35px 0;
+
+      text-align: center;
+
+    }
+
+    .nav-box h2 {
+
+      margin-top: 0;
+
+    }
 
     footer {
 
       text-align: center;
 
-      padding: 20px;
+      padding: 20px 10px;
 
-      background: #eee5d7;
+      color: #79551f;
 
-      color: #554633;
+      font-style: italic;
 
     }
 
-    a:focus, button:focus, input:focus {
+    @media (max-width: 600px) {
 
-      outline: 3px solid #d39b36;
+      h1 {
 
-      outline-offset: 3px;
+        font-size: 1.8em;
+
+      }
+
+      section {
+
+        padding: 20px;
+
+      }
+
+      .nav a {
+
+        display: block;
+
+        margin: 12px auto;
+
+        max-width: 280px;
+
+      }
+
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      html {
+
+        scroll-behavior: auto;
+
+      }
+
+      button,
+
+      .nav a {
+
+        transition: none;
+
+      }
 
     }
 
@@ -140,357 +394,493 @@
 
 <body>
 
-<header>
+<a class="skip-link" href="#contenu">Aller au contenu principal</a>
 
-  <h1>Le territoire de Juda</h1>
+<div class="container">
 
-  <p>Un héritage et une place dans le peuple de Dieu</p>
+  <header>
 
-</header>
+    <p class="brand">✨ LA PAROLE VIVANTE ✨</p>
 
-<main>
+    <h1>Le territoire de Juda</h1>
 
-  <section>
+    <p>Un héritage et une place dans le peuple de Dieu</p>
 
-    <p class="reference">Référence biblique : Josué 15:1-63</p>
+  </header>
 
-    <h2>1. Une part pour la tribu de Juda</h2>
+  <div class="hero">
 
-    <p>
-
-      Après avoir reçu Hébron, Caleb et les autres familles
-
-      de la tribu de Juda prirent connaissance de leur héritage.
-
-      Le pays devait être réparti entre les tribus d'Israël,
-
-      selon les instructions données par Dieu.
-
-    </p>
+    <h2>Un héritage pour une tribu</h2>
 
     <p>
 
-      Josué 15 décrit les limites du territoire attribué à Juda,
+      Découvrons comment le territoire de Juda fut réparti
 
-      ainsi que les nombreuses villes qui s'y trouvaient.
-
-    </p>
-
-  </section>
-
-  <section>
-
-    <h2>2. Les frontières du territoire</h2>
-
-    <p>
-
-      Le territoire de Juda était situé dans la partie sud
-
-      du pays de Canaan. Le chapitre décrit ses frontières :
-
-      au sud, à l'est, au nord et à l'ouest.
+      et ce que cet héritage nous enseigne aujourd'hui.
 
     </p>
 
-    <p>
-
-      Ces descriptions permettaient de distinguer la part
-
-      de Juda de celles des autres tribus.
-
-    </p>
-
-  </section>
-
-  <section>
-
-    <h2>3. Les villes de Juda</h2>
-
-    <p>
-
-      Le chapitre énumère de nombreuses villes et leurs villages.
-
-      On y trouve notamment des villes situées dans le Néguev,
-
-      dans la région montagneuse, dans les plaines et dans le désert.
-
-    </p>
-
-    <p>
-
-      Cette longue liste montre l'étendue et la diversité
-
-      du territoire attribué à Juda.
-
-    </p>
-
-  </section>
-
-  <section>
-
-    <h2>4. Caleb et Debir</h2>
-
-    <p>
-
-      Le récit revient sur Caleb, qui avait déjà reçu Hébron.
-
-      Il annonça que celui qui prendrait Debir recevrait
-
-      sa fille Aksa pour épouse.
-
-    </p>
-
-    <p>
-
-      Otniel, fils de Kenaz et parent de Caleb, prit la ville.
-
-      Caleb donna alors Aksa en mariage à Otniel.
-
-    </p>
-
-    <p>
-
-      Aksa demanda ensuite à son père une bénédiction
-
-      et des sources d'eau pour les terres qu'elle avait reçues.
-
-      Caleb lui accorda des sources supérieures et inférieures.
-
-    </p>
-
-  </section>
-
-  <section>
-
-    <h2>5. Jérusalem dans le territoire de Juda</h2>
-
-    <p>
-
-      Le chapitre mentionne également Jérusalem parmi les villes
-
-      associées au territoire de Juda.
-
-    </p>
-
-    <p>
-
-      Il précise toutefois que les habitants de Jérusalem,
-
-      les Jébusiens, ne furent pas délogés par les hommes de Juda
-
-      et continuèrent à vivre avec eux.
-
-    </p>
-
-  </section>
-
-  <section>
-
-    <h2>6. Ce que nous apprenons</h2>
-
-    <ul>
-
-      <li>Chaque tribu avait une place dans le partage du pays.</li>
-
-      <li>Un héritage implique aussi des responsabilités.</li>
-
-      <li>Les familles et les générations participent à l'histoire.</li>
-
-      <li>Il est important de demander ce dont nous avons besoin avec confiance.</li>
-
-      <li>La Bible nous invite à lire attentivement même les passages qui énumèrent des noms et des lieux.</li>
-
-    </ul>
-
-  </section>
-
-  <section>
-
-    <h2>7. Une leçon selon ton âge</h2>
-
-    <h3>Pour les plus jeunes</h3>
-
-    <p>
-
-      Chaque famille et chaque personne a sa place.
-
-      Nous pouvons apprendre à respecter celle des autres.
-
-    </p>
-
-    <h3>Pour les adolescents</h3>
-
-    <p>
-
-      Comme les familles de Juda, nous avons des responsabilités.
-
-      Apprenons à prendre soin de ce qui nous est confié.
-
-    </p>
-
-    <h3>Pour les adultes</h3>
-
-    <p>
-
-      Ce chapitre rappelle l'importance de transmettre un héritage,
-
-      de prendre soin de sa famille et de respecter les engagements.
-
-    </p>
-
-  </section>
-
-  <section>
-
-    <h2>8. Questions pour réfléchir</h2>
-
-    <ol>
-
-      <li>Quelle tribu reçoit le territoire décrit dans ce chapitre ?</li>
-
-      <li>Dans quelle partie du pays de Canaan se trouvait Juda ?</li>
-
-      <li>Qui prit la ville de Debir ?</li>
-
-      <li>Que demanda Aksa à son père ?</li>
-
-      <li>Quelle leçon retiens-tu de ce partage du territoire ?</li>
-
-    </ol>
-
-  </section>
-
-  <section>
-
-    <h2>9. Petit quiz</h2>
-
-    <p>Choisis une réponse pour chaque question.</p>
-
-    <form id="quiz">
-
-      <div class="question">
-
-        <p><strong>1. Quelle tribu reçoit son territoire ?</strong></p>
-
-        <label class="answer"><input type="radio" name="q1" value="a"> Juda</label>
-
-        <label class="answer"><input type="radio" name="q1" value="b"> Benjamin</label>
-
-        <label class="answer"><input type="radio" name="q1" value="c"> Dan</label>
-
-      </div>
-
-      <div class="question">
-
-        <p><strong>2. Où se trouvait principalement ce territoire ?</strong></p>
-
-        <label class="answer"><input type="radio" name="q2" value="a"> Au nord du pays</label>
-
-        <label class="answer"><input type="radio" name="q2" value="b"> Au sud du pays</label>
-
-        <label class="answer"><input type="radio" name="q2" value="c"> À l'est du Jourdain</label>
-
-      </div>
-
-      <div class="question">
-
-        <p><strong>3. Qui prit la ville de Debir ?</strong></p>
-
-        <label class="answer"><input type="radio" name="q3" value="a"> Josué</label>
-
-        <label class="answer"><input type="radio" name="q3" value="b"> Caleb</label>
-
-        <label class="answer"><input type="radio" name="q3" value="c"> Otniel</label>
-
-      </div>
-
-      <div class="question">
-
-        <p><strong>4. Qui était Aksa ?</strong></p>
-
-        <label class="answer"><input type="radio" name="q4" value="a"> La fille de Caleb</label>
-
-        <label class="answer"><input type="radio" name="q4" value="b"> La sœur de Josué</label>
-
-        <label class="answer"><input type="radio" name="q4" value="c"> La fille de Moïse</label>
-
-      </div>
-
-      <div class="question">
-
-        <p><strong>5. Que demanda Aksa à Caleb ?</strong></p>
-
-        <label class="answer"><input type="radio" name="q5" value="a"> Une maison à Jérusalem</label>
-
-        <label class="answer"><input type="radio" name="q5" value="b"> Des sources d'eau</label>
-
-        <label class="answer"><input type="radio" name="q5" value="c"> Un troupeau</label>
-
-      </div>
-
-      <button type="button" onclick="corrigerQuiz()">Vérifier mes réponses</button>
-
-      <p id="resultat" aria-live="polite"></p>
-
-    </form>
-
-  </section>
-
-  <section>
-
-    <h2>10. Une prière</h2>
-
-    <p>
-
-      Seigneur, merci de nous rappeler que chacun a une place
-
-      et des responsabilités. Aide-nous à respecter les autres,
-
-      à prendre soin de ce qui nous est confié et à transmettre
-
-      de bonnes valeurs aux générations suivantes.
-
-      Amen.
-
-    </p>
-
-  </section>
-
-  <section>
-
-    <h2>11. À retenir</h2>
-
-    <p>
-
-      Josué 15 nous présente le territoire de Juda, ses frontières,
-
-      ses villes et plusieurs événements de la famille de Caleb.
-
-      Même les détails de cet héritage font partie de l'histoire
-
-      du peuple d'Israël.
-
-    </p>
-
-    <p class="reference">À lire : Josué 15:1-63</p>
-
-  </section>
-
-  <div class="nav">
-
-    <a href="personnages.html">Retour aux personnages</a>
-
-    <a href="index.html">Retour à l'univers</a>
+    <p class="reference">Josué 15:1-63</p>
 
   </div>
 
-</main>
+  <main id="contenu">
 
-<footer>
+    <section>
 
-  <p>La Parole Vivante – Grandir ensemble dans la foi.</p>
+      <p class="reference">Référence biblique : Josué 15:1-63</p>
 
-</footer>
+      <h2>1. Une part pour la tribu de Juda</h2>
+
+      <p>
+
+        Après avoir reçu Hébron, Caleb et les autres familles
+
+        de la tribu de Juda prirent connaissance de leur héritage.
+
+        Le pays devait être réparti entre les tribus d'Israël,
+
+        selon les instructions données par Dieu.
+
+      </p>
+
+      <p>
+
+        Josué 15 décrit les limites du territoire attribué à Juda,
+
+        ainsi que les nombreuses villes qui s'y trouvaient.
+
+      </p>
+
+    </section>
+
+    <section>
+
+      <h2>2. Les frontières du territoire</h2>
+
+      <p>
+
+        Le territoire de Juda était situé dans la partie sud
+
+        du pays de Canaan. Le chapitre décrit ses frontières :
+
+        au sud, à l'est, au nord et à l'ouest.
+
+      </p>
+
+      <p>
+
+        Ces descriptions permettaient de distinguer la part
+
+        de Juda de celles des autres tribus.
+
+      </p>
+
+    </section>
+
+    <section>
+
+      <h2>3. Les villes de Juda</h2>
+
+      <p>
+
+        Le chapitre énumère de nombreuses villes et leurs villages.
+
+        On y trouve notamment des villes situées dans le Néguev,
+
+        dans la région montagneuse, dans les plaines et dans le désert.
+
+      </p>
+
+      <p>
+
+        Cette longue liste montre l'étendue et la diversité
+
+        du territoire attribué à Juda.
+
+      </p>
+
+    </section>
+
+    <section>
+
+      <h2>4. Caleb et Debir</h2>
+
+      <p>
+
+        Le récit revient sur Caleb, qui avait déjà reçu Hébron.
+
+        Il annonça que celui qui prendrait Debir recevrait
+
+        sa fille Aksa pour épouse.
+
+      </p>
+
+      <p>
+
+        Otniel, fils de Kenaz et parent de Caleb, prit la ville.
+
+        Caleb donna alors Aksa en mariage à Otniel.
+
+      </p>
+
+      <p>
+
+        Aksa demanda ensuite à son père une bénédiction
+
+        et des sources d'eau pour les terres qu'elle avait reçues.
+
+        Caleb lui accorda des sources supérieures et inférieures.
+
+      </p>
+
+    </section>
+
+    <section>
+
+      <h2>5. Jérusalem dans le territoire de Juda</h2>
+
+      <p>
+
+        Le chapitre mentionne également Jérusalem parmi les villes
+
+        associées au territoire de Juda.
+
+      </p>
+
+      <p>
+
+        Il précise toutefois que les habitants de Jérusalem,
+
+        les Jébusiens, ne furent pas délogés par les hommes de Juda
+
+        et continuèrent à vivre avec eux.
+
+      </p>
+
+    </section>
+
+    <section>
+
+      <h2>6. Ce que nous apprenons</h2>
+
+      <div class="lesson">
+
+        <p>Chaque tribu avait une place dans le partage du pays.</p>
+
+      </div>
+
+      <div class="lesson">
+
+        <p>Un héritage implique aussi des responsabilités.</p>
+
+      </div>
+
+      <div class="lesson">
+
+        <p>Les familles et les générations participent à l'histoire.</p>
+
+      </div>
+
+      <div class="lesson">
+
+        <p>Il est important de demander ce dont nous avons besoin avec confiance.</p>
+
+      </div>
+
+      <div class="lesson">
+
+        <p>La Bible nous invite à lire attentivement même les passages qui énumèrent des noms et des lieux.</p>
+
+      </div>
+
+    </section>
+
+    <section>
+
+      <h2>7. Une leçon selon ton âge</h2>
+
+      <div class="lesson">
+
+        <h3>Pour les plus jeunes</h3>
+
+        <p>
+
+          Chaque famille et chaque personne a sa place.
+
+          Nous pouvons apprendre à respecter celle des autres.
+
+        </p>
+
+      </div>
+
+      <div class="lesson">
+
+        <h3>Pour les adolescents</h3>
+
+        <p>
+
+          Comme les familles de Juda, nous avons des responsabilités.
+
+          Apprenons à prendre soin de ce qui nous est confié.
+
+        </p>
+
+      </div>
+
+      <div class="lesson">
+
+        <h3>Pour les adultes</h3>
+
+        <p>
+
+          Ce chapitre rappelle l'importance de transmettre un héritage,
+
+          de prendre soin de sa famille et de respecter les engagements.
+
+        </p>
+
+      </div>
+
+    </section>
+
+    <section>
+
+      <h2>8. Questions pour réfléchir</h2>
+
+      <ol>
+
+        <li>Quelle tribu reçoit le territoire décrit dans ce chapitre ?</li>
+
+        <li>Dans quelle partie du pays de Canaan se trouvait Juda ?</li>
+
+        <li>Qui prit la ville de Debir ?</li>
+
+        <li>Que demanda Aksa à son père ?</li>
+
+        <li>Quelle leçon retiens-tu de ce partage du territoire ?</li>
+
+      </ol>
+
+    </section>
+
+    <section>
+
+      <h2>9. Mettons-nous à l'épreuve !</h2>
+
+      <p>Choisis une réponse pour chaque question.</p>
+
+      <form id="quiz">
+
+        <div class="question">
+
+          <p><strong>1. Quelle tribu reçoit son territoire ?</strong></p>
+
+          <label class="answer">
+
+            <input type="radio" name="q1" value="a"> Juda
+
+          </label>
+
+          <label class="answer">
+
+            <input type="radio" name="q1" value="b"> Benjamin
+
+          </label>
+
+          <label class="answer">
+
+            <input type="radio" name="q1" value="c"> Dan
+
+          </label>
+
+        </div>
+
+        <div class="question">
+
+          <p><strong>2. Où se trouvait principalement ce territoire ?</strong></p>
+
+          <label class="answer">
+
+            <input type="radio" name="q2" value="a"> Au nord du pays
+
+          </label>
+
+          <label class="answer">
+
+            <input type="radio" name="q2" value="b"> Au sud du pays
+
+          </label>
+
+          <label class="answer">
+
+            <input type="radio" name="q2" value="c"> À l'est du Jourdain
+
+          </label>
+
+        </div>
+
+        <div class="question">
+
+          <p><strong>3. Qui prit la ville de Debir ?</strong></p>
+
+          <label class="answer">
+
+            <input type="radio" name="q3" value="a"> Josué
+
+          </label>
+
+          <label class="answer">
+
+            <input type="radio" name="q3" value="b"> Caleb
+
+          </label>
+
+          <label class="answer">
+
+            <input type="radio" name="q3" value="c"> Otniel
+
+          </label>
+
+        </div>
+
+        <div class="question">
+
+          <p><strong>4. Qui était Aksa ?</strong></p>
+
+          <label class="answer">
+
+            <input type="radio" name="q4" value="a"> La fille de Caleb
+
+          </label>
+
+          <label class="answer">
+
+            <input type="radio" name="q4" value="b"> La sœur de Josué
+
+          </label>
+
+          <label class="answer">
+
+            <input type="radio" name="q4" value="c"> La fille de Moïse
+
+          </label>
+
+        </div>
+
+        <div class="question">
+
+          <p><strong>5. Que demanda Aksa à Caleb ?</strong></p>
+
+          <label class="answer">
+
+            <input type="radio" name="q5" value="a"> Une maison à Jérusalem
+
+          </label>
+
+          <label class="answer">
+
+            <input type="radio" name="q5" value="b"> Des sources d'eau
+
+          </label>
+
+          <label class="answer">
+
+            <input type="radio" name="q5" value="c"> Un troupeau
+
+          </label>
+
+        </div>
+
+        <button type="button" onclick="corrigerQuiz()">
+
+          Vérifier mes réponses
+
+        </button>
+
+        <button type="reset" onclick="reinitialiserQuiz()">
+
+          Recommencer
+
+        </button>
+
+        <p id="resultat" aria-live="polite"></p>
+
+      </form>
+
+    </section>
+
+    <section>
+
+      <h2>10. Un moment de prière</h2>
+
+      <div class="verse">
+
+        Seigneur, merci de nous rappeler que chacun a une place
+
+        et des responsabilités. Aide-nous à respecter les autres,
+
+        à prendre soin de ce qui nous est confié et à transmettre
+
+        de bonnes valeurs aux générations suivantes.
+
+        Amen.
+
+      </div>
+
+    </section>
+
+    <section>
+
+      <h2>11. Ce que nous retenons</h2>
+
+      <p>
+
+        Josué 15 nous présente le territoire de Juda, ses frontières,
+
+        ses villes et plusieurs événements de la famille de Caleb.
+
+        Même les détails de cet héritage font partie de l'histoire
+
+        du peuple d'Israël.
+
+      </p>
+
+      <p class="reference">À lire : Josué 15:1-63</p>
+
+    </section>
+
+    <div class="nav-box">
+
+      <h2>Continuons notre découverte</h2>
+
+      <p>
+
+        Retrouve les personnages bibliques ou retourne
+
+        à l'univers de La Parole Vivante.
+
+      </p>
+
+      <nav class="nav" aria-label="Navigation">
+
+        <a href="personnages.html">Retour aux personnages</a>
+
+        <a href="univers.html">Retour à l'univers</a>
+
+      </nav>
+
+    </div>
+
+  </main>
+
+  <footer>
+
+    <p>✨ La Parole Vivante – Grandir ensemble dans la foi. ✨</p>
+
+  </footer>
+
+</div>
 
 <script>
 
@@ -530,7 +920,25 @@
 
     }
 
-    document.getElementById("resultat").textContent =
+    const resultat = document.getElementById("resultat");
+
+    const reponsesDonnees = document.querySelectorAll(
+
+      '#quiz input[type="radio"]:checked'
+
+    ).length;
+
+    if (reponsesDonnees < total) {
+
+      resultat.textContent =
+
+        "Prends ton temps : réponds aux 5 questions avant de vérifier.";
+
+      return;
+
+    }
+
+    resultat.textContent =
 
       "Tu as obtenu " + score + " bonne(s) réponse(s) sur " + total + ". " +
 
@@ -539,6 +947,12 @@
         ? "Bravo ! Excellent travail !"
 
         : "Continue à apprendre et à progresser !");
+
+  }
+
+  function reinitialiserQuiz() {
+
+    document.getElementById("resultat").textContent = "";
 
   }
 
