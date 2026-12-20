@@ -4,209 +4,407 @@
 
 <head>
 
-  <meta charset="UTF-8">
+<meta charset="UTF-8">
 
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <meta name="description" content="Découvrez le partage des territoires de Canaan entre les tribus d'Israël.">
+<meta name="description" content="Découvrez le partage des territoires de Canaan entre les tribus d'Israël.">
 
-  <title>Le partage des territoires de Canaan - La Parole Vivante</title>
+<title>Le partage des territoires de Canaan - La Parole Vivante</title>
 
-  <style>
+<style>
 
-    * { box-sizing: border-box; }
+* { box-sizing: border-box; }
 
-    body {
+html { scroll-behavior: smooth; }
 
-      margin: 0;
+body {
 
-      padding: 20px;
+  margin: 0;
 
-      font-family: Arial, sans-serif;
+  padding: 25px 15px 40px;
 
-      line-height: 1.7;
+  font-family: Georgia, serif;
 
-      color: #293044;
+  line-height: 1.7;
 
-      background: #f5f3ed;
+  color: #493719;
 
-    }
+  background: linear-gradient(180deg, #fffdf6, #f7ebc9);
 
-    main {
+}
 
-      max-width: 850px;
+.skip-link {
 
-      margin: auto;
+  position: absolute;
 
-      padding: 25px;
+  left: -9999px;
 
-      background: white;
+  top: 10px;
 
-      border-radius: 16px;
+  background: white;
 
-      box-shadow: 0 3px 15px #00000012;
+  padding: 10px;
 
-    }
+  z-index: 10;
 
-    h1, h2 { color: #87631f; }
+}
 
-    h1 { text-align: center; line-height: 1.3; }
+.skip-link:focus { left: 10px; }
 
-    .reference {
+.container {
 
-      text-align: center;
+  max-width: 850px;
 
-      color: #786b55;
+  margin: auto;
 
-      font-weight: bold;
+}
 
-    }
+header {
 
-    .encadre {
+  text-align: center;
 
-      background: #fff8e8;
+  margin-bottom: 25px;
 
-      border-left: 5px solid #d5a642;
+}
 
-      padding: 16px;
+.brand {
 
-      margin: 20px 0;
+  color: #bd872c;
 
-      border-radius: 8px;
+  font-size: 17px;
 
-    }
+  font-weight: bold;
 
-    .question {
+  letter-spacing: 2px;
 
-      margin: 18px 0;
+}
 
-      padding: 15px;
+header p {
 
-      background: #f5f5f5;
+  color: #94651b;
 
-      border-radius: 10px;
+  font-style: italic;
 
-    }
+}
 
-    button, .navigation a {
+h1, h2, h3 { color: #bd872c; }
 
-      display: inline-block;
+h1 {
 
-      border: none;
+  font-size: 32px;
 
-      border-radius: 8px;
+  line-height: 1.3;
 
-      padding: 12px 18px;
+}
 
-      margin: 6px 4px;
+h2 { font-size: 23px; margin-top: 0; }
 
-      background: #87631f;
+h3 { font-size: 19px; }
 
-      color: white;
+.hero {
 
-      text-decoration: none;
+  text-align: center;
 
-      font-size: 16px;
+  padding: 30px 15px;
 
-      cursor: pointer;
+  margin: 25px auto;
 
-    }
+  border: 9px solid #e3ad43;
 
-    button:hover, .navigation a:hover { background: #654813; }
+  border-radius: 28px;
 
-    button:focus-visible, a:focus-visible {
+  background: linear-gradient(145deg, #fff8e9, #f4dfad);
 
-      outline: 3px solid #2874c6;
+}
 
-      outline-offset: 3px;
+.reference {
 
-    }
+  font-weight: bold;
 
-    .resultat { font-weight: bold; margin-top: 12px; }
+  color: #94651b;
 
-    .navigation {
+}
 
-      text-align: center;
+section {
 
-      margin-top: 30px;
+  background: #fffdfb;
 
-      padding-top: 20px;
+  border: 2px solid #e3ad43;
 
-      border-top: 1px solid #ddd;
+  border-radius: 30px;
 
-    }
+  padding: 25px;
 
-  </style>
+  margin: 30px 0;
+
+}
+
+.lesson {
+
+  background: #fff8e9;
+
+  border: 1px solid #e3ad43;
+
+  padding: 18px;
+
+  border-radius: 18px;
+
+  margin: 18px 0;
+
+}
+
+.verse {
+
+  background: #fff8e9;
+
+  border-left: 4px solid #bd872c;
+
+  padding: 15px;
+
+  font-style: italic;
+
+  margin: 20px 0;
+
+}
+
+.question {
+
+  margin: 18px 0;
+
+  padding: 18px;
+
+  background: #fff6e3;
+
+  border: 1px solid #e3ad43;
+
+  border-radius: 18px;
+
+}
+
+.question label {
+
+  display: inline-block;
+
+  margin: 5px 0;
+
+  cursor: pointer;
+
+}
+
+input[type="radio"] {
+
+  accent-color: #bd872c;
+
+}
+
+button, .navigation a {
+
+  display: inline-block;
+
+  border: none;
+
+  border-radius: 25px;
+
+  padding: 12px 22px;
+
+  margin: 8px 5px;
+
+  background: #bd872c;
+
+  color: white;
+
+  text-decoration: none;
+
+  font-family: Georgia, serif;
+
+  font-size: 16px;
+
+  cursor: pointer;
+
+}
+
+button:hover, .navigation a:hover {
+
+  background: #94651b;
+
+}
+
+button:focus-visible, a:focus-visible, input:focus-visible {
+
+  outline: 3px solid #2874c6;
+
+  outline-offset: 4px;
+
+}
+
+.resultat {
+
+  font-weight: bold;
+
+  color: #94651b;
+
+  margin-top: 15px;
+
+}
+
+.navigation {
+
+  text-align: center;
+
+  margin: 30px 0;
+
+  padding: 25px 15px;
+
+  background: #fffdfb;
+
+  border: 2px solid #e3ad43;
+
+  border-radius: 30px;
+
+}
+
+footer {
+
+  text-align: center;
+
+  color: #94651b;
+
+  margin-top: 30px;
+
+  font-style: italic;
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  html { scroll-behavior: auto; }
+
+}
+
+</style>
 
 </head>
 
 <body>
 
-<main>
+<a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+<div class="container">
+
+<header>
+
+  <div class="brand">✨ LA PAROLE VIVANTE ✨</div>
 
   <h1>Le partage des territoires de Canaan</h1>
 
+  <p>Découvrir la place et la responsabilité de chacun.</p>
+
+</header>
+
+<div class="hero">
+
+  <h2>Le partage du pays promis</h2>
+
   <p class="reference">Josué 13:1-33</p>
 
-  <section>
+  <p>Les territoires attribués aux tribus d'Israël et la place particulière des Lévites.</p>
 
-    <h2>1. L'histoire biblique</h2>
+</div>
 
-    <p>Josué avance en âge. Le Seigneur lui rappelle qu'il reste encore des territoires à prendre possession dans le pays de Canaan.</p>
+<main id="contenu">
 
-    <p>Le chapitre présente les régions qui ne sont pas encore conquises et rappelle que le partage du territoire doit se poursuivre selon les instructions données au peuple d'Israël.</p>
+<section>
 
-    <p>Le récit revient ensuite sur les terres situées à l'est du Jourdain, déjà attribuées à certaines tribus.</p>
+  <h2>1. L'histoire biblique</h2>
 
-    <p>La tribu de Ruben reçoit un territoire au sud-est. La tribu de Gad reçoit des terres dans la région de Galaad. La demi-tribu de Manassé reçoit également une partie du territoire, notamment dans la région de Basan.</p>
+  <p>Josué avance en âge. Le Seigneur lui rappelle qu'il reste encore des territoires à prendre possession dans le pays de Canaan.</p>
 
-    <p>Ces attributions rappellent les engagements pris auparavant, lorsque le peuple se trouvait encore à l'est du Jourdain.</p>
+  <p>Le chapitre présente les régions qui ne sont pas encore conquises et rappelle que le partage du territoire doit se poursuivre selon les instructions données au peuple d'Israël.</p>
 
-    <p>Le chapitre mentionne également que la tribu de Lévi ne reçoit pas un territoire comme les autres tribus. Son héritage particulier est lié au service du Seigneur, selon les dispositions décrites dans la loi d'Israël.</p>
+  <p>Le récit revient ensuite sur les terres situées à l'est du Jourdain, déjà attribuées à certaines tribus.</p>
 
-  </section>
+  <p>La tribu de Ruben reçoit un territoire au sud-est. La tribu de Gad reçoit des terres dans la région de Galaad. La demi-tribu de Manassé reçoit également une partie du territoire, notamment dans la région de Basan.</p>
 
-  <div class="encadre">
+  <p>Ces attributions rappellent les engagements pris auparavant, lorsque le peuple se trouvait encore à l'est du Jourdain.</p>
 
-    <h2>2. Ce que nous apprenons</h2>
+  <p>Le chapitre mentionne également que la tribu de Lévi ne reçoit pas un territoire comme les autres tribus. Son héritage particulier est lié au service du Seigneur, selon les dispositions décrites dans la loi d'Israël.</p>
 
-    <ul>
+</section>
 
-      <li>Chaque responsabilité doit être prise au sérieux.</li>
+<section>
 
-      <li>Il est important de respecter les engagements pris.</li>
+  <h2>2. Ce que nous apprenons</h2>
 
-      <li>Les besoins et les missions peuvent être différents d'une personne à une autre.</li>
+  <div class="lesson">
 
-      <li>Une communauté doit apprendre à organiser et à partager les responsabilités.</li>
-
-      <li>La fidélité ne se mesure pas uniquement aux biens matériels que l'on possède.</li>
-
-    </ul>
+    <p>Chaque responsabilité doit être prise au sérieux.</p>
 
   </div>
 
-  <section>
+  <div class="lesson">
 
-    <h2>3. Une leçon pour chaque âge</h2>
+    <p>Il est important de respecter les engagements pris.</p>
+
+  </div>
+
+  <div class="lesson">
+
+    <p>Les besoins et les missions peuvent être différents d'une personne à une autre.</p>
+
+  </div>
+
+  <div class="lesson">
+
+    <p>Une communauté doit apprendre à organiser et à partager les responsabilités.</p>
+
+  </div>
+
+  <div class="lesson">
+
+    <p>La fidélité ne se mesure pas uniquement aux biens matériels que l'on possède.</p>
+
+  </div>
+
+</section>
+
+<section>
+
+  <h2>3. Une leçon pour chaque âge</h2>
+
+  <div class="lesson">
 
     <h3>Pour les enfants</h3>
 
     <p>Nous pouvons apprendre à partager, à respecter les autres et à être reconnaissants pour ce que nous avons.</p>
 
+  </div>
+
+  <div class="lesson">
+
     <h3>Pour les adolescents</h3>
 
     <p>Ce passage nous invite à comprendre que chacun peut avoir une place et une responsabilité différentes dans une communauté.</p>
+
+  </div>
+
+  <div class="lesson">
 
     <h3>Pour les adultes</h3>
 
     <p>Cette répartition nous rappelle l'importance de l'organisation, de la justice dans le partage et du respect des engagements collectifs.</p>
 
-  </section>
+  </div>
 
-  <section>
+</section>
 
-    <h2>4. Questions pour réfléchir</h2>
+<section>
+
+  <h2>4. Mettons-nous à l'épreuve !</h2>
+
+  <p>Réponds aux cinq questions pour vérifier ce que tu as retenu.</p>
+
+  <form id="quiz">
 
     <div class="question">
 
@@ -270,39 +468,53 @@
 
     <button type="button" onclick="corrigerQuiz()">Vérifier mes réponses</button>
 
+    <button type="button" onclick="recommencerQuiz()">Recommencer</button>
+
     <p id="resultat" class="resultat" aria-live="polite"></p>
 
-  </section>
+  </form>
 
-  <section>
+</section>
 
-    <h2>5. Notre prière</h2>
+<section>
 
-    <div class="encadre">
+  <h2>5. Notre prière</h2>
 
-      <p>Seigneur notre Dieu, apprends-nous à partager avec justice, à respecter nos engagements et à reconnaître la place de chacun. Donne-nous un cœur généreux, reconnaissant et fidèle. Aide-nous à servir les autres avec amour. Amen.</p>
+  <div class="verse">
 
-    </div>
+    <p>Seigneur notre Dieu, apprends-nous à partager avec justice, à respecter nos engagements et à reconnaître la place de chacun. Donne-nous un cœur généreux, reconnaissant et fidèle. Aide-nous à servir les autres avec amour. Amen.</p>
 
-  </section>
+  </div>
 
-  <section>
+</section>
 
-    <h2>6. À retenir</h2>
+<section>
 
-    <p>Josué 13 présente les territoires qui restent à prendre et rappelle les terres attribuées aux tribus de Ruben, Gad et à la demi-tribu de Manassé. Il souligne également la place particulière des Lévites dans le peuple d'Israël.</p>
+  <h2>6. Ce que nous retenons</h2>
 
-  </section>
+  <p>Josué 13 présente les territoires qui restent à prendre et rappelle les terres attribuées aux tribus de Ruben, Gad et à la demi-tribu de Manassé. Il souligne également la place particulière des Lévites dans le peuple d'Israël.</p>
 
-  <nav class="navigation" aria-label="Navigation">
+</section>
 
-    <a href="personnages.html">Retour aux personnages</a>
+<nav class="navigation" aria-label="Navigation">
 
-    <a href="index.html">Retour à l'univers</a>
+  <h2>Continuons notre découverte</h2>
 
-  </nav>
+  <a href="personnages.html">Retour aux personnages</a>
+
+  <a href="univers.html">Retour à l'univers</a>
+
+</nav>
 
 </main>
+
+<footer>
+
+  <p>✨ La Parole Vivante – Grandir dans la connaissance de la Bible ✨</p>
+
+</footer>
+
+</div>
 
 <script>
 
@@ -345,6 +557,14 @@ function corrigerQuiz() {
   document.getElementById("resultat").textContent =
 
     "Tu as obtenu " + score + " bonne(s) réponse(s) sur " + total + ".";
+
+}
+
+function recommencerQuiz() {
+
+  document.getElementById("quiz").reset();
+
+  document.getElementById("resultat").textContent = "";
 
 }
 
