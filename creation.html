@@ -30,23 +30,19 @@
 
       margin: 0;
 
-      padding: 25px 15px 45px;
+      padding: 25px 15px 40px;
 
       min-height: 100vh;
 
-      background:
+      background: linear-gradient(180deg, #fffdf6, #f7ebc9);
 
-        radial-gradient(circle at top, #263f69 0%, transparent 45%),
-
-        linear-gradient(180deg, #071a38, #142e52);
-
-      color: white;
+      color: #493719;
 
       font-family: Georgia, serif;
 
       text-align: center;
 
-      line-height: 1.75;
+      line-height: 1.7;
 
     }
 
@@ -58,11 +54,11 @@
 
       left: 15px;
 
-      padding: 12px;
+      padding: 12px 18px;
 
-      background: #ffe6a1;
+      background: #bd872c;
 
-      color: #071a38;
+      color: white;
 
       border-radius: 10px;
 
@@ -80,27 +76,41 @@
 
       max-width: 850px;
 
-      margin: 20px auto 45px;
+      margin: 20px auto 35px;
+
+    }
+
+    .brand {
+
+      color: #bd872c;
+
+      font-size: 1rem;
+
+      font-weight: bold;
+
+      letter-spacing: 2px;
 
     }
 
     h1 {
 
-      color: #ffe6a1;
+      margin-bottom: 12px;
 
-      font-size: clamp(2rem, 7vw, 3.2rem);
+      color: #bd872c;
+
+      font-size: clamp(2rem, 7vw, 3rem);
 
       line-height: 1.25;
-
-      text-shadow: 0 0 18px #ffe6a155;
 
     }
 
     .subtitle {
 
-      color: #f5e8c7;
+      color: #70552c;
 
       font-size: clamp(1.05rem, 4vw, 1.25rem);
+
+      font-style: italic;
 
     }
 
@@ -112,29 +122,53 @@
 
     }
 
-    .intro,
+    .hero {
 
-    .day {
+      margin: 25px auto 35px;
 
-      margin: 30px auto;
+      padding: 30px 15px;
 
-      padding: 28px 24px;
+      border: 9px solid #e3ad43;
 
-      border: 1px solid #d9bd7a;
+      border-radius: 28px;
 
-      border-radius: 25px;
-
-      background: linear-gradient(145deg, #ffffff18, #ffffff08);
-
-      box-shadow: 0 8px 25px #00000020;
+      background: linear-gradient(145deg, #fff8e9, #f4dfad);
 
     }
 
-    .intro h2,
+    .hero .symbol {
 
-    .day h2 {
+      font-size: 4rem;
 
-      color: #ffe6a1;
+    }
+
+    .hero h2 {
+
+      color: #bd872c;
+
+      font-size: clamp(1.5rem, 5vw, 2rem);
+
+    }
+
+    .section {
+
+      margin: 30px 0;
+
+      padding: 25px;
+
+      border: 2px solid #e3ad43;
+
+      border-radius: 30px;
+
+      background: #fffdfb;
+
+      box-shadow: 0 6px 20px #49371912;
+
+    }
+
+    .section h2 {
+
+      color: #bd872c;
 
       font-size: clamp(1.35rem, 5vw, 1.7rem);
 
@@ -144,7 +178,25 @@
 
     .day {
 
-      max-width: 750px;
+      margin: 25px auto;
+
+      padding: 22px;
+
+      border: 2px solid #e3ad43;
+
+      border-radius: 25px;
+
+      background: #fffdfb;
+
+      text-align: center;
+
+    }
+
+    .day h2 {
+
+      color: #bd872c;
+
+      font-size: clamp(1.3rem, 5vw, 1.65rem);
 
     }
 
@@ -156,29 +208,41 @@
 
     }
 
-    .day p,
-
-    .intro p {
-
-      font-size: 1.08rem;
-
-    }
-
     .reference {
 
-      color: #ffe6a1;
+      color: #94651b;
 
       font-style: italic;
+
+      font-weight: bold;
 
     }
 
     .lesson {
 
-      color: #f5e8c7;
+      margin-top: 20px;
 
-      padding-top: 12px;
+      padding: 18px;
 
-      border-top: 1px solid #d9bd7a66;
+      border: 1px solid #e3ad43;
+
+      border-radius: 18px;
+
+      background: #fff8e9;
+
+    }
+
+    .question {
+
+      margin: 20px 0;
+
+      padding: 18px;
+
+      border: 1px solid #e3ad43;
+
+      border-radius: 18px;
+
+      background: #fff6e3;
 
     }
 
@@ -188,15 +252,15 @@
 
       margin: 8px;
 
-      padding: 13px 21px;
+      padding: 12px 22px;
 
-      border: 2px solid #fff0c2;
+      border: none;
 
-      border-radius: 15px;
+      border-radius: 25px;
 
-      background: linear-gradient(135deg, #ffe6a1, #d9ad52);
+      background: #bd872c;
 
-      color: #071a38;
+      color: white;
 
       font-family: Georgia, serif;
 
@@ -210,9 +274,7 @@
 
     button:hover:not(:disabled) {
 
-      background: #fff4d1;
-
-      transform: translateY(-2px);
+      background: #94651b;
 
     }
 
@@ -220,7 +282,7 @@
 
     a:focus-visible {
 
-      outline: 3px solid white;
+      outline: 3px solid #493719;
 
       outline-offset: 5px;
 
@@ -248,7 +310,7 @@
 
       border-radius: 20px;
 
-      background: #ffffff30;
+      background: #eadbb9;
 
     }
 
@@ -260,15 +322,17 @@
 
       border-radius: 20px;
 
-      background: linear-gradient(90deg, #d9ad52, #fff0c2);
+      background: linear-gradient(90deg, #bd872c, #e3ad43);
 
       transition: width 0.4s ease;
 
     }
 
-    #progression-texte {
+    #progression-texte,
 
-      color: #ffe6a1;
+    #score {
+
+      color: #94651b;
 
       font-weight: bold;
 
@@ -281,16 +345,6 @@
       margin-top: 20px;
 
       font-size: 1.05rem;
-
-      font-weight: bold;
-
-    }
-
-    #score {
-
-      color: #ffe6a1;
-
-      font-size: 1.2rem;
 
       font-weight: bold;
 
@@ -334,35 +388,55 @@
 
     .prayer {
 
-      color: #fff0c2;
+      color: #70552c;
 
       font-style: italic;
 
     }
 
-    .back {
+    .navigation {
+
+      margin: 35px 0 20px;
+
+      padding: 25px;
+
+      border: 2px solid #e3ad43;
+
+      border-radius: 25px;
+
+      background: #fff8e9;
+
+    }
+
+    .navigation h2 {
+
+      color: #bd872c;
+
+    }
+
+    .navigation a {
 
       display: inline-block;
 
-      margin: 35px 8px 10px;
+      margin: 8px;
 
-      padding: 13px 24px;
+      padding: 12px 24px;
 
-      border: 1px solid #d9bd7a;
+      border-radius: 25px;
 
-      border-radius: 30px;
+      background: #bd872c;
 
-      color: #ffe6a1;
+      color: white;
 
-      font-size: 1.05rem;
+      font-weight: bold;
 
       text-decoration: none;
 
     }
 
-    .back:hover {
+    .navigation a:hover {
 
-      background: #ffffff18;
+      background: #94651b;
 
     }
 
@@ -370,7 +444,7 @@
 
       margin-top: 35px;
 
-      color: #cbd4e5;
+      color: #70552c;
 
       font-size: 0.9rem;
 
@@ -378,11 +452,11 @@
 
     @media (max-width: 600px) {
 
-      .intro,
+      .section,
 
       .day {
 
-        padding: 23px 18px;
+        padding: 20px 16px;
 
       }
 
@@ -436,6 +510,8 @@
 
   <header>
 
+    <p class="brand">✨ LA PAROLE VIVANTE ✨</p>
+
     <h1>🌍 La création du monde</h1>
 
     <p class="subtitle">
@@ -448,7 +524,7 @@
 
   <main id="contenu">
 
-    <section class="intro">
+    <section class="hero">
 
       <div class="symbol">🌌✨</div>
 
@@ -506,13 +582,13 @@
 
       </p>
 
-      <p class="lesson">
+      <div class="lesson">
 
         ❤️ À retenir : Dieu fait briller la lumière
 
         dans les ténèbres.
 
-      </p>
+      </div>
 
     </section>
 
@@ -536,13 +612,13 @@
 
       </p>
 
-      <p class="lesson">
+      <div class="lesson">
 
         ❤️ À retenir : Dieu prépare un monde
 
         rempli de merveilles.
 
-      </p>
+      </div>
 
     </section>
 
@@ -568,13 +644,13 @@
 
       </p>
 
-      <p class="lesson">
+      <div class="lesson">
 
         ❤️ À retenir : La nature est un cadeau précieux
 
         dont nous devons prendre soin.
 
-      </p>
+      </div>
 
     </section>
 
@@ -600,13 +676,13 @@
 
       </p>
 
-      <p class="lesson">
+      <div class="lesson">
 
         ❤️ À retenir : Le ciel nous rappelle
 
         la grandeur de la création de Dieu.
 
-      </p>
+      </div>
 
     </section>
 
@@ -630,13 +706,13 @@
 
       </p>
 
-      <p class="lesson">
+      <div class="lesson">
 
         ❤️ À retenir : Chaque être vivant a sa place
 
         dans la création.
 
-      </p>
+      </div>
 
     </section>
 
@@ -672,13 +748,13 @@
 
       </p>
 
-      <p class="lesson">
+      <div class="lesson">
 
         ❤️ À retenir : Chaque être humain est précieux
 
         et appelé à prendre soin du monde qui l'entoure.
 
-      </p>
+      </div>
 
     </section>
 
@@ -704,17 +780,17 @@
 
       </p>
 
-      <p class="lesson">
+      <div class="lesson">
 
         ❤️ À retenir : Le repos est important.
 
         Prenons aussi le temps de remercier Dieu.
 
-      </p>
+      </div>
 
     </section>
 
-    <section class="intro">
+    <section class="section">
 
       <div class="symbol">❤️🌍</div>
 
@@ -752,7 +828,7 @@
 
     </section>
 
-    <section class="intro" id="quiz">
+    <section class="section" id="quiz">
 
       <div class="symbol">🎮</div>
 
@@ -798,11 +874,11 @@
 
         <div id="choix">
 
-          <button type="button" data-index="0">La lumière</button>
+          <button type="button">La lumière</button>
 
-          <button type="button" data-index="1">Les animaux</button>
+          <button type="button">Les animaux</button>
 
-          <button type="button" data-index="2">Les étoiles</button>
+          <button type="button">Les étoiles</button>
 
         </div>
 
@@ -826,7 +902,7 @@
 
     </section>
 
-    <section class="intro">
+    <section class="section">
 
       <div class="symbol">🙏</div>
 
@@ -862,11 +938,23 @@
 
     </section>
 
-    <a class="back" href="univers.html">
+    <section class="navigation">
 
-      ← Retour à l'univers biblique
+      <h2>✨ Continuer l'aventure</h2>
 
-    </a>
+      <a href="personnages.html">
+
+        Retour aux personnages
+
+      </a>
+
+      <a href="univers.html">
+
+        Retour à l'univers
+
+      </a>
+
+    </section>
 
   </main>
 
@@ -1016,9 +1104,7 @@
 
       });
 
-      barre.style.width =
-
-        (numero / questions.length * 100) + "%";
+      barre.style.width = (numero / questions.length * 100) + "%";
 
       progression.setAttribute("aria-valuenow", numero);
 
@@ -1060,7 +1146,7 @@
 
         points++;
 
-        resultatElement.style.color = "#7CFC98";
+        resultatElement.style.color = "#28743b";
 
         resultatElement.textContent =
 
@@ -1068,7 +1154,7 @@
 
       } else {
 
-        resultatElement.style.color = "#ffaaaa";
+        resultatElement.style.color = "#a33b32";
 
         resultatElement.textContent =
 
