@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="La Parole Vivante souhaite rendre la découverte de la Bible accessible à toutes les personnes, quelles que soient leurs capacités.">
+
+  <title>Accessibilité - La Parole Vivante</title>
+
+  <style>
+
+    * {
+
+      box-sizing: border-box;
+
+    }
+
+    body {
+
+      margin: 0;
+
+      padding: 25px 15px 40px;
+
+      font-family: Georgia, serif;
+
+      color: #51432f;
+
+      background: linear-gradient(145deg, #fffdf6, #f5ead2);
+
+      line-height: 1.7;
+
+    }
+
+    .container {
+
+      max-width: 950px;
+
+      margin: auto;
+
+    }
+
+    header {
+
+      text-align: center;
+
+      padding: 35px 20px;
+
+      background: rgba(255,255,255,0.8);
+
+      border: 1px solid #e5d2a8;
+
+      border-radius: 22px;
+
+      box-shadow: 0 5px 18px rgba(120, 91, 43, 0.10);
+
+    }
+
+    h1 {
+
+      color: #a77b32;
+
+      font-size: 2.1em;
+
+      margin: 0 0 12px;
+
+    }
+
+    h2 {
+
+      color: #a77b32;
+
+      text-align: center;
+
+      margin-top: 35px;
+
+    }
+
+    .intro {
+
+      max-width: 720px;
+
+      margin: auto;
+
+      font-size: 1.08em;
+
+    }
+
+    .verse {
+
+      margin: 25px auto 0;
+
+      padding: 15px;
+
+      max-width: 700px;
+
+      background: #fffaf0;
+
+      border-left: 4px solid #c9a45e;
+
+      border-radius: 10px;
+
+      font-style: italic;
+
+    }
+
+    .section {
+
+      margin-top: 30px;
+
+      padding: 25px;
+
+      background: rgba(255,255,255,0.75);
+
+      border: 1px solid #e5d2a8;
+
+      border-radius: 18px;
+
+    }
+
+    .grid {
+
+      display: grid;
+
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+
+      gap: 18px;
+
+      margin-top: 22px;
+
+    }
+
+    .card {
+
+      background: #fffdf8;
+
+      border: 1px solid #e5d2a8;
+
+      border-radius: 16px;
+
+      padding: 22px;
+
+      text-align: center;
+
+    }
+
+    .symbol {
+
+      font-size: 2.2em;
+
+    }
+
+    .card h3 {
+
+      color: #a77b32;
+
+      margin: 8px 0;
+
+    }
+
+    .status {
+
+      display: inline-block;
+
+      margin-top: 10px;
+
+      padding: 5px 12px;
+
+      border-radius: 20px;
+
+      background: #f5ead2;
+
+      color: #80612d;
+
+      font-size: 0.88em;
+
+    }
+
+    .notice {
+
+      margin-top: 20px;
+
+      padding: 16px;
+
+      background: #fff8e9;
+
+      border: 1px solid #ead8b3;
+
+      border-radius: 12px;
+
+      text-align: center;
+
+    }
+
+    .steps {
+
+      max-width: 650px;
+
+      margin: 20px auto;
+
+      padding-left: 25px;
+
+    }
+
+    .steps li {
+
+      margin-bottom: 10px;
+
+    }
+
+    nav {
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      justify-content: center;
+
+      gap: 12px;
+
+      margin-top: 35px;
+
+    }
+
+    nav a {
+
+      display: inline-block;
+
+      padding: 11px 17px;
+
+      border-radius: 25px;
+
+      background: #b58a45;
+
+      color: white;
+
+      text-decoration: none;
+
+      font-weight: bold;
+
+    }
+
+    nav a:hover {
+
+      background: #967033;
+
+    }
+
+    a:focus-visible {
+
+      outline: 3px solid #51432f;
+
+      outline-offset: 4px;
+
+    }
+
+    footer {
+
+      text-align: center;
+
+      margin-top: 35px;
+
+      color: #806d4e;
+
+      font-size: 0.9em;
+
+    }
+
+    @media (max-width: 500px) {
+
+      h1 {
+
+        font-size: 1.7em;
+
+      }
+
+      header {
+
+        padding: 25px 15px;
+
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <main class="container">
+
+    <header>
+
+      <h1>♿ L'accessibilité pour tous</h1>
+
+      <p class="intro">
+
+        La Parole Vivante souhaite permettre à chaque personne
+
+        de découvrir la Bible, quelles que soient ses capacités,
+
+        son âge ou ses difficultés.
+
+      </p>
+
+      <div class="verse">
+
+        « Dieu ne fait point acception de personnes. »
+
+        <br>
+
+        Actes 10:34
+
+      </div>
+
+    </header>
+
+    <section class="section">
+
+      <h2>Une place pour chacun</h2>
+
+      <p style="text-align:center;">
+
+        Chaque personne doit pouvoir découvrir les Écritures
+
+        dans des conditions adaptées à ses besoins.
+
+        L'accessibilité doit être pensée dès la conception
+
+        du projet et non ajoutée à la fin.
+
+      </p>
+
+    </section>
+
+    <section class="section">
+
+      <h2>Des adaptations pour différents besoins</h2>
+
+      <div class="grid">
+
+        <article class="card">
+
+          <div class="symbol">👁️</div>
+
+          <h3>Personnes aveugles ou malvoyantes</h3>
+
+          <p>
+
+            Lectures audio, descriptions des images,
+
+            textes agrandissables, contrastes adaptés
+
+            et compatibilité avec les lecteurs d'écran.
+
+          </p>
+
+          <span class="status">À développer et tester</span>
+
+        </article>
+
+        <article class="card">
+
+          <div class="symbol">🤟</div>
+
+          <h3>Personnes sourdes ou malentendantes</h3>
+
+          <p>
+
+            Sous-titres, transcriptions écrites
+
+            et, à terme, contenus en langue des signes.
+
+          </p>
+
+          <span class="status">À développer</span>
+
+        </article>
+
+        <article class="card">
+
+          <div class="symbol">📖</div>
+
+          <h3>Difficultés de lecture</h3>
+
+          <p>
+
+            Textes faciles à lire, phrases claires,
+
+            explications accessibles et présentation aérée.
+
+          </p>
+
+          <span class="status">À développer</span>
+
+        </article>
+
+        <article class="card">
+
+          <div class="symbol">🧠</div>
+
+          <h3>Besoins cognitifs</h3>
+
+          <p>
+
+            Navigation simple, consignes faciles à comprendre,
+
+            parcours progressifs et absence de surcharge visuelle.
+
+          </p>
+
+          <span class="status">À développer</span>
+
+        </article>
+
+        <article class="card">
+
+          <div class="symbol">♿</div>
+
+          <h3>Handicaps moteurs</h3>
+
+          <p>
+
+            Commandes utilisables au clavier ou avec
+
+            des technologies d'assistance, zones tactiles
+
+            suffisamment grandes et navigation adaptée.
+
+          </p>
+
+          <span class="status">À développer et tester</span>
+
+        </article>
+
+        <article class="card">
+
+          <div class="symbol">🌍</div>
+
+          <h3>Différentes langues</h3>
+
+          <p>
+
+            Des contenus traduits et des outils permettant
+
+            aux personnes de différents pays de comprendre
+
+            les ressources proposées.
+
+          </p>
+
+          <span class="status">À développer</span>
+
+        </article>
+
+      </div>
+
+    </section>
+
+    <section class="section">
+
+      <h2>Plusieurs façons de découvrir la Bible</h2>
+
+      <div class="grid">
+
+        <article class="card">
+
+          <div class="symbol">🔊</div>
+
+          <h3>Écouter</h3>
+
+          <p>
+
+            Écouter les lectures et les histoires bibliques
+
+            grâce à des contenus audio.
+
+          </p>
+
+        </article>
+
+        <article class="card">
+
+          <div class="symbol">👀</div>
+
+          <h3>Lire</h3>
+
+          <p>
+
+            Consulter des textes confortables à lire,
+
+            avec une taille et une présentation adaptées.
+
+          </p>
+
+        </article>
+
+        <article class="card">
+
+          <div class="symbol">🎬</div>
+
+          <h3>Regarder</h3>
+
+          <p>
+
+            Découvrir des vidéos avec sous-titres,
+
+            transcriptions et descriptions utiles.
+
+          </p>
+
+        </article>
+
+        <article class="card">
+
+          <div class="symbol">🤝</div>
+
+          <h3>Participer</h3>
+
+          <p>
+
+            Accéder aux activités et aux échanges
+
+            grâce à des interfaces adaptées.
+
+          </p>
+
+        </article>
+
+      </div>
+
+    </section>
+
+    <section class="section">
+
+      <h2>Une navigation simple et compréhensible</h2>
+
+      <p style="text-align:center;">
+
+        Personne ne devrait se sentir perdu en utilisant
+
+        La Parole Vivante.
+
+      </p>
+
+      <ol class="steps">
+
+        <li>Des menus faciles à comprendre.</li>
+
+        <li>Des boutons clairement identifiés.</li>
+
+        <li>Des textes lisibles sur téléphone, tablette et ordinateur.</li>
+
+        <li>Une navigation compatible avec les technologies d'assistance.</li>
+
+        <li>Des indications claires pour avancer ou revenir en arrière.</li>
+
+        <li>Des contenus qui ne dépendent pas uniquement des couleurs ou des sons.</li>
+
+      </ol>
+
+    </section>
+
+    <section class="section">
+
+      <h2>Construire avec les personnes concernées</h2>
+
+      <p>
+
+        Une accessibilité réelle ne peut pas être garantie
+
+        uniquement par des intentions.
+
+        Les fonctionnalités devront être testées avec des personnes
+
+        concernées, leurs familles et des spécialistes.
+
+      </p>
+
+      <div class="notice">
+
+        Notre objectif est de progresser vers les recommandations
+
+        WCAG du W3C et de vérifier concrètement les adaptations
+
+        sur les différentes pages du site.
+
+      </div>
+
+    </section>
+
+    <section class="section">
+
+      <h2>Un projet ouvert à tous</h2>
+
+      <p style="text-align:center;">
+
+        La découverte de la Parole de Dieu ne doit pas être réservée
+
+        à certaines personnes.
+
+        Chacun doit pouvoir trouver une manière adaptée
+
+        de lire, écouter, regarder et apprendre.
+
+      </p>
+
+      <div class="notice">
+
+        <strong>L'accessibilité fait partie de notre engagement.</strong>
+
+        <br>
+
+        Les adaptations seront développées progressivement.
+
+        Cette page présente les objectifs du projet :
+
+        elle ne signifie pas que toutes les fonctionnalités
+
+        sont déjà opérationnelles.
+
+      </div>
+
+      <div class="notice">
+
+        La Parole Vivante souhaite rester gratuite,
+
+        sans abonnement ni paiement pour accéder
+
+        aux contenus essentiels.
+
+      </div>
+
+    </section>
+
+    <nav>
+
+      <a href="espace-famille.html">Espace famille</a>
+
+      <a href="aventures.html">Aventures bibliques</a>
+
+      <a href="rencontres-internationales.html">Rencontres internationales</a>
+
+      <a href="univers.html">← Retour à l'univers</a>
+
+    </nav>
+
+    <footer>
+
+      <p>La Parole Vivante</p>
+
+      <p>Une parole, une histoire, une lumière pour tous. ✨</p>
+
+    </footer>
+
+  </main>
+
+</body>
+
+</html>
