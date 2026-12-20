@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Résous des énigmes bibliques et découvre les personnages et les histoires de la Bible.">
+
+<title>Défis et énigmes bibliques - La Parole Vivante</title>
+
+<style>
+
+* {
+
+  box-sizing: border-box;
+
+}
+
+html {
+
+  scroll-behavior: smooth;
+
+}
+
+body {
+
+  margin: 0;
+
+  padding: 25px 15px 40px;
+
+  min-height: 100vh;
+
+  background: linear-gradient(180deg, #fffdf6, #f7ebc9);
+
+  color: #493719;
+
+  font-family: Georgia, serif;
+
+  line-height: 1.7;
+
+}
+
+.container {
+
+  max-width: 850px;
+
+  margin: auto;
+
+}
+
+.skip-link {
+
+  position: absolute;
+
+  left: -9999px;
+
+  top: 10px;
+
+  background: white;
+
+  color: #493719;
+
+  padding: 12px;
+
+  z-index: 10;
+
+}
+
+.skip-link:focus {
+
+  left: 10px;
+
+}
+
+header {
+
+  text-align: center;
+
+  margin-bottom: 25px;
+
+}
+
+.brand {
+
+  color: #bd872c;
+
+  font-weight: bold;
+
+  letter-spacing: 2px;
+
+}
+
+h1, h2, h3 {
+
+  color: #bd872c;
+
+  text-align: center;
+
+}
+
+h1 {
+
+  font-size: clamp(1.8rem, 5vw, 2.6rem);
+
+}
+
+.subtitle {
+
+  text-align: center;
+
+  font-style: italic;
+
+}
+
+.hero {
+
+  padding: 30px 20px;
+
+  margin: 25px auto;
+
+  border: 9px solid #e3ad43;
+
+  border-radius: 28px;
+
+  background: linear-gradient(145deg, #fff8e9, #f4dfad);
+
+  text-align: center;
+
+}
+
+section {
+
+  background: #fffdfb;
+
+  border: 2px solid #e3ad43;
+
+  border-radius: 30px;
+
+  padding: 25px;
+
+  margin: 30px 0;
+
+}
+
+.riddle-card {
+
+  background: #fff8e9;
+
+  border: 2px solid #e3ad43;
+
+  border-radius: 22px;
+
+  padding: 22px;
+
+  margin: 20px 0;
+
+}
+
+.riddle-icon {
+
+  font-size: 2.5rem;
+
+  text-align: center;
+
+}
+
+.clue {
+
+  background: #fffdfb;
+
+  border-left: 4px solid #bd872c;
+
+  border-radius: 10px;
+
+  padding: 12px 15px;
+
+  margin: 12px 0;
+
+}
+
+.answers {
+
+  display: grid;
+
+  gap: 12px;
+
+  margin-top: 20px;
+
+}
+
+button, .nav-button {
+
+  display: inline-block;
+
+  border: none;
+
+  border-radius: 25px;
+
+  background: #bd872c;
+
+  color: white;
+
+  padding: 12px 22px;
+
+  margin: 8px 4px;
+
+  font-family: Georgia, serif;
+
+  font-size: 1rem;
+
+  font-weight: bold;
+
+  text-decoration: none;
+
+  cursor: pointer;
+
+}
+
+button:hover, .nav-button:hover {
+
+  background: #94651b;
+
+}
+
+button:focus-visible, a:focus-visible {
+
+  outline: 4px solid #493719;
+
+  outline-offset: 4px;
+
+}
+
+.answer-button {
+
+  width: 100%;
+
+  margin: 0;
+
+  background: #fffdfb;
+
+  color: #493719;
+
+  border: 2px solid #d8b36e;
+
+  border-radius: 15px;
+
+  text-align: left;
+
+  padding: 15px;
+
+  font-weight: normal;
+
+}
+
+.answer-button:hover:not(:disabled) {
+
+  background: #f8edda;
+
+  color: #493719;
+
+}
+
+.answer-button.correct {
+
+  background: #e2f2df;
+
+  border-color: #458348;
+
+  color: #244d27;
+
+}
+
+.answer-button.incorrect {
+
+  background: #f9e1dc;
+
+  border-color: #b84a3a;
+
+  color: #782b22;
+
+}
+
+.feedback {
+
+  background: #fff6e3;
+
+  border: 2px solid #e3ad43;
+
+  border-radius: 18px;
+
+  padding: 18px;
+
+  margin-top: 20px;
+
+}
+
+.feedback h3 {
+
+  text-align: left;
+
+}
+
+.progress-area {
+
+  margin: 15px 0 25px;
+
+}
+
+.progress-text {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  gap: 10px;
+
+  flex-wrap: wrap;
+
+  font-weight: bold;
+
+}
+
+.progress-bar {
+
+  height: 13px;
+
+  border-radius: 20px;
+
+  background: #eadbbd;
+
+  overflow: hidden;
+
+  margin-top: 8px;
+
+}
+
+.progress-fill {
+
+  height: 100%;
+
+  width: 0;
+
+  background: #bd872c;
+
+  transition: width 0.3s;
+
+}
+
+.score {
+
+  font-size: 2rem;
+
+  color: #bd872c;
+
+  font-weight: bold;
+
+  text-align: center;
+
+}
+
+.center {
+
+  text-align: center;
+
+}
+
+.hidden {
+
+  display: none !important;
+
+}
+
+.navigation {
+
+  background: #fffdfb;
+
+  border: 2px solid #e3ad43;
+
+  border-radius: 25px;
+
+  padding: 20px;
+
+  margin-top: 35px;
+
+  text-align: center;
+
+}
+
+footer {
+
+  text-align: center;
+
+  margin-top: 30px;
+
+  color: #795c2d;
+
+}
+
+@media (max-width: 500px) {
+
+  section {
+
+    padding: 18px;
+
+  }
+
+  .hero {
+
+    padding: 25px 12px;
+
+    border-width: 6px;
+
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  *, *::before, *::after {
+
+    scroll-behavior: auto !important;
+
+    transition: none !important;
+
+  }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+<div class="container">
+
+<header>
+
+  <div class="brand">✨ LA PAROLE VIVANTE ✨</div>
+
+  <h1>Défis et énigmes bibliques</h1>
+
+  <p class="subtitle">Ouvre bien les yeux, réfléchis et découvre les secrets des récits bibliques !</p>
+
+</header>
+
+<main id="contenu">
+
+<div class="hero">
+
+  <h2>🧩 À toi de résoudre les énigmes !</h2>
+
+  <p>
+
+    Lis attentivement les indices, réfléchis et trouve le bon personnage
+
+    ou le bon événement de la Bible.
+
+  </p>
+
+  <p><strong>Tu as cinq énigmes à résoudre. Bonne aventure !</strong></p>
+
+</div>
+
+<section id="game">
+
+  <div class="progress-area">
+
+    <div class="progress-text">
+
+      <span id="questionNumber">Énigme 1 sur 5</span>
+
+      <span id="scoreDisplay">Score : 0</span>
+
+    </div>
+
+    <div
+
+      class="progress-bar"
+
+      id="progressBar"
+
+      role="progressbar"
+
+      aria-label="Progression des énigmes"
+
+      aria-valuemin="0"
+
+      aria-valuemax="5"
+
+      aria-valuenow="0">
+
+      <div class="progress-fill" id="progressFill"></div>
+
+    </div>
+
+  </div>
+
+  <div class="riddle-card">
+
+    <div class="riddle-icon" aria-hidden="true">🔎</div>
+
+    <h2 id="riddleTitle">Qui suis-je ?</h2>
+
+    <div id="clues"></div>
+
+    <h3>Quelle est la bonne réponse ?</h3>
+
+    <div class="answers" id="answers"></div>
+
+  </div>
+
+  <div class="feedback hidden" id="feedback" aria-live="polite">
+
+    <h3 id="feedbackTitle"></h3>
+
+    <p id="feedbackText"></p>
+
+    <p><strong>Pour lire le récit :</strong> <span id="reference"></span></p>
+
+    <div class="center">
+
+      <button type="button" id="nextButton" onclick="nextRiddle()">
+
+        Énigme suivante
+
+      </button>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section id="result" class="hidden" aria-live="polite">
+
+  <h2>🎉 Aventure terminée !</h2>
+
+  <p class="score" id="finalScore"></p>
+
+  <p class="center" id="resultMessage"></p>
+
+  <div class="center">
+
+    <button type="button" onclick="restartGame()">Recommencer</button>
+
+  </div>
+
+</section>
+
+<section>
+
+  <h2>Une parole à retenir</h2>
+
+  <blockquote class="center">
+
+    « Demandez, et l'on vous donnera ; cherchez, et vous trouverez. »
+
+  </blockquote>
+
+  <p class="center"><strong>Matthieu 7:7</strong></p>
+
+</section>
+
+<div class="navigation">
+
+  <h3>Continuer l'aventure</h3>
+
+  <a class="nav-button" href="aventures.html">Retour aux aventures</a>
+
+  <a class="nav-button" href="univers.html">Retour à l'univers</a>
+
+</div>
+
+</main>
+
+<footer>
+
+  <p>✨ La Parole Vivante — Découvrir la Bible ensemble ✨</p>
+
+</footer>
+
+</div>
+
+<script>
+
+const riddles = [
+
+  {
+
+    title: "Qui suis-je ?",
+
+    clues: [
+
+      "J'ai construit un grand bateau sur l'ordre de Dieu.",
+
+      "J'ai accueilli ma famille et des animaux dans ce bateau.",
+
+      "Après le déluge, un arc-en-ciel a été un signe de l'alliance de Dieu."
+
+    ],
+
+    answers: ["Moïse", "Noé", "Abraham"],
+
+    correct: 1,
+
+    explanation: "C'est Noé ! Dieu lui a demandé de construire une arche pour préserver sa famille et les animaux pendant le déluge.",
+
+    reference: "Genèse 6 à 9"
+
+  },
+
+  {
+
+    title: "Qui suis-je ?",
+
+    clues: [
+
+      "J'étais une jeune femme juive vivant en Perse.",
+
+      "Je suis devenue reine.",
+
+      "J'ai risqué ma vie pour défendre mon peuple."
+
+    ],
+
+    answers: ["Ruth", "Marie", "Esther"],
+
+    correct: 2,
+
+    explanation: "C'est Esther ! Avec courage, elle est allée auprès du roi pour demander la protection de son peuple.",
+
+    reference: "Esther 2 à 8"
+
+  },
+
+  {
+
+    title: "Qui suis-je ?",
+
+    clues: [
+
+      "J'étais un jeune berger.",
+
+      "J'ai affronté un géant nommé Goliath.",
+
+      "J'ai placé ma confiance en Dieu."
+
+    ],
+
+    answers: ["David", "Saül", "Salomon"],
+
+    correct: 0,
+
+    explanation: "C'est David ! Il a affronté Goliath sans armure et a remporté la victoire avec une fronde et une pierre.",
+
+    reference: "1 Samuel 17"
+
+  },
+
+  {
+
+    title: "Qui suis-je ?",
+
+    clues: [
+
+      "J'étais un homme de petite taille.",
+
+      "Je voulais voir Jésus, mais la foule m'en empêchait.",
+
+      "Je suis monté dans un arbre pour le voir passer."
+
+    ],
+
+    answers: ["Bartimée", "Zachée", "Nicodème"],
+
+    correct: 1,
+
+    explanation: "C'est Zachée ! Il est monté sur un sycomore pour voir Jésus. Jésus l'a appelé et est venu chez lui.",
+
+    reference: "Luc 19:1-10"
+
+  },
+
+  {
+
+    title: "Quel événement suis-je ?",
+
+    clues: [
+
+      "Le peuple d'Israël était devant un obstacle.",
+
+      "Dieu a demandé à Josué de faire avancer le peuple.",
+
+      "Les eaux se sont arrêtées et le peuple a traversé à pied sec."
+
+    ],
+
+    answers: [
+
+      "La traversée de la mer Rouge",
+
+      "La traversée du Jourdain",
+
+      "La chute des murailles de Jéricho"
+
+    ],
+
+    correct: 1,
+
+    explanation: "C'est la traversée du Jourdain ! Les prêtres portant l'arche de l'alliance sont entrés dans le fleuve et les eaux se sont arrêtées.",
+
+    reference: "Josué 3 à 4"
+
+  }
+
+];
+
+let current = 0;
+
+let score = 0;
+
+let answered = false;
+
+function showRiddle() {
+
+  answered = false;
+
+  const riddle = riddles[current];
+
+  document.getElementById("questionNumber").textContent =
+
+    "Énigme " + (current + 1) + " sur " + riddles.length;
+
+  document.getElementById("scoreDisplay").textContent =
+
+    "Score : " + score;
+
+  document.getElementById("riddleTitle").textContent =
+
+    riddle.title;
+
+  document.getElementById("progressFill").style.width =
+
+    (current / riddles.length * 100) + "%";
+
+  document.getElementById("progressBar").setAttribute(
+
+    "aria-valuenow",
+
+    current
+
+  );
+
+  document.getElementById("feedback").classList.add("hidden");
+
+  const clues = document.getElementById("clues");
+
+  clues.replaceChildren();
+
+  riddle.clues.forEach((clue, index) => {
+
+    const paragraph = document.createElement("p");
+
+    paragraph.className = "clue";
+
+    paragraph.textContent = "Indice " + (index + 1) + " : " + clue;
+
+    clues.appendChild(paragraph);
+
+  });
+
+  const answers = document.getElementById("answers");
+
+  answers.replaceChildren();
+
+  riddle.answers.forEach((answer, index) => {
+
+    const button = document.createElement("button");
+
+    button.type = "button";
+
+    button.className = "answer-button";
+
+    button.textContent = answer;
+
+    button.addEventListener("click", () => checkAnswer(index, button));
+
+    answers.appendChild(button);
+
+  });
+
+}
+
+function checkAnswer(index, selectedButton) {
+
+  if (answered) return;
+
+  answered = true;
+
+  const riddle = riddles[current];
+
+  const buttons = document.querySelectorAll(".answer-button");
+
+  buttons.forEach((button, i) => {
+
+    button.disabled = true;
+
+    if (i === riddle.correct) {
+
+      button.classList.add("correct");
+
+    }
+
+  });
+
+  if (index === riddle.correct) {
+
+    score++;
+
+    document.getElementById("feedbackTitle").textContent =
+
+      "👏 Bravo ! Bonne réponse !";
+
+  } else {
+
+    selectedButton.classList.add("incorrect");
+
+    document.getElementById("feedbackTitle").textContent =
+
+      "Continue à apprendre !";
+
+  }
+
+  document.getElementById("scoreDisplay").textContent =
+
+    "Score : " + score;
+
+  document.getElementById("feedbackText").textContent =
+
+    riddle.explanation;
+
+  document.getElementById("reference").textContent =
+
+    riddle.reference;
+
+  document.getElementById("feedback").classList.remove("hidden");
+
+  document.getElementById("nextButton").textContent =
+
+    current === riddles.length - 1
+
+      ? "Voir mon résultat"
+
+      : "Énigme suivante";
+
+}
+
+function nextRiddle() {
+
+  current++;
+
+  if (current < riddles.length) {
+
+    showRiddle();
+
+  } else {
+
+    showResult();
+
+  }
+
+}
+
+function showResult() {
+
+  document.getElementById("game").classList.add("hidden");
+
+  document.getElementById("result").classList.remove("hidden");
+
+  document.getElementById("finalScore").textContent =
+
+    score + " / " + riddles.length;
+
+  let message;
+
+  if (score === 5) {
+
+    message = "Excellent ! Tu as résolu toutes les énigmes !";
+
+  } else if (score >= 3) {
+
+    message = "Très bien ! Tu as découvert de belles histoires bibliques.";
+
+  } else {
+
+    message = "Bravo pour ta participation ! Continue à découvrir la Bible.";
+
+  }
+
+  document.getElementById("resultMessage").textContent = message;
+
+  document.getElementById("result").scrollIntoView({
+
+    behavior: "smooth"
+
+  });
+
+}
+
+function restartGame() {
+
+  current = 0;
+
+  score = 0;
+
+  document.getElementById("result").classList.add("hidden");
+
+  document.getElementById("game").classList.remove("hidden");
+
+  showRiddle();
+
+  document.getElementById("game").scrollIntoView({
+
+    behavior: "smooth"
+
+  });
+
+}
+
+showRiddle();
+
+</script>
+
+</body>
+
+</html>
