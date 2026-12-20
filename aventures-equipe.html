@@ -1,0 +1,1051 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Relève des défis bibliques en équipe, apprends à coopérer et découvre les valeurs de la Bible.">
+
+<title>Les aventures en équipe - La Parole Vivante</title>
+
+<style>
+
+* {
+
+  box-sizing: border-box;
+
+}
+
+html {
+
+  scroll-behavior: smooth;
+
+}
+
+body {
+
+  margin: 0;
+
+  padding: 25px 15px 40px;
+
+  min-height: 100vh;
+
+  background: linear-gradient(180deg, #fffdf6, #f7ebc9);
+
+  color: #493719;
+
+  font-family: Georgia, serif;
+
+  line-height: 1.7;
+
+}
+
+.skip-link {
+
+  position: absolute;
+
+  left: -9999px;
+
+  top: 10px;
+
+  padding: 12px;
+
+  background: white;
+
+  z-index: 10;
+
+}
+
+.skip-link:focus {
+
+  left: 10px;
+
+}
+
+.container {
+
+  max-width: 850px;
+
+  margin: auto;
+
+}
+
+header {
+
+  text-align: center;
+
+  margin-bottom: 25px;
+
+}
+
+.brand {
+
+  color: #bd872c;
+
+  font-weight: bold;
+
+  letter-spacing: 2px;
+
+}
+
+h1, h2, h3 {
+
+  color: #bd872c;
+
+  text-align: center;
+
+}
+
+h1 {
+
+  font-size: 2rem;
+
+  line-height: 1.3;
+
+}
+
+.subtitle {
+
+  text-align: center;
+
+  font-style: italic;
+
+}
+
+.hero {
+
+  padding: 30px 20px;
+
+  margin: 25px auto;
+
+  border: 9px solid #e3ad43;
+
+  border-radius: 28px;
+
+  background: linear-gradient(145deg, #fff8e9, #f4dfad);
+
+  text-align: center;
+
+}
+
+section {
+
+  background: #fffdfb;
+
+  border: 2px solid #e3ad43;
+
+  border-radius: 25px;
+
+  padding: 24px;
+
+  margin: 28px 0;
+
+}
+
+.lesson {
+
+  background: #fff8e9;
+
+  border: 1px solid #e3ad43;
+
+  border-radius: 18px;
+
+  padding: 18px;
+
+  margin: 18px 0;
+
+}
+
+input {
+
+  display: block;
+
+  width: 100%;
+
+  max-width: 450px;
+
+  margin: 15px auto;
+
+  padding: 13px;
+
+  border: 2px solid #d9ad55;
+
+  border-radius: 12px;
+
+  font-family: Georgia, serif;
+
+  font-size: 1rem;
+
+  background: white;
+
+  color: #493719;
+
+}
+
+button, .nav-button {
+
+  display: inline-block;
+
+  border: none;
+
+  border-radius: 25px;
+
+  background: #bd872c;
+
+  color: white;
+
+  padding: 13px 22px;
+
+  font-family: Georgia, serif;
+
+  font-size: 1rem;
+
+  cursor: pointer;
+
+  text-decoration: none;
+
+  text-align: center;
+
+}
+
+button:hover, .nav-button:hover {
+
+  background: #94651b;
+
+}
+
+button:focus-visible, a:focus-visible, input:focus-visible {
+
+  outline: 4px solid #493719;
+
+  outline-offset: 4px;
+
+}
+
+button:disabled {
+
+  opacity: 0.65;
+
+  cursor: not-allowed;
+
+}
+
+.answers {
+
+  display: grid;
+
+  gap: 12px;
+
+  margin-top: 18px;
+
+}
+
+.answers button {
+
+  width: 100%;
+
+  background: #fffdfb;
+
+  color: #493719;
+
+  border: 2px solid #d9ad55;
+
+}
+
+.answers button:hover {
+
+  background: #fff0cc;
+
+  color: #493719;
+
+}
+
+.step {
+
+  display: none;
+
+}
+
+.step.active {
+
+  display: block;
+
+}
+
+.feedback {
+
+  min-height: 50px;
+
+  padding: 12px;
+
+  margin-top: 15px;
+
+  background: #fff8e9;
+
+  border-radius: 12px;
+
+}
+
+.progress-container {
+
+  height: 14px;
+
+  overflow: hidden;
+
+  border-radius: 20px;
+
+  background: #eadbbd;
+
+  margin: 15px 0;
+
+}
+
+.progress-bar {
+
+  height: 100%;
+
+  width: 0%;
+
+  background: #bd872c;
+
+  transition: width 0.3s ease;
+
+}
+
+.score {
+
+  text-align: center;
+
+  color: #94651b;
+
+  font-weight: bold;
+
+}
+
+.result {
+
+  display: none;
+
+  text-align: center;
+
+}
+
+.verse {
+
+  background: #fff8e9;
+
+  border-left: 4px solid #bd872c;
+
+  padding: 15px;
+
+  font-style: italic;
+
+  margin: 20px 0;
+
+}
+
+.navigation {
+
+  text-align: center;
+
+  background: #fffdfb;
+
+  border: 2px solid #e3ad43;
+
+  border-radius: 25px;
+
+  padding: 25px;
+
+  margin-top: 35px;
+
+}
+
+.navigation a {
+
+  margin: 8px;
+
+}
+
+footer {
+
+  text-align: center;
+
+  margin-top: 35px;
+
+  color: #80632f;
+
+}
+
+@media (max-width: 600px) {
+
+  h1 {
+
+    font-size: 1.65rem;
+
+  }
+
+  section {
+
+    padding: 18px;
+
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  html {
+
+    scroll-behavior: auto;
+
+  }
+
+  * {
+
+    transition: none !important;
+
+  }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+<div class="container">
+
+<header>
+
+  <p class="brand">✨ LA PAROLE VIVANTE ✨</p>
+
+  <h1>🤝 Les aventures en équipe</h1>
+
+  <p class="subtitle">Ensemble, relevons les défis de la Bible !</p>
+
+</header>
+
+<main id="contenu">
+
+<div class="hero">
+
+  <div style="font-size:3.5rem;">🌟🤝🌟</div>
+
+  <h2>Le grand défi de l'entraide</h2>
+
+  <p>
+
+    Aujourd'hui, vous allez jouer ensemble !
+
+    Discutez, réfléchissez et choisissez les réponses
+
+    en équipe pour réussir votre aventure.
+
+  </p>
+
+  <p><strong>Le plus important n'est pas de gagner, mais d'avancer ensemble !</strong></p>
+
+</div>
+
+<section id="preparation">
+
+  <h2>👥 Préparez votre équipe</h2>
+
+  <p>
+
+    Réunissez les participants autour d'un même appareil.
+
+    Choisissez un nom pour votre équipe.
+
+  </p>
+
+  <label for="teamName">Nom de votre équipe (facultatif)</label>
+
+  <input
+
+    type="text"
+
+    id="teamName"
+
+    maxlength="35"
+
+    placeholder="Exemple : Les bâtisseurs"
+
+  >
+
+  <div class="lesson">
+
+    <h3>📜 Les règles du défi</h3>
+
+    <ul>
+
+      <li>Écoutez les idées de chaque participant.</li>
+
+      <li>Discutez ensemble avant de répondre.</li>
+
+      <li>Choisissez une seule réponse pour toute l'équipe.</li>
+
+      <li>Respectez-vous et encouragez-vous.</li>
+
+      <li>Apprenez ensemble, même si vous vous trompez.</li>
+
+    </ul>
+
+  </div>
+
+  <p style="text-align:center;">
+
+    <button type="button" id="startButton">Commencer le défi</button>
+
+  </p>
+
+</section>
+
+<section id="game" style="display:none;">
+
+  <h2 id="teamTitle">🌟 Votre défi commence !</h2>
+
+  <div
+
+    class="progress-container"
+
+    id="progressContainer"
+
+    role="progressbar"
+
+    aria-label="Progression du défi"
+
+    aria-valuemin="0"
+
+    aria-valuemax="5"
+
+    aria-valuenow="0"
+
+  >
+
+    <div class="progress-bar" id="progressBar"></div>
+
+  </div>
+
+  <p class="score" id="progressText">Question 1 sur 5</p>
+
+  <p class="score" id="scoreText" aria-live="polite">Points : 0 / 5</p>
+
+  <div id="steps">
+
+    <div class="step active">
+
+      <h3>Défi 1 — Construire ensemble</h3>
+
+      <div class="lesson">
+
+        Dans le livre de la Genèse, Noé reçoit une mission :
+
+        construire une arche.
+
+      </div>
+
+      <div class="question">
+
+        <p><strong>Quelle attitude a aidé Noé à accomplir sa mission ?</strong></p>
+
+        <div class="answers">
+
+          <button type="button" data-correct="false">Penser uniquement à lui-même</button>
+
+          <button type="button" data-correct="true">Écouter les instructions de Dieu</button>
+
+          <button type="button" data-correct="false">Abandonner dès la première difficulté</button>
+
+        </div>
+
+        <p class="feedback" aria-live="polite"></p>
+
+      </div>
+
+    </div>
+
+    <div class="step">
+
+      <h3>Défi 2 — S'entraider</h3>
+
+      <div class="lesson">
+
+        Dans l'histoire de l'Exode, Moïse conduit le peuple
+
+        d'Israël à travers le désert.
+
+      </div>
+
+      <div class="question">
+
+        <p><strong>Que pouvons-nous apprendre de l'entraide dans une équipe ?</strong></p>
+
+        <div class="answers">
+
+          <button type="button" data-correct="false">Laisser les autres se débrouiller</button>
+
+          <button type="button" data-correct="false">Se moquer de ceux qui ont des difficultés</button>
+
+          <button type="button" data-correct="true">Soutenir les autres et avancer ensemble</button>
+
+        </div>
+
+        <p class="feedback" aria-live="polite"></p>
+
+      </div>
+
+    </div>
+
+    <div class="step">
+
+      <h3>Défi 3 — Le courage</h3>
+
+      <div class="lesson">
+
+        David se présente devant Goliath alors que beaucoup
+
+        ont peur de l'affronter.
+
+      </div>
+
+      <div class="question">
+
+        <p><strong>Quelle qualité David montre-t-il ?</strong></p>
+
+        <div class="answers">
+
+          <button type="button" data-correct="true">Le courage et la confiance en Dieu</button>
+
+          <button type="button" data-correct="false">La volonté de se vanter</button>
+
+          <button type="button" data-correct="false">Le mépris des autres</button>
+
+        </div>
+
+        <p class="feedback" aria-live="polite"></p>
+
+      </div>
+
+    </div>
+
+    <div class="step">
+
+      <h3>Défi 4 — L'accueil</h3>
+
+      <div class="lesson">
+
+        Jésus accueille les personnes et leur enseigne
+
+        l'amour du prochain.
+
+      </div>
+
+      <div class="question">
+
+        <p><strong>Comment une équipe peut-elle accueillir un nouveau participant ?</strong></p>
+
+        <div class="answers">
+
+          <button type="button" data-correct="false">L'ignorer</button>
+
+          <button type="button" data-correct="true">Lui souhaiter la bienvenue et l'intégrer</button>
+
+          <button type="button" data-correct="false">Lui interdire de participer</button>
+
+        </div>
+
+        <p class="feedback" aria-live="polite"></p>
+
+      </div>
+
+    </div>
+
+    <div class="step">
+
+      <h3>Défi 5 — L'amour du prochain</h3>
+
+      <div class="lesson">
+
+        Jésus enseigne que nous devons aimer notre prochain
+
+        comme nous-mêmes.
+
+      </div>
+
+      <div class="question">
+
+        <p><strong>Quelle attitude représente le mieux cet enseignement ?</strong></p>
+
+        <div class="answers">
+
+          <button type="button" data-correct="false">Vouloir toujours avoir raison</button>
+
+          <button type="button" data-correct="false">Refuser d'aider les autres</button>
+
+          <button type="button" data-correct="true">Agir avec amour, respect et bienveillance</button>
+
+        </div>
+
+        <p class="feedback" aria-live="polite"></p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="result" id="result" aria-live="polite">
+
+    <h2>🏆 Défi terminé !</h2>
+
+    <p id="finalTeam"></p>
+
+    <p id="finalScore"></p>
+
+    <p id="finalMessage"></p>
+
+    <div class="verse">
+
+      « Aime ton prochain comme toi-même. »
+
+      <br>
+
+      <strong>Matthieu 22:39</strong>
+
+    </div>
+
+    <div class="lesson">
+
+      <h3>❤️ Votre victoire collective</h3>
+
+      <p>
+
+        Une équipe grandit lorsqu'elle apprend à écouter,
+
+        à respecter, à encourager et à aider chaque personne.
+
+      </p>
+
+      <p>
+
+        Continuez à avancer ensemble dans l'amour et la bienveillance.
+
+      </p>
+
+    </div>
+
+    <button type="button" id="restartButton">Rejouer en équipe</button>
+
+  </div>
+
+</section>
+
+<section>
+
+  <h2>📖 Les passages à découvrir</h2>
+
+  <ul>
+
+    <li>Noé : Genèse 6 à 9</li>
+
+    <li>Moïse : Exode 3 et les chapitres suivants</li>
+
+    <li>David et Goliath : 1 Samuel 17</li>
+
+    <li>Jésus et l'accueil : Marc 10:13-16</li>
+
+    <li>L'amour du prochain : Matthieu 22:34-40</li>
+
+  </ul>
+
+</section>
+
+<div class="navigation">
+
+  <h2>✨ Continuer l'aventure</h2>
+
+  <a class="nav-button" href="aventures.html">Retour aux aventures</a>
+
+  <a class="nav-button" href="univers.html">Retour à l'univers</a>
+
+</div>
+
+</main>
+
+<footer>
+
+  ✨ La Parole Vivante — Grandir ensemble dans la foi ✨
+
+</footer>
+
+</div>
+
+<script>
+
+const steps = Array.from(document.querySelectorAll(".step"));
+
+const startButton = document.getElementById("startButton");
+
+const restartButton = document.getElementById("restartButton");
+
+const preparation = document.getElementById("preparation");
+
+const game = document.getElementById("game");
+
+const progressBar = document.getElementById("progressBar");
+
+const progressText = document.getElementById("progressText");
+
+const scoreText = document.getElementById("scoreText");
+
+const progressContainer = document.getElementById("progressContainer");
+
+const result = document.getElementById("result");
+
+const teamNameInput = document.getElementById("teamName");
+
+let currentStep = 0;
+
+let score = 0;
+
+let answered = false;
+
+let teamName = "";
+
+function updateProgress() {
+
+  const percentage = (currentStep / steps.length) * 100;
+
+  progressBar.style.width = percentage + "%";
+
+  progressContainer.setAttribute("aria-valuenow", currentStep);
+
+  progressText.textContent =
+
+    "Question " + Math.min(currentStep + 1, steps.length) +
+
+    " sur " + steps.length;
+
+  scoreText.textContent = "Points : " + score + " / 5";
+
+}
+
+function showStep(index) {
+
+  steps.forEach((step, i) => {
+
+    step.classList.toggle("active", i === index);
+
+  });
+
+  updateProgress();
+
+}
+
+function resetGame() {
+
+  currentStep = 0;
+
+  score = 0;
+
+  answered = false;
+
+  result.style.display = "none";
+
+  steps.forEach(step => {
+
+    step.querySelectorAll("button").forEach(button => {
+
+      button.disabled = false;
+
+    });
+
+    step.querySelector(".feedback").textContent = "";
+
+  });
+
+  showStep(0);
+
+}
+
+function startGame() {
+
+  teamName = teamNameInput.value.trim() || "Notre équipe";
+
+  document.getElementById("teamTitle").textContent =
+
+    "🌟 " + teamName + " : à vous de jouer !";
+
+  preparation.style.display = "none";
+
+  game.style.display = "block";
+
+  resetGame();
+
+  game.scrollIntoView();
+
+}
+
+function finishGame() {
+
+  steps.forEach(step => {
+
+    step.classList.remove("active");
+
+  });
+
+  progressBar.style.width = "100%";
+
+  progressContainer.setAttribute("aria-valuenow", steps.length);
+
+  progressText.textContent = "Défi terminé !";
+
+  scoreText.textContent = "Points : " + score + " / 5";
+
+  document.getElementById("finalTeam").textContent =
+
+    "Bravo à " + teamName + " !";
+
+  document.getElementById("finalScore").textContent =
+
+    "Votre équipe a obtenu " + score + " bonne(s) réponse(s) sur 5.";
+
+  let message = "";
+
+  if (score === 5) {
+
+    message = "Magnifique ! Vous avez réussi tous les défis ensemble !";
+
+  } else if (score >= 3) {
+
+    message = "Bravo ! Votre équipe a accompli une belle aventure.";
+
+  } else {
+
+    message = "Merci d'avoir participé ! Continuez à apprendre et à vous entraider.";
+
+  }
+
+  document.getElementById("finalMessage").textContent = message;
+
+  result.style.display = "block";
+
+  result.scrollIntoView();
+
+}
+
+steps.forEach((step, index) => {
+
+  const buttons = step.querySelectorAll(".answers button");
+
+  const feedback = step.querySelector(".feedback");
+
+  buttons.forEach(button => {
+
+    button.addEventListener("click", () => {
+
+      if (answered || index !== currentStep) return;
+
+      answered = true;
+
+      const correct = button.dataset.correct === "true";
+
+      buttons.forEach(choice => {
+
+        choice.disabled = true;
+
+      });
+
+      if (correct) {
+
+        score++;
+
+        feedback.textContent =
+
+          "✨ Bravo à toute l'équipe ! Bonne réponse !";
+
+      } else {
+
+        const correctAnswer =
+
+          step.querySelector('[data-correct="true"]').textContent;
+
+        feedback.textContent =
+
+          "Continuez à apprendre ensemble ! La bonne réponse était : " +
+
+          correctAnswer + ".";
+
+      }
+
+      updateProgress();
+
+      const nextButton = document.createElement("button");
+
+      nextButton.type = "button";
+
+      nextButton.textContent =
+
+        index === steps.length - 1
+
+          ? "Voir le résultat"
+
+          : "Défi suivant";
+
+      nextButton.addEventListener("click", () => {
+
+        currentStep++;
+
+        answered = false;
+
+        if (currentStep < steps.length) {
+
+          showStep(currentStep);
+
+          game.scrollIntoView();
+
+        } else {
+
+          finishGame();
+
+        }
+
+      });
+
+      feedback.appendChild(document.createElement("br"));
+
+      feedback.appendChild(nextButton);
+
+    });
+
+  });
+
+});
+
+startButton.addEventListener("click", startGame);
+
+restartButton.addEventListener("click", () => {
+
+  preparation.style.display = "block";
+
+  game.style.display = "none";
+
+  resetGame();
+
+  preparation.scrollIntoView();
+
+});
+
+</script>
+
+</body>
+
+</html>
