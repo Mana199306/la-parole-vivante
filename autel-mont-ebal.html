@@ -30,21 +30,59 @@
 
       margin: 0;
 
-      padding: 20px;
+      padding: 25px 15px 40px;
 
       font-family: Georgia, serif;
 
-      color: #f8f0dc;
+      color: #493719;
 
-      background: linear-gradient(145deg, #09172c, #1b3150, #10182a);
+      background: linear-gradient(180deg, #fffdf6, #f7ebc9);
 
-      line-height: 1.8;
+      line-height: 1.7;
+
+    }
+
+    a:focus-visible,
+
+    button:focus-visible,
+
+    input:focus-visible,
+
+    textarea:focus-visible {
+
+      outline: 3px solid #94651b;
+
+      outline-offset: 4px;
+
+    }
+
+    .skip-link {
+
+      position: absolute;
+
+      left: -9999px;
+
+      top: 10px;
+
+      background: #fffdf6;
+
+      color: #493719;
+
+      padding: 12px;
+
+      z-index: 10;
+
+    }
+
+    .skip-link:focus {
+
+      left: 10px;
 
     }
 
     .container {
 
-      max-width: 950px;
+      max-width: 850px;
 
       margin: auto;
 
@@ -54,27 +92,29 @@
 
       text-align: center;
 
-      padding: 45px 15px 30px;
+      padding: 25px 15px 20px;
 
     }
 
     .surtitle {
 
-      color: #e7c77e;
+      color: #bd872c;
 
       letter-spacing: 3px;
 
       text-transform: uppercase;
 
-      font-size: .85rem;
+      font-size: .9rem;
+
+      font-weight: bold;
 
     }
 
     h1 {
 
-      color: #f3d58d;
+      color: #bd872c;
 
-      font-size: clamp(2rem, 6vw, 3.4rem);
+      font-size: clamp(2rem, 6vw, 3rem);
 
       line-height: 1.2;
 
@@ -84,7 +124,7 @@
 
     h2 {
 
-      color: #f0d28b;
+      color: #bd872c;
 
       font-size: 1.65rem;
 
@@ -100,9 +140,11 @@
 
     .subtitle {
 
-      color: #e7dfce;
+      color: #493719;
 
       font-size: 1.1rem;
+
+      font-style: italic;
 
     }
 
@@ -114,11 +156,13 @@
 
       padding: 8px 18px;
 
-      border: 1px solid #c9a85e;
+      border: 1px solid #e3ad43;
 
       border-radius: 30px;
 
-      color: #f5d991;
+      color: #79591f;
+
+      background: #fff8e9;
 
     }
 
@@ -126,15 +170,15 @@
 
       text-align: center;
 
-      padding: 35px 25px;
+      padding: 30px 15px;
 
-      margin-bottom: 25px;
+      margin: 25px auto;
 
-      border: 1px solid #a98a4d;
+      border: 9px solid #e3ad43;
 
-      border-radius: 18px;
+      border-radius: 28px;
 
-      background: linear-gradient(135deg, #253b5d, #14213a);
+      background: linear-gradient(145deg, #fff8e9, #f4dfad);
 
     }
 
@@ -146,25 +190,31 @@
 
     }
 
+    .hero h2 {
+
+      color: #bd872c;
+
+    }
+
     .panel {
 
-      background: #f7efdc;
+      background: #fffdfb;
 
-      color: #263044;
+      color: #493719;
 
-      padding: 28px;
+      padding: 25px;
 
-      margin: 25px 0;
+      margin: 30px 0;
 
-      border-radius: 16px;
+      border: 2px solid #e3ad43;
 
-      box-shadow: 0 8px 25px rgba(0,0,0,.2);
+      border-radius: 30px;
 
     }
 
     .panel h2 {
 
-      color: #77551d;
+      color: #bd872c;
 
     }
 
@@ -176,15 +226,15 @@
 
     .lesson {
 
-      background: #f3e8c9;
+      background: #fff8e9;
 
-      border-left: 5px solid #bd984c;
+      border: 1px solid #e3ad43;
 
-      padding: 15px 20px;
+      padding: 18px;
 
-      margin: 15px 0;
+      margin: 18px 0;
 
-      border-radius: 8px;
+      border-radius: 18px;
 
     }
 
@@ -192,19 +242,19 @@
 
       text-align: center;
 
-      padding: 25px;
+      padding: 20px;
 
       margin: 25px 0;
 
-      border: 1px solid #c8a65f;
+      border-left: 4px solid #bd872c;
 
-      border-radius: 15px;
+      border-radius: 12px;
 
-      color: #f5d991;
+      color: #493719;
 
-      background: #14223a;
+      background: #fff8e9;
 
-      font-size: 1.15rem;
+      font-size: 1.1rem;
 
       font-style: italic;
 
@@ -214,13 +264,13 @@
 
       padding: 18px;
 
-      margin: 18px 0;
+      margin: 20px 0;
 
-      border-radius: 10px;
+      border-radius: 18px;
 
-      background: #f4ead0;
+      background: #fff6e3;
 
-      border: 1px solid #dfcda5;
+      border: 1px solid #e3ad43;
 
     }
 
@@ -228,7 +278,7 @@
 
       font-weight: bold;
 
-      color: #293751;
+      color: #493719;
 
     }
 
@@ -246,17 +296,17 @@
 
       margin-right: 9px;
 
-      accent-color: #94702f;
+      accent-color: #bd872c;
 
     }
 
     button {
 
-      border: none;
+      border: 2px solid #e3b957;
 
-      border-radius: 30px;
+      border-radius: 25px;
 
-      padding: 13px 23px;
+      padding: 13px 22px;
 
       margin: 7px 5px 7px 0;
 
@@ -268,27 +318,15 @@
 
       cursor: pointer;
 
-      color: #17223a;
+      color: white;
 
-      background: #e3c477;
+      background: #bd872c;
 
     }
 
     button:hover {
 
-      background: #f4dfa4;
-
-    }
-
-    button:focus-visible,
-
-    a:focus-visible,
-
-    input:focus-visible {
-
-      outline: 3px solid #d5a83d;
-
-      outline-offset: 4px;
+      background: #94651b;
 
     }
 
@@ -298,11 +336,13 @@
 
       padding: 18px;
 
-      border-radius: 10px;
+      border-radius: 15px;
 
-      background: #e7dbba;
+      background: #fff6e3;
 
-      color: #243047;
+      border: 1px solid #e3ad43;
+
+      color: #493719;
 
       font-weight: bold;
 
@@ -316,33 +356,47 @@
 
       justify-content: center;
 
-      gap: 15px;
+      gap: 18px;
 
-      margin: 35px 0;
+      margin: 45px auto 20px;
 
-    }
-
-    .navigation a {
-
-      text-decoration: none;
-
-      color: #17223a;
-
-      background: #e3c477;
-
-      padding: 13px 22px;
-
-      border-radius: 30px;
-
-      font-weight: bold;
+      padding: 25px;
 
       text-align: center;
 
+      background: #fffdfb;
+
+      border: 2px solid #e3ad43;
+
+      border-radius: 30px;
+
     }
 
-    .navigation a:hover {
+    .nav-button {
 
-      background: #f4dfa4;
+      display: inline-block;
+
+      text-decoration: none;
+
+      color: white;
+
+      background: #bd872c;
+
+      padding: 15px 24px;
+
+      border-radius: 30px;
+
+      font-size: 1.1rem;
+
+      font-weight: bold;
+
+      border: 2px solid #e3b957;
+
+    }
+
+    .nav-button:hover {
+
+      background: #95651c;
 
     }
 
@@ -350,9 +404,9 @@
 
       text-align: center;
 
-      padding: 30px 10px;
+      padding: 25px 10px;
 
-      color: #d9c99f;
+      color: #79591f;
 
       font-size: .9rem;
 
@@ -362,7 +416,7 @@
 
       body {
 
-        padding: 12px;
+        padding: 15px 12px 30px;
 
       }
 
@@ -374,7 +428,7 @@
 
       header {
 
-        padding-top: 30px;
+        padding-top: 20px;
 
       }
 
@@ -384,9 +438,19 @@
 
       }
 
-      .navigation a {
+      .nav-button {
 
         width: 100%;
+
+      }
+
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      html {
+
+        scroll-behavior: auto;
 
       }
 
@@ -398,11 +462,17 @@
 
 <body>
 
+<a class="skip-link" href="#contenu">
+
+  Aller au contenu principal
+
+</a>
+
 <div class="container">
 
   <header>
 
-    <div class="surtitle">La Parole Vivante</div>
+    <div class="surtitle">✨ LA PAROLE VIVANTE ✨</div>
 
     <h1>L'autel sur le mont Ébal</h1>
 
@@ -434,7 +504,7 @@
 
   </section>
 
-  <main>
+  <main id="contenu">
 
     <section class="panel">
 
@@ -890,13 +960,21 @@
 
   </main>
 
-  <nav class="navigation" aria-label="Navigation de la page">
+  <section class="navigation" aria-label="Navigation de la page">
 
-    <a href="personnages.html">← Retour aux personnages</a>
+    <a class="nav-button" href="personnages.html">
 
-    <a href="index.html">⌂ Retour à l'univers</a>
+      ← Retour aux personnages
 
-  </nav>
+    </a>
+
+    <a class="nav-button" href="univers.html">
+
+      ← Retour à l'univers
+
+    </a>
+
+  </section>
 
   <footer>
 
@@ -974,7 +1052,11 @@
 
     resultat.scrollIntoView({
 
-      behavior: "smooth",
+      behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
+
+        ? "auto"
+
+        : "smooth",
 
       block: "center"
 
