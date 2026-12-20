@@ -4,209 +4,421 @@
 
 <head>
 
-  <meta charset="UTF-8">
+<meta charset="UTF-8">
 
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <meta name="description" content="Le bilan des conquêtes de Moïse et de Josué dans le livre de Josué.">
+<meta name="description" content="Le bilan des conquêtes de Moïse et de Josué dans le livre de Josué.">
 
-  <title>Les rois vaincus par Israël - La Parole Vivante</title>
+<title>Les rois vaincus par Israël - La Parole Vivante</title>
 
-  <style>
+<style>
 
-    * { box-sizing: border-box; }
+* { box-sizing: border-box; }
 
-    body {
+html { scroll-behavior: smooth; }
 
-      margin: 0;
+body {
 
-      padding: 20px;
+  margin: 0;
 
-      font-family: Arial, sans-serif;
+  padding: 25px 15px 40px;
 
-      line-height: 1.7;
+  font-family: Georgia, serif;
 
-      color: #293044;
+  line-height: 1.7;
 
-      background: #f5f3ed;
+  color: #493719;
 
-    }
+  background: linear-gradient(180deg, #fffdf6, #f7ebc9);
 
-    main {
+}
 
-      max-width: 850px;
+.skip-link {
 
-      margin: auto;
+  position: absolute;
 
-      padding: 25px;
+  left: -9999px;
 
-      background: white;
+  top: 10px;
 
-      border-radius: 16px;
+  background: #fff;
 
-      box-shadow: 0 3px 15px #00000012;
+  padding: 10px;
 
-    }
+  z-index: 10;
 
-    h1, h2 { color: #87631f; }
+}
 
-    h1 { text-align: center; line-height: 1.3; }
+.skip-link:focus { left: 10px; }
 
-    .reference {
+.container {
 
-      text-align: center;
+  max-width: 850px;
 
-      color: #786b55;
+  margin: auto;
 
-      font-weight: bold;
+}
 
-    }
+header {
 
-    .encadre {
+  text-align: center;
 
-      background: #fff8e8;
+  margin-bottom: 25px;
 
-      border-left: 5px solid #d5a642;
+}
 
-      padding: 16px;
+header p {
 
-      margin: 20px 0;
+  color: #94651b;
 
-      border-radius: 8px;
+  font-style: italic;
 
-    }
+}
 
-    .question {
+.brand {
 
-      margin: 18px 0;
+  color: #bd872c;
 
-      padding: 15px;
+  font-size: 17px;
 
-      background: #f5f5f5;
+  font-weight: bold;
 
-      border-radius: 10px;
+  letter-spacing: 2px;
 
-    }
+}
 
-    button, .navigation a {
+h1, h2, h3 {
 
-      display: inline-block;
+  color: #bd872c;
 
-      border: none;
+}
 
-      border-radius: 8px;
+h1 {
 
-      padding: 12px 18px;
+  font-size: 32px;
 
-      margin: 6px 4px;
+  line-height: 1.3;
 
-      background: #87631f;
+}
 
-      color: white;
+h2 {
 
-      text-decoration: none;
+  font-size: 23px;
 
-      font-size: 16px;
+  margin-top: 0;
 
-      cursor: pointer;
+}
 
-    }
+h3 {
 
-    button:hover, .navigation a:hover { background: #654813; }
+  font-size: 19px;
 
-    button:focus-visible, a:focus-visible {
+}
 
-      outline: 3px solid #2874c6;
+.hero {
 
-      outline-offset: 3px;
+  text-align: center;
 
-    }
+  padding: 30px 15px;
 
-    .resultat { font-weight: bold; margin-top: 12px; }
+  margin: 25px auto;
 
-    .navigation {
+  border: 9px solid #e3ad43;
 
-      text-align: center;
+  border-radius: 28px;
 
-      margin-top: 30px;
+  background: linear-gradient(145deg, #fff8e9, #f4dfad);
 
-      padding-top: 20px;
+}
 
-      border-top: 1px solid #ddd;
+.reference {
 
-    }
+  font-weight: bold;
 
-  </style>
+  color: #94651b;
+
+}
+
+section {
+
+  background: #fffdfb;
+
+  border: 2px solid #e3ad43;
+
+  border-radius: 30px;
+
+  padding: 25px;
+
+  margin: 30px 0;
+
+}
+
+.lesson {
+
+  background: #fff8e9;
+
+  border: 1px solid #e3ad43;
+
+  padding: 18px;
+
+  border-radius: 18px;
+
+  margin: 18px 0;
+
+}
+
+.verse {
+
+  background: #fff8e9;
+
+  border-left: 4px solid #bd872c;
+
+  padding: 15px;
+
+  font-style: italic;
+
+  margin: 20px 0;
+
+}
+
+.question {
+
+  margin: 18px 0;
+
+  padding: 18px;
+
+  background: #fff6e3;
+
+  border: 1px solid #e3ad43;
+
+  border-radius: 18px;
+
+}
+
+.question label {
+
+  display: inline-block;
+
+  margin: 5px 0;
+
+  cursor: pointer;
+
+}
+
+input[type="radio"] {
+
+  accent-color: #bd872c;
+
+}
+
+button, .navigation a {
+
+  display: inline-block;
+
+  border: none;
+
+  border-radius: 25px;
+
+  padding: 12px 22px;
+
+  margin: 8px 5px;
+
+  background: #bd872c;
+
+  color: white;
+
+  text-decoration: none;
+
+  font-family: Georgia, serif;
+
+  font-size: 16px;
+
+  cursor: pointer;
+
+}
+
+button:hover, .navigation a:hover {
+
+  background: #94651b;
+
+}
+
+button:focus-visible, a:focus-visible, input:focus-visible {
+
+  outline: 3px solid #2874c6;
+
+  outline-offset: 4px;
+
+}
+
+.resultat {
+
+  font-weight: bold;
+
+  color: #94651b;
+
+  margin-top: 15px;
+
+}
+
+.navigation {
+
+  text-align: center;
+
+  margin: 30px 0;
+
+  padding: 25px 15px;
+
+  background: #fffdfb;
+
+  border: 2px solid #e3ad43;
+
+  border-radius: 30px;
+
+}
+
+footer {
+
+  text-align: center;
+
+  color: #94651b;
+
+  margin-top: 30px;
+
+  font-style: italic;
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  html { scroll-behavior: auto; }
+
+}
+
+</style>
 
 </head>
 
 <body>
 
-<main>
+<a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+<div class="container">
+
+<header>
+
+  <div class="brand">✨ LA PAROLE VIVANTE ✨</div>
 
   <h1>Les rois vaincus par Israël</h1>
 
+  <p>Se souvenir du chemin parcouru et apprendre de l'histoire.</p>
+
+</header>
+
+<div class="hero">
+
+  <h2>Les conquêtes de Moïse et de Josué</h2>
+
   <p class="reference">Josué 12:1-24</p>
 
-  <section>
+  <p>Un récapitulatif des victoires et des territoires conquis par le peuple d'Israël.</p>
 
-    <h2>1. L'histoire biblique</h2>
+</div>
 
-    <p>Après avoir raconté les différentes campagnes militaires, le livre de Josué présente un bilan des territoires conquis par les Israélites.</p>
+<main id="contenu">
 
-    <p>Le chapitre commence par rappeler les victoires remportées sous la conduite de Moïse, à l'est du Jourdain. Deux rois sont mentionnés : Sihon, roi des Amoréens, et Og, roi de Basan.</p>
+<section>
 
-    <p>Ces territoires avaient été conquis avant l'entrée du peuple d'Israël en Canaan, et ils avaient ensuite été attribués à certaines tribus d'Israël.</p>
+  <h2>1. L'histoire biblique</h2>
 
-    <p>Le texte présente ensuite les victoires remportées sous la conduite de Josué, à l'ouest du Jourdain. Il énumère les rois et les territoires qui avaient été conquis dans les différentes régions du pays.</p>
+  <p>Après avoir raconté les différentes campagnes militaires, le livre de Josué présente un bilan des territoires conquis par les Israélites.</p>
 
-    <p>La liste se termine avec un total de trente et un rois vaincus par Josué.</p>
+  <p>Le chapitre commence par rappeler les victoires remportées sous la conduite de Moïse, à l'est du Jourdain. Deux rois sont mentionnés : Sihon, roi des Amoréens, et Og, roi de Basan.</p>
 
-    <p>Ce chapitre sert donc de récapitulatif historique des conquêtes racontées dans les chapitres précédents.</p>
+  <p>Ces territoires avaient été conquis avant l'entrée du peuple d'Israël en Canaan, et ils avaient ensuite été attribués à certaines tribus d'Israël.</p>
 
-  </section>
+  <p>Le texte présente ensuite les victoires remportées sous la conduite de Josué, à l'ouest du Jourdain. Il énumère les rois et les territoires qui avaient été conquis dans les différentes régions du pays.</p>
 
-  <div class="encadre">
+  <p>La liste se termine avec un total de trente et un rois vaincus par Josué.</p>
 
-    <h2>2. Ce que nous apprenons</h2>
+  <p>Ce chapitre sert donc de récapitulatif historique des conquêtes racontées dans les chapitres précédents.</p>
 
-    <ul>
+</section>
 
-      <li>Il est important de se souvenir du chemin parcouru.</li>
+<section>
 
-      <li>Un bilan permet de mieux comprendre une histoire et ses différentes étapes.</li>
+  <h2>2. Ce que nous apprenons</h2>
 
-      <li>Les responsabilités et les missions peuvent être transmises d'une génération à une autre.</li>
+  <div class="lesson">
 
-      <li>Les récits historiques de la Bible doivent être étudiés avec attention et dans leur contexte.</li>
-
-      <li>Nous pouvons réfléchir aux conséquences des conflits et à l'importance de rechercher la paix.</li>
-
-    </ul>
+    <p>Il est important de se souvenir du chemin parcouru.</p>
 
   </div>
 
-  <section>
+  <div class="lesson">
 
-    <h2>3. Une leçon pour chaque âge</h2>
+    <p>Un bilan permet de mieux comprendre une histoire et ses différentes étapes.</p>
+
+  </div>
+
+  <div class="lesson">
+
+    <p>Les responsabilités et les missions peuvent être transmises d'une génération à une autre.</p>
+
+  </div>
+
+  <div class="lesson">
+
+    <p>Les récits historiques de la Bible doivent être étudiés avec attention et dans leur contexte.</p>
+
+  </div>
+
+  <div class="lesson">
+
+    <p>Nous pouvons réfléchir aux conséquences des conflits et à l'importance de rechercher la paix.</p>
+
+  </div>
+
+</section>
+
+<section>
+
+  <h2>3. Une leçon pour chaque âge</h2>
+
+  <div class="lesson">
 
     <h3>Pour les enfants</h3>
 
     <p>Nous pouvons apprendre à nous souvenir des choses importantes et à remercier Dieu pour son aide dans notre vie.</p>
 
+  </div>
+
+  <div class="lesson">
+
     <h3>Pour les adolescents</h3>
 
     <p>Faire un bilan de nos actions nous aide à comprendre nos expériences et à apprendre de nos décisions.</p>
+
+  </div>
+
+  <div class="lesson">
 
     <h3>Pour les adultes</h3>
 
     <p>Ce chapitre nous invite à prendre du recul, à examiner les étapes d'un parcours et à transmettre fidèlement l'histoire aux générations suivantes.</p>
 
-  </section>
+  </div>
 
-  <section>
+</section>
 
-    <h2>4. Questions pour réfléchir</h2>
+<section>
+
+  <h2>4. Mettons-nous à l'épreuve !</h2>
+
+  <p>Réponds aux cinq questions pour vérifier ce que tu as retenu.</p>
+
+  <form id="quiz">
 
     <div class="question">
 
@@ -270,39 +482,53 @@
 
     <button type="button" onclick="corrigerQuiz()">Vérifier mes réponses</button>
 
+    <button type="button" onclick="recommencerQuiz()">Recommencer</button>
+
     <p id="resultat" class="resultat" aria-live="polite"></p>
 
-  </section>
+  </form>
 
-  <section>
+</section>
 
-    <h2>5. Notre prière</h2>
+<section>
 
-    <div class="encadre">
+  <h2>5. Notre prière</h2>
 
-      <p>Seigneur notre Dieu, aide-nous à nous souvenir de notre chemin et à apprendre de nos expériences. Donne-nous la sagesse pour comprendre l'histoire, transmettre ce qui est important et rechercher la paix dans nos relations. Amen.</p>
+  <div class="verse">
 
-    </div>
+    <p>Seigneur notre Dieu, aide-nous à nous souvenir de notre chemin et à apprendre de nos expériences. Donne-nous la sagesse pour comprendre l'histoire, transmettre ce qui est important et rechercher la paix dans nos relations. Amen.</p>
 
-  </section>
+  </div>
 
-  <section>
+</section>
 
-    <h2>6. À retenir</h2>
+<section>
 
-    <p>Josué 12 récapitule les conquêtes menées sous Moïse et Josué. Il présente les rois vaincus et les territoires concernés. Ce chapitre nous apprend à regarder le chemin parcouru et à réfléchir à l'histoire avec sagesse.</p>
+  <h2>6. Ce que nous retenons</h2>
 
-  </section>
+  <p>Josué 12 récapitule les conquêtes menées sous Moïse et Josué. Il présente les rois vaincus et les territoires concernés. Ce chapitre nous apprend à regarder le chemin parcouru et à réfléchir à l'histoire avec sagesse.</p>
 
-  <nav class="navigation" aria-label="Navigation">
+</section>
 
-    <a href="personnages.html">Retour aux personnages</a>
+<nav class="navigation" aria-label="Navigation">
 
-    <a href="index.html">Retour à l'univers</a>
+  <h2>Continuons notre découverte</h2>
 
-  </nav>
+  <a href="personnages.html">Retour aux personnages</a>
+
+  <a href="univers.html">Retour à l'univers</a>
+
+</nav>
 
 </main>
+
+<footer>
+
+  <p>✨ La Parole Vivante – Grandir dans la connaissance de la Bible ✨</p>
+
+</footer>
+
+</div>
 
 <script>
 
@@ -345,6 +571,14 @@ function corrigerQuiz() {
   document.getElementById("resultat").textContent =
 
     "Tu as obtenu " + score + " bonne(s) réponse(s) sur " + total + ".";
+
+}
+
+function recommencerQuiz() {
+
+  document.getElementById("quiz").reset();
+
+  document.getElementById("resultat").textContent = "";
 
 }
 
