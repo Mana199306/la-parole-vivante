@@ -26,8 +26,6 @@ body {
 
   min-height: 100vh;
 
-  width: 100%;
-
   background: linear-gradient(180deg, #071a38, #142e52);
 
   color: white;
@@ -110,8 +108,6 @@ p {
 
   width: 100%;
 
-  box-sizing: border-box;
-
   margin: 25px auto;
 
   padding: 25px;
@@ -126,9 +122,7 @@ p {
 
   text-decoration: none;
 
-  transition: transform 0.3s ease, box-shadow 0.3s ease,
-
-              background-color 0.3s ease;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 
   -webkit-tap-highlight-color: transparent;
 
@@ -144,7 +138,11 @@ p {
 
 }
 
-.personnage:focus-visible {
+.personnage:focus-visible,
+
+.histoire-lien:focus-visible,
+
+.retour:focus-visible {
 
   outline: 3px solid #ffe6a1;
 
@@ -214,6 +212,94 @@ p {
 
 }
 
+/* Encadrés des histoires */
+
+.histoires-personnage {
+
+  max-width: 750px;
+
+  width: 100%;
+
+  margin: 25px auto;
+
+  padding: 25px 20px;
+
+  border: 1px solid #d9bd7a;
+
+  border-radius: 22px;
+
+  background: #ffffff12;
+
+  text-align: center;
+
+}
+
+.histoires-personnage h2 {
+
+  font-size: 1.65rem;
+
+  margin-top: 5px;
+
+}
+
+.description-histoires {
+
+  color: #ffffff;
+
+}
+
+.liste-histoires {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 12px;
+
+  margin-top: 20px;
+
+}
+
+.histoire-lien {
+
+  display: block;
+
+  padding: 13px 15px;
+
+  border: 1px solid #d9bd7a;
+
+  border-radius: 14px;
+
+  color: #ffe6a1;
+
+  background: #071a3866;
+
+  text-decoration: none;
+
+  font-size: 1.05rem;
+
+  transition: background 0.3s ease;
+
+}
+
+.histoire-lien:hover {
+
+  background: #ffffff20;
+
+}
+
+.histoire-lien span {
+
+  display: block;
+
+  color: white;
+
+  font-size: 0.9rem;
+
+  margin-top: 3px;
+
+}
+
 .retour {
 
   display: inline-block;
@@ -239,14 +325,6 @@ p {
 .retour:hover {
 
   background: #ffffff1c;
-
-}
-
-a:focus-visible {
-
-  outline: 3px solid #ffe6a1;
-
-  outline-offset: 5px;
 
 }
 
@@ -304,6 +382,12 @@ a:focus-visible {
 
   }
 
+  .histoires-personnage {
+
+    padding: 20px 14px;
+
+  }
+
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -344,11 +428,7 @@ Aller au contenu principal
 
 <div class="intro">
 
-<p>
-
-Bienvenue dans le monde des personnages bibliques !
-
-</p>
+<p>Bienvenue dans le monde des personnages bibliques !</p>
 
 <p>
 
@@ -369,6 +449,8 @@ la Parole de Dieu.
 </div>
 
 </header>
+
+<!-- ADAM ET ÈVE -->
 
 <a href="adam-eve.html" class="personnage">
 
@@ -398,6 +480,8 @@ Genèse, chapitres 2 et 3
 
 </a>
 
+<!-- NOÉ -->
+
 <a href="noe.html" class="personnage">
 
 <div class="symbole">🌈</div>
@@ -425,6 +509,8 @@ Genèse, chapitres 6 à 9
 </p>
 
 </a>
+
+<!-- ABRAHAM -->
 
 <a href="abraham.html" class="personnage">
 
@@ -456,6 +542,8 @@ Genèse, chapitres 12 à 22
 
 </a>
 
+<!-- JOSEPH -->
+
 <a href="joseph.html" class="personnage">
 
 <div class="symbole">🌾</div>
@@ -486,6 +574,8 @@ Genèse, chapitres 37 à 50
 
 </a>
 
+<!-- MOÏSE -->
+
 <a href="moise.html" class="personnage">
 
 <div class="symbole">🔥</div>
@@ -514,6 +604,170 @@ Exode, chapitres 1 à 20
 
 </a>
 
+<!-- HISTOIRES DE JOSUÉ -->
+
+<section class="histoires-personnage" id="histoires-josue">
+
+<div class="symbole">⚔️</div>
+
+<h2>Josué et la conquête de Canaan</h2>
+
+<p class="description-histoires">
+
+Après Moïse, Josué conduit le peuple d'Israël
+
+vers la Terre promise.
+
+Découvrons ses aventures et les événements
+
+qui ont marqué cette période.
+
+</p>
+
+<div class="liste-histoires">
+
+<a class="histoire-lien" href="mort-moise-josue.html">
+
+La mort de Moïse et la succession de Josué
+
+<span>Deutéronome 34 et Josué 1</span>
+
+</a>
+
+<a class="histoire-lien" href="josue-traversee-jourdain.html">
+
+La traversée du Jourdain
+
+<span>Josué 3 et 4</span>
+
+</a>
+
+<a class="histoire-lien" href="chute-murailles-jericho.html">
+
+La chute des murailles de Jéricho
+
+<span>Josué 6</span>
+
+</a>
+
+<a class="histoire-lien" href="acan.html">
+
+Le péché d'Acan
+
+<span>Josué 7</span>
+
+</a>
+
+<a class="histoire-lien" href="victoire-ai.html">
+
+La victoire sur la ville d'Aï
+
+<span>Josué 8</span>
+
+</a>
+
+<a class="histoire-lien" href="autel-mont-ebal.html">
+
+L'autel du mont Ébal
+
+<span>Josué 8:30-35</span>
+
+</a>
+
+<a class="histoire-lien" href="ruse-gabaonites.html">
+
+La ruse des Gabaonites
+
+<span>Josué 9</span>
+
+</a>
+
+<a class="histoire-lien" href="soleil-arrete-josue.html">
+
+Le soleil arrêté
+
+<span>Josué 10:1-15</span>
+
+</a>
+
+<a class="histoire-lien" href="conquete-sud-canaan.html">
+
+La conquête du sud de Canaan
+
+<span>Josué 10</span>
+
+</a>
+
+<a class="histoire-lien" href="conquete-nord-canaan.html">
+
+La conquête du nord de Canaan
+
+<span>Josué 11</span>
+
+</a>
+
+<a class="histoire-lien" href="rois-vaincus-israel.html">
+
+Les rois vaincus par Israël
+
+<span>Josué 12</span>
+
+</a>
+
+<a class="histoire-lien" href="partage-territoires-canaan.html">
+
+Le partage des territoires de Canaan
+
+<span>Josué 13 à 21</span>
+
+</a>
+
+<a class="histoire-lien" href="territoire-juda.html">
+
+Le territoire de Juda
+
+<span>Josué 15</span>
+
+</a>
+
+</div>
+
+</section>
+
+<!-- CALEB -->
+
+<section class="histoires-personnage" id="histoires-caleb">
+
+<div class="symbole">🏔️</div>
+
+<h2>Caleb, un homme de foi</h2>
+
+<p>
+
+Caleb resta fidèle à Dieu et reçut l'héritage
+
+qui lui avait été promis.
+
+Découvrons son histoire.
+
+</p>
+
+<div class="liste-histoires">
+
+<a class="histoire-lien" href="caleb-heritage-hebron.html">
+
+L'héritage de Caleb à Hébron
+
+<span>Josué 14:6-15</span>
+
+</a>
+
+</div>
+
+</section>
+
+<!-- DAVID -->
+
 <a href="david.html" class="personnage">
 
 <div class="symbole">👑</div>
@@ -541,6 +795,8 @@ Le jeune berger qui affronta Goliath et devint roi.
 </p>
 
 </a>
+
+<!-- ESTHER -->
 
 <a href="esther.html" class="personnage">
 
@@ -572,6 +828,8 @@ Livre d'Esther
 
 </a>
 
+<!-- MARIE -->
+
 <a href="marie.html" class="personnage">
 
 <div class="symbole">🕊️</div>
@@ -602,6 +860,8 @@ Luc, chapitres 1 et 2
 
 </a>
 
+<!-- JÉSUS -->
+
 <a href="Jesus.html" class="personnage">
 
 <div class="symbole">✝️</div>
@@ -631,6 +891,8 @@ Les quatre Évangiles
 </p>
 
 </a>
+
+<!-- CONCLUSION -->
 
 <div class="intro">
 
