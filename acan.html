@@ -4,779 +4,907 @@
 
 <head>
 
-<meta charset="UTF-8">
+  <meta charset="UTF-8">
 
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<meta name="description" content="Découvre l'histoire biblique d'Acan, les leçons de Josué 7 et les enseignements de la Parole de Dieu.">
+  <meta name="description" content="Découvre l'histoire biblique d'Acan, son désobéissance et les leçons de Josué 7.">
 
-<title>Acan – La Parole Vivante</title>
+  <title>Le péché d'Acan – La Parole Vivante</title>
 
-<style>
+  <style>
 
-* {
+    * { box-sizing: border-box; }
 
-    box-sizing: border-box;
+    html { scroll-behavior: smooth; }
 
-}
+    body {
 
-body {
+      margin: 0;
 
-    margin: 0;
+      padding: 25px 15px 40px;
 
-    font-family: Georgia, serif;
+      font-family: Georgia, serif;
 
-    color: #fff8e8;
+      color: #493719;
 
-    background:
+      background: linear-gradient(180deg, #fffdf6, #f7ebc9);
 
-        radial-gradient(ellipse at top, #315a8a, transparent 65%),
+      line-height: 1.7;
 
-        linear-gradient(150deg, #071a3a, #142e52, #07152c);
+    }
 
-    line-height: 1.7;
+    a { color: #805719; }
 
-}
+    a:focus-visible, button:focus-visible,
 
-header {
+    textarea:focus-visible {
 
-    text-align: center;
+      outline: 3px solid #6b4b13;
 
-    padding: 35px 18px 20px;
+      outline-offset: 4px;
 
-}
+    }
 
-header h1 {
+    .skip-link {
 
-    color: #ffdc83;
+      position: absolute;
 
-    font-size: clamp(30px, 6vw, 48px);
+      left: -9999px;
 
-    margin: 0;
+      top: 10px;
 
-    text-shadow: 0 0 15px #d99b32;
+      background: white;
 
-}
+      padding: 12px;
 
-header p {
+      z-index: 10;
 
-    color: #fff0c9;
+    }
 
-    font-style: italic;
+    .skip-link:focus { left: 10px; }
 
-}
+    header, main {
 
-.container {
+      max-width: 850px;
 
-    width: min(1100px, 94%);
+      margin: auto;
 
-    margin: auto;
+    }
 
-}
+    header { text-align: center; }
 
-.hero {
+    h1 {
 
-    text-align: center;
+      color: #bd872c;
 
-    padding: 25px;
+      font-size: clamp(2rem, 6vw, 3rem);
 
-    border: 2px solid #d9ad55;
+      line-height: 1.2;
 
-    border-radius: 20px;
+    }
 
-    background: rgba(255,255,255,0.07);
+    h2 { color: #a87520; }
 
-    margin-bottom: 25px;
+    .subtitle { font-style: italic; }
 
-}
+    .hero {
 
-.hero img {
+      margin: 25px auto;
 
-    width: 100%;
+      padding: 30px 15px;
 
-    max-width: 650px;
+      border: 9px solid #e3ad43;
 
-    border-radius: 16px;
+      border-radius: 28px;
 
-    border: 2px solid #d9ad55;
+      background: linear-gradient(145deg, #fff8e9, #f4dfad);
 
-    display: block;
+      text-align: center;
 
-    margin: 0 auto 20px;
+    }
 
-}
+    .hero-symbol {
 
-.hero h2 {
+      font-size: clamp(4rem, 15vw, 7rem);
 
-    color: #ffdc83;
+      line-height: 1.4;
 
-}
+    }
 
-.panel {
+    .hero p { margin-bottom: 0; }
 
-    background: #fff4dc;
+    section {
 
-    color: #44301b;
+      margin: 30px 0;
 
-    border: 2px solid #d6aa55;
+      padding: 25px;
 
-    border-radius: 18px;
+      background: #fffdfb;
 
-    padding: 25px;
+      border: 2px solid #e3ad43;
 
-    margin: 22px 0;
+      border-radius: 30px;
 
-    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    }
 
-}
+    .story-card, .lesson {
 
-.panel h2 {
+      margin: 18px 0;
 
-    color: #98631b;
+      padding: 18px;
 
-    text-align: center;
+      border-radius: 18px;
 
-    margin-top: 0;
+      background: #fff6e3;
 
-}
+    }
 
-.panel h3 {
+    .lesson { background: #fff8e9; }
 
-    color: #98631b;
+    .verse {
 
-}
+      padding: 15px;
 
-.reference {
+      border-left: 4px solid #bd872c;
 
-    text-align: center;
+      background: #fff8e9;
 
-    color: #98631b;
+      font-style: italic;
 
-    font-style: italic;
+    }
 
-    font-weight: bold;
+    .question {
 
-}
+      margin: 20px 0;
 
-.lesson {
+      padding: 18px;
 
-    margin: 12px 0;
+      border-radius: 18px;
 
-    padding: 12px;
+      background: #fff6e3;
 
-    background: #fffaf0;
+    }
 
-    border-left: 4px solid #d5a33d;
+    .question label {
 
-    border-radius: 8px;
+      display: block;
 
-}
+      margin: 10px 0;
 
-.question {
+      cursor: pointer;
 
-    margin: 20px 0;
+    }
 
-    padding: 15px;
+    button {
 
-    background: #fffaf0;
+      display: inline-block;
 
-    border-radius: 12px;
+      margin: 10px 5px 5px 0;
 
-}
+      padding: 12px 20px;
 
-.question label {
+      border: 0;
 
-    display: block;
+      border-radius: 25px;
 
-    margin: 9px 0;
+      background: #bd872c;
 
-    cursor: pointer;
+      color: white;
 
-}
+      font-family: Georgia, serif;
 
-input[type="radio"] {
+      font-size: 1rem;
 
-    accent-color: #a16b20;
+      cursor: pointer;
 
-    margin-right: 8px;
+    }
 
-}
+    button:hover { background: #94651b; }
 
-button {
+    button:disabled {
 
-    border: none;
+      opacity: 0.6;
 
-    border-radius: 30px;
+      cursor: not-allowed;
 
-    padding: 13px 22px;
+    }
 
-    background: linear-gradient(135deg, #f8d47e, #bd8429);
+    #quiz-result, #quiz-progress {
 
-    color: #38220c;
+      font-weight: bold;
 
-    font-family: Georgia, serif;
+      margin-top: 15px;
 
-    font-size: 16px;
+    }
 
-    font-weight: bold;
+    textarea {
 
-    cursor: pointer;
+      width: 100%;
 
-    margin: 8px;
+      min-height: 120px;
 
-}
+      padding: 12px;
 
-button:hover {
+      border: 2px solid #d8b56f;
 
-    filter: brightness(1.1);
+      border-radius: 12px;
 
-}
+      font: inherit;
 
-button:focus-visible,
+      color: #493719;
 
-a:focus-visible,
+      background: white;
 
-input:focus-visible {
+    }
 
-    outline: 3px solid #1674cc;
+    .navigation {
 
-    outline-offset: 4px;
+      text-align: center;
 
-}
-
-#resultat {
-
-    font-weight: bold;
-
-    text-align: center;
-
-    margin-top: 15px;
-
-    font-size: 18px;
-
-}
-
-.prayer {
-
-    font-style: italic;
-
-    text-align: center;
-
-    font-size: 18px;
-
-    line-height: 2;
-
-}
-
-.navigation {
-
-    text-align: center;
-
-    padding: 20px 10px 45px;
-
-}
-
-.navigation a {
-
-    display: inline-block;
-
-    text-decoration: none;
-
-    margin: 8px;
-
-    padding: 14px 22px;
-
-    color: #38220c;
-
-    background: linear-gradient(135deg, #f8d47e, #bd8429);
-
-    border-radius: 30px;
-
-    font-weight: bold;
-
-}
-
-footer {
-
-    text-align: center;
-
-    padding: 20px;
-
-    color: #e8d5ad;
-
-    font-size: 14px;
-
-}
-
-@media (max-width: 600px) {
-
-    .panel {
-
-        padding: 18px;
+      margin: 35px 0 10px;
 
     }
 
     .navigation a {
 
-        display: block;
+      display: inline-block;
+
+      margin: 8px;
+
+      padding: 12px 20px;
+
+      border-radius: 25px;
+
+      background: #bd872c;
+
+      color: white;
+
+      text-decoration: none;
 
     }
 
-}
+    .navigation a:hover { background: #94651b; }
 
-</style>
+    footer {
+
+      text-align: center;
+
+      margin-top: 35px;
+
+      font-size: 0.9rem;
+
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      html { scroll-behavior: auto; }
+
+    }
+
+  </style>
 
 </head>
 
 <body>
 
-<header>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
 
-    <h1>✨ Acan ✨</h1>
+  <header>
 
-    <p>L'homme qui désobéit à Dieu</p>
+    <p>✨ LA PAROLE VIVANTE ✨</p>
 
-</header>
+    <h1>Le péché d'Acan</h1>
 
-<main class="container">
+    <p class="subtitle">
 
-<section class="hero">
-
-    <img
-
-        src="images/acan.jpg"
-
-        alt="Illustration biblique représentant Acan et son histoire"
-
-    >
-
-    <h2>Une histoire sur l'obéissance et la vérité</h2>
-
-    <p>
-
-        Découvrons ensemble l'histoire d'un homme qui prit
-
-        ce que Dieu avait interdit et qui dut faire face
-
-        aux conséquences de son choix.
+      Une histoire de désobéissance, de vérité et de responsabilité
 
     </p>
 
-    <p class="reference">Josué, chapitre 7</p>
+    <div class="hero" role="img" aria-label="Illustration symbolique : une tente dans le camp d'Israël et un coffre caché">
 
-</section>
+      <div class="hero-symbol" aria-hidden="true">⛺ 🏺</div>
 
-<section class="panel">
+      <h2>Nos choix ont des conséquences</h2>
 
-    <h2>📖 L'Histoire d'Acan</h2>
-
-    <p>
-
-        Après la grande victoire de Jéricho, Dieu avait donné
-
-        une consigne précise au peuple d'Israël concernant
-
-        les objets de la ville.
-
-    </p>
-
-    <p>
-
-        Mais Acan, un homme de la tribu de Juda, désobéit.
-
-        Il prit des objets qu'il ne devait pas garder :
-
-        un beau vêtement, de l'argent et de l'or.
-
-    </p>
-
-    <p>
-
-        Il les cacha sous sa tente, pensant que personne
-
-        ne découvrirait ce qu'il avait fait.
-
-    </p>
-
-    <p>
-
-        Peu après, les Israélites subirent une défaite
-
-        à Aï. Josué fut profondément attristé et chercha
-
-        à comprendre pourquoi le peuple avait échoué.
-
-    </p>
-
-    <p>
-
-        Dieu révéla à Josué qu'une désobéissance avait
-
-        été commise au sein du peuple.
-
-    </p>
-
-    <p>
-
-        Après une recherche menée selon les instructions
-
-        de Dieu, Acan fut désigné. Il reconnut finalement
-
-        son acte et raconta ce qu'il avait pris et caché.
-
-    </p>
-
-    <p>
-
-        Les objets furent retrouvés sous sa tente.
-
-        Acan dut répondre de sa faute et le peuple
-
-        traversa une épreuve douloureuse.
-
-    </p>
-
-    <p>
-
-        Cette histoire nous rappelle que nos choix
-
-        peuvent avoir des conséquences importantes
-
-        et que Dieu connaît la vérité.
-
-    </p>
-
-    <p class="reference">À lire : Josué 7:1-26</p>
-
-</section>
-
-<section class="panel">
-
-    <h2>🌟 Les Leçons Bibliques</h2>
-
-    <div class="lesson">
-
-        <strong>1. L'obéissance est importante.</strong>
-
-        Dieu nous appelle à écouter sa Parole et à respecter
-
-        ses enseignements.
+      <p>Découvrons ensemble l'histoire d'Acan.</p>
 
     </div>
 
-    <div class="lesson">
+  </header>
 
-        <strong>2. La vérité finit par être révélée.</strong>
+  <main id="contenu">
 
-        Même lorsque nous cachons nos actes aux autres,
+    <section>
 
-        rien n'est caché aux yeux de Dieu.
+      <h2>📖 Où se trouve cette histoire dans la Bible ?</h2>
+
+      <p><strong>Référence :</strong> Josué 7.</p>
+
+      <p>
+
+        Après la victoire de Jéricho, Dieu avait donné des instructions
+
+        précises au peuple d'Israël concernant les objets de la ville.
+
+        Certaines choses devaient être consacrées à l'Éternel et ne
+
+        devaient pas être prises pour un usage personnel.
+
+      </p>
+
+      <p>
+
+        Mais Acan désobéit à cet ordre. Son choix eut des conséquences
+
+        pour lui-même et pour tout le peuple.
+
+      </p>
+
+    </section>
+
+    <section>
+
+      <h2>📜 L'histoire racontée</h2>
+
+      <div class="story-card">
+
+        <h3>1. Une désobéissance après la victoire de Jéricho</h3>
+
+        <p>
+
+          Après la chute de Jéricho, Dieu avait demandé aux Israélites
+
+          de ne pas prendre pour eux-mêmes les objets qui étaient
+
+          consacrés à l'Éternel.
+
+        </p>
+
+        <p>
+
+          Pourtant, Acan, de la tribu de Juda, prit certains objets
+
+          qu'il aurait dû laisser. Il désobéit ainsi à la parole
+
+          de Dieu.
+
+        </p>
+
+        <p class="verse">À lire : Josué 6:17-19 et 7:1</p>
+
+      </div>
+
+      <div class="story-card">
+
+        <h3>2. Israël subit une défaite à Aï</h3>
+
+        <p>
+
+          Josué envoya des hommes explorer la ville d'Aï.
+
+          Ils pensaient pouvoir la prendre facilement.
+
+        </p>
+
+        <p>
+
+          Mais les Israélites furent battus et durent fuir devant
+
+          leurs adversaires. Cette défaite bouleversa le peuple
+
+          et attrista profondément Josué.
+
+        </p>
+
+        <p class="verse">À lire : Josué 7:2-5</p>
+
+      </div>
+
+      <div class="story-card">
+
+        <h3>3. Josué cherche à comprendre</h3>
+
+        <p>
+
+          Josué se présenta devant Dieu et lui demanda pourquoi
+
+          Israël avait subi cette défaite.
+
+        </p>
+
+        <p>
+
+          Dieu lui révéla que le peuple avait désobéi à son
+
+          commandement. Des objets consacrés avaient été pris
+
+          et cachés.
+
+        </p>
+
+        <p>
+
+          Dieu demanda que cette désobéissance soit mise au jour.
+
+        </p>
+
+        <p class="verse">À lire : Josué 7:6-15</p>
+
+      </div>
+
+      <div class="story-card">
+
+        <h3>4. La faute d'Acan est découverte</h3>
+
+        <p>
+
+          Josué rassembla le peuple. Par le procédé indiqué dans
+
+          le récit biblique, Acan fut désigné.
+
+        </p>
+
+        <p>
+
+          Josué lui demanda de reconnaître la vérité et de rendre
+
+          gloire à Dieu en confessant ce qu'il avait fait.
+
+        </p>
+
+        <p>
+
+          Acan reconnut alors sa faute.
+
+        </p>
+
+        <p class="verse">À lire : Josué 7:16-19</p>
+
+      </div>
+
+      <div class="story-card">
+
+        <h3>5. Acan avoue ce qu'il a pris</h3>
+
+        <p>
+
+          Acan expliqua qu'il avait vu un beau manteau venu de
+
+          Schinear, de l'argent et un lingot d'or.
+
+        </p>
+
+        <p>
+
+          Il avait désiré ces objets, les avait pris et les avait
+
+          cachés dans sa tente, sous la terre.
+
+        </p>
+
+        <p>
+
+          Les objets furent retrouvés à l'endroit qu'il avait indiqué.
+
+        </p>
+
+        <p class="verse">À lire : Josué 7:20-23</p>
+
+      </div>
+
+      <div class="story-card">
+
+        <h3>6. Les conséquences de son acte</h3>
+
+        <p>
+
+          Le récit biblique raconte le jugement d'Acan et de sa famille
+
+          dans la vallée d'Acor, selon la justice décrite dans
+
+          l'Ancien Testament.
+
+        </p>
+
+        <p>
+
+          Cet épisode est difficile à lire. Il montre la gravité
+
+          de la désobéissance et les conséquences que le péché
+
+          d'une personne peut avoir sur toute une communauté.
+
+        </p>
+
+        <p class="verse">À lire : Josué 7:24-26</p>
+
+      </div>
+
+      <div class="story-card">
+
+        <h3>7. Israël retrouve le chemin de la victoire</h3>
+
+        <p>
+
+          Après cet événement, Dieu dit à Josué de ne pas avoir peur
+
+          et de se préparer à marcher contre Aï.
+
+        </p>
+
+        <p>
+
+          Le peuple put ensuite avancer de nouveau.
+
+          Le chapitre suivant raconte la victoire d'Israël sur Aï.
+
+        </p>
+
+        <p class="verse">À lire : Josué 8:1-29</p>
+
+      </div>
+
+    </section>
+
+    <section>
+
+      <h2>💛 Ce que cette histoire nous enseigne</h2>
+
+      <div class="lesson">
+
+        <h3>L'importance de l'obéissance</h3>
+
+        <p>
+
+          Acan connaissait les instructions données par Dieu,
+
+          mais il a choisi de ne pas les respecter.
+
+          Cette histoire nous rappelle l'importance d'écouter
+
+          et de respecter la parole de Dieu.
+
+        </p>
+
+      </div>
+
+      <div class="lesson">
+
+        <h3>La vérité</h3>
+
+        <p>
+
+          Acan avait caché ce qu'il avait fait.
+
+          Pourtant, la vérité a fini par être découverte.
+
+          Nous devons apprendre à être honnêtes.
+
+        </p>
+
+      </div>
+
+      <div class="lesson">
+
+        <h3>Les conséquences de nos choix</h3>
+
+        <p>
+
+          Nos décisions ne concernent pas toujours uniquement
+
+          notre propre vie. Elles peuvent aussi toucher les personnes
+
+          qui nous entourent.
+
+        </p>
+
+      </div>
+
+      <div class="lesson">
+
+        <h3>Reconnaître ses erreurs</h3>
+
+        <p>
+
+          Il est important de reconnaître ses fautes,
+
+          de dire la vérité et de ne pas chercher à les cacher.
+
+        </p>
+
+      </div>
+
+      <p>
+
+        <strong>À retenir :</strong> cette histoire nous invite
+
+        à choisir l'honnêteté, à respecter les instructions de Dieu
+
+        et à réfléchir aux conséquences de nos actes.
+
+      </p>
+
+    </section>
+
+    <section>
+
+      <h2>🧠 Petit quiz : as-tu bien compris ?</h2>
+
+      <p>
+
+        Réponds aux cinq questions pour vérifier ce que tu as retenu.
+
+      </p>
+
+      <form id="quiz-form">
+
+        <div class="question">
+
+          <p><strong>1. Dans quelle ville Acan a-t-il désobéi après la victoire d'Israël ?</strong></p>
+
+          <label><input type="radio" name="q1" value="a"> Jéricho</label>
+
+          <label><input type="radio" name="q1" value="b"> Aï</label>
+
+          <label><input type="radio" name="q1" value="c"> Jérusalem</label>
+
+        </div>
+
+        <div class="question">
+
+          <p><strong>2. Qu'avait pris Acan ?</strong></p>
+
+          <label><input type="radio" name="q2" value="a"> Un manteau, de l'argent et de l'or</label>
+
+          <label><input type="radio" name="q2" value="b"> Des animaux</label>
+
+          <label><input type="radio" name="q2" value="c"> Des provisions</label>
+
+        </div>
+
+        <div class="question">
+
+          <p><strong>3. Où Acan avait-il caché les objets ?</strong></p>
+
+          <label><input type="radio" name="q3" value="a"> Dans une grotte</label>
+
+          <label><input type="radio" name="q3" value="b"> Dans la tente, sous la terre</label>
+
+          <label><input type="radio" name="q3" value="c"> Dans un arbre</label>
+
+        </div>
+
+        <div class="question">
+
+          <p><strong>4. Qui a cherché à comprendre la raison de la défaite d'Israël ?</strong></p>
+
+          <label><input type="radio" name="q4" value="a"> Caleb</label>
+
+          <label><input type="radio" name="q4" value="b"> Moïse</label>
+
+          <label><input type="radio" name="q4" value="c"> Josué</label>
+
+        </div>
+
+        <div class="question">
+
+          <p><strong>5. Quelle leçon pouvons-nous retenir de cette histoire ?</strong></p>
+
+          <label><input type="radio" name="q5" value="a"> Il faut cacher ses erreurs</label>
+
+          <label><input type="radio" name="q5" value="b"> Il faut être honnête et respecter la parole de Dieu</label>
+
+          <label><input type="radio" name="q5" value="c"> Nos choix n'ont jamais de conséquences</label>
+
+        </div>
+
+        <button type="submit" id="submit-quiz">Vérifier mes réponses</button>
+
+        <button type="button" id="restart-quiz">Recommencer</button>
+
+      </form>
+
+      <p id="quiz-progress" aria-live="polite"></p>
+
+      <p id="quiz-result" aria-live="polite"></p>
+
+    </section>
+
+    <section>
+
+      <h2>🌱 Un moment pour réfléchir</h2>
+
+      <p>Prends un instant pour réfléchir à cette histoire.</p>
+
+      <ul>
+
+        <li>Pourquoi est-il important de respecter les consignes ?</li>
+
+        <li>Pourquoi ne faut-il pas cacher ses erreurs ?</li>
+
+        <li>Comment puis-je montrer mon honnêteté chaque jour ?</li>
+
+        <li>Pourquoi mes choix peuvent-ils avoir des conséquences sur les autres ?</li>
+
+      </ul>
+
+      <label for="reflection"><strong>Écris ici ce que tu as retenu :</strong></label>
+
+      <textarea id="reflection" placeholder="Ma réflexion..."></textarea>
+
+      <p>
+
+        <small>Ton texte reste dans cette page pendant que tu l'utilises. Il n'est pas envoyé.</small>
+
+      </p>
+
+    </section>
+
+    <section>
+
+      <h2>🙏 Une prière</h2>
+
+      <p>Seigneur notre Dieu,</p>
+
+      <p>
+
+        Aide-nous à écouter ta parole et à faire les bons choix.
+
+        Apprends-nous à être honnêtes et à ne pas cacher nos erreurs.
+
+      </p>
+
+      <p>
+
+        Donne-nous le courage de reconnaître nos fautes,
+
+        de demander pardon et de chercher à faire le bien.
+
+      </p>
+
+      <p>
+
+        Aide-nous à penser aux autres avant d'agir
+
+        et à marcher chaque jour dans la vérité.
+
+      </p>
+
+      <p>Amen.</p>
+
+    </section>
+
+    <div class="navigation">
+
+      <a href="personnages.html">← Retour aux personnages</a>
+
+      <a href="univers.html">Retour à l'univers →</a>
 
     </div>
 
-    <div class="lesson">
+  </main>
 
-        <strong>3. Nos choix ont des conséquences.</strong>
+  <footer>
 
-        Nos décisions peuvent toucher notre entourage
+    <p>✨ La Parole Vivante – Découvrir, comprendre et partager la Bible ✨</p>
 
-        et les personnes qui nous entourent.
+  </footer>
 
-    </div>
+  <script>
 
-    <div class="lesson">
+    (function () {
 
-        <strong>4. Il faut reconnaître ses erreurs.</strong>
+      const form = document.getElementById("quiz-form");
 
-        Nous devons avoir le courage de dire la vérité
+      const result = document.getElementById("quiz-result");
 
-        et de ne pas chercher à cacher nos fautes.
+      const progress = document.getElementById("quiz-progress");
 
-    </div>
+      const submit = document.getElementById("submit-quiz");
 
-    <div class="lesson">
+      const restart = document.getElementById("restart-quiz");
 
-        <strong>5. Dieu nous appelle à vivre dans la vérité.</strong>
+      const answers = {
 
-        Nous pouvons toujours nous tourner vers Dieu
+        q1: "a",
 
-        pour lui demander son aide et sa sagesse.
+        q2: "a",
 
-    </div>
+        q3: "b",
 
-</section>
+        q4: "c",
 
-<section class="panel">
+        q5: "b"
 
-    <h2>👨‍👩‍👧‍👦 Une leçon pour tous les âges</h2>
+      };
 
-    <h3>Pour les enfants</h3>
+      form.addEventListener("submit", function (event) {
 
-    <p>
+        event.preventDefault();
 
-        Même lorsque personne ne nous regarde, il est
+        let score = 0;
 
-        important de faire ce qui est juste, de ne pas
+        let answered = 0;
 
-        prendre ce qui ne nous appartient pas et de dire
+        for (const question in answers) {
 
-        la vérité.
-
-    </p>
-
-    <h3>Pour les adolescents</h3>
-
-    <p>
-
-        La tentation de faire quelque chose en secret
-
-        peut sembler facile sur le moment. Mais nos choix
-
-        peuvent avoir des conséquences sur notre avenir
-
-        et sur les autres.
-
-    </p>
-
-    <h3>Pour les adultes</h3>
-
-    <p>
-
-        Cette histoire nous invite à examiner nos choix,
-
-        notre honnêteté et notre responsabilité envers
-
-        notre entourage.
-
-    </p>
-
-</section>
-
-<section class="panel">
-
-    <h2>🎯 Questionnaire biblique</h2>
-
-    <p style="text-align:center">
-
-        Teste tes connaissances sur l'histoire d'Acan !
-
-    </p>
-
-    <form id="quiz">
-
-        <div class="question">
-
-            <strong>1. De quelle tribu Acan faisait-il partie ?</strong>
-
-            <label><input type="radio" name="q1" value="a"> De Juda</label>
-
-            <label><input type="radio" name="q1" value="b"> De Lévi</label>
-
-            <label><input type="radio" name="q1" value="c"> De Benjamin</label>
-
-        </div>
-
-        <div class="question">
-
-            <strong>2. Qu'a fait Acan ?</strong>
-
-            <label><input type="radio" name="q2" value="a"> Il a quitté Israël</label>
-
-            <label><input type="radio" name="q2" value="b"> Il a pris et caché des objets interdits</label>
-
-            <label><input type="radio" name="q2" value="c"> Il a construit une maison</label>
-
-        </div>
-
-        <div class="question">
-
-            <strong>3. Où Acan a-t-il caché les objets ?</strong>
-
-            <label><input type="radio" name="q3" value="a"> Dans une grotte</label>
-
-            <label><input type="radio" name="q3" value="b"> Dans une rivière</label>
-
-            <label><input type="radio" name="q3" value="c"> Sous sa tente</label>
-
-        </div>
-
-        <div class="question">
-
-            <strong>4. Qui a découvert la faute d'Acan ?</strong>
-
-            <label><input type="radio" name="q4" value="a"> Josué, après que Dieu lui eut révélé la faute</label>
-
-            <label><input type="radio" name="q4" value="b"> Un roi étranger</label>
-
-            <label><input type="radio" name="q4" value="c"> Un marchand</label>
-
-        </div>
-
-        <div class="question">
-
-            <strong>5. Quelle leçon pouvons-nous retenir ?</strong>
-
-            <label><input type="radio" name="q5" value="a"> Il faut cacher ses erreurs</label>
-
-            <label><input type="radio" name="q5" value="b"> Il faut vivre dans la vérité</label>
-
-            <label><input type="radio" name="q5" value="c"> Il faut désobéir</label>
-
-        </div>
-
-        <div style="text-align:center">
-
-            <button type="submit">✓ Vérifier mes réponses</button>
-
-            <button type="reset" id="resetQuiz">↻ Recommencer</button>
-
-        </div>
-
-        <div id="resultat" role="status" aria-live="polite"></div>
-
-    </form>
-
-</section>
-
-<section class="panel">
-
-    <h2>🙏 Prière</h2>
-
-    <p class="prayer">
-
-        Seigneur notre Dieu,<br>
-
-        merci pour ta Parole qui nous enseigne
-
-        à faire ce qui est juste.<br>
-
-        Aide-nous à être honnêtes,
-
-        à ne pas cacher nos erreurs
-
-        et à reconnaître nos fautes.<br>
-
-        Donne-nous la force de t'obéir,
-
-        de choisir le bien et de vivre dans la vérité.<br>
-
-        Apprends-nous à réfléchir aux conséquences
-
-        de nos décisions et à respecter les autres.<br>
-
-        Guide nos pas chaque jour.<br>
-
-        Au nom de Jésus-Christ.<br>
-
-        Amen.
-
-    </p>
-
-</section>
-
-<section class="panel">
-
-    <h2>💛 Ce que nous retenons</h2>
-
-    <p style="text-align:center">
-
-        L'histoire d'Acan nous rappelle que la vérité,
-
-        l'obéissance et l'honnêteté sont essentielles
-
-        dans notre marche avec Dieu.
-
-    </p>
-
-    <p class="reference">
-
-        « Car rien n'est caché qui ne doive être découvert. »
-
-        <br>Luc 8:17
-
-    </p>
-
-</section>
-
-<nav class="navigation" aria-label="Navigation">
-
-    <a href="personnages.html">← Retour aux personnages</a>
-
-    <a href="index.html">⌂ Retour à l'univers</a>
-
-</nav>
-
-</main>
-
-<footer>
-
-    ✨ La Parole Vivante – Un monde entier pour découvrir la Bible.
-
-</footer>
-
-<script>
-
-const quiz = document.getElementById("quiz");
-
-const resultat = document.getElementById("resultat");
-
-const bonnesReponses = {
-
-    q1: "a",
-
-    q2: "b",
-
-    q3: "c",
-
-    q4: "a",
-
-    q5: "b"
-
-};
-
-quiz.addEventListener("submit", function(event) {
-
-    event.preventDefault();
-
-    let score = 0;
-
-    let total = Object.keys(bonnesReponses).length;
-
-    for (const question in bonnesReponses) {
-
-        const reponse = quiz.querySelector(
+          const selected = form.querySelector(
 
             'input[name="' + question + '"]:checked'
 
-        );
+          );
 
-        if (reponse && reponse.value === bonnesReponses[question]) {
+          if (selected) {
 
-            score++;
+            answered++;
+
+            if (selected.value === answers[question]) score++;
+
+          }
 
         }
 
-    }
+        if (answered < 5) {
 
-    resultat.textContent =
+          progress.textContent = "Tu as répondu à " + answered +
 
-        "Tu as obtenu " + score + " bonne(s) réponse(s) sur " + total + " ! " +
+            " question(s) sur 5. Réponds à toutes les questions pour terminer.";
 
-        (score === total
+          result.textContent = "";
 
-            ? "Bravo ! Tu as tout compris ! 🌟"
+          return;
 
-            : "Continue à apprendre la Parole de Dieu ! ❤️");
+        }
 
-});
+        progress.textContent = "Quiz terminé : 5 réponses données sur 5.";
 
-document.getElementById("resetQuiz").addEventListener("click", function() {
+        result.textContent = "Ton résultat : " + score +
 
-    resultat.textContent = "";
+          " bonne(s) réponse(s) sur 5. " +
 
-});
+          (score === 5
 
-</script>
+            ? "Bravo ! Tu as tout retenu ! 🌟"
+
+            : score >= 3
+
+              ? "Très bien ! Continue à découvrir la Bible ! 💛"
+
+              : "Continue à apprendre, tu peux recommencer ! 🌱");
+
+        submit.disabled = true;
+
+        form.querySelectorAll('input[type="radio"]').forEach(function (input) {
+
+          input.disabled = true;
+
+        });
+
+      });
+
+      restart.addEventListener("click", function () {
+
+        form.reset();
+
+        form.querySelectorAll('input[type="radio"]').forEach(function (input) {
+
+          input.disabled = false;
+
+        });
+
+        submit.disabled = false;
+
+        progress.textContent = "";
+
+        result.textContent = "";
+
+      });
+
+    })();
+
+  </script>
 
 </body>
 
