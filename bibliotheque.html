@@ -4,677 +4,753 @@
 
 <head>
 
-  <meta charset="UTF-8">
+<meta charset="UTF-8">
 
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <meta name="description" content="Explore les livres et les chapitres de la Bible dans la Bibliothèque biblique de La Parole Vivante.">
+<meta name="description" content="Explore les livres et les chapitres de la Bible dans la Bibliothèque biblique de La Parole Vivante.">
 
-  <title>Bibliothèque biblique - La Parole Vivante</title>
+<title>Bibliothèque biblique - La Parole Vivante</title>
 
-  <style>
+<style>
 
-    * {
+* {
 
-      box-sizing: border-box;
+  box-sizing: border-box;
 
-    }
+}
 
-    body {
+body {
 
-      margin: 0;
+  margin: 0;
 
-      padding: 25px 15px 40px;
+  padding: 20px 15px 40px;
 
-      min-height: 100vh;
+  min-height: 100vh;
 
-      background: linear-gradient(180deg, #fffdf6, #f5ead2);
+  background: linear-gradient(180deg, #fffdf6, #f5ead2);
 
-      color: #493719;
+  color: #493719;
 
-      font-family: Georgia, serif;
+  font-family: Georgia, serif;
 
-      line-height: 1.7;
+  line-height: 1.7;
 
-      text-align: center;
+  text-align: center;
 
-    }
+}
 
-    header {
+header {
 
-      max-width: 800px;
+  max-width: 850px;
 
-      margin: 20px auto 35px;
+  margin: 20px auto 35px;
 
-    }
+}
 
-    h1 {
+h1 {
 
-      color: #9b702d;
+  color: #9b702d;
 
-      font-size: clamp(2rem, 7vw, 2.8rem);
+  font-size: clamp(2rem, 7vw, 2.8rem);
 
-      line-height: 1.3;
+  line-height: 1.3;
 
-    }
+}
 
-    .intro {
+.intro {
 
-      max-width: 700px;
+  max-width: 700px;
 
-      margin: auto;
+  margin: auto;
 
-      font-size: 1.08rem;
+  font-size: 1.08rem;
 
-    }
+}
 
-    main {
+main {
 
-      max-width: 850px;
+  max-width: 900px;
 
-      margin: auto;
+  margin: auto;
 
-    }
+}
 
-    .panel {
+.panel {
 
-      margin: 25px 0;
+  margin: 25px 0;
 
-      padding: 25px 20px;
+  padding: 25px 20px;
 
-      border: 1px solid #d9bd7a;
+  border: 1px solid #d9bd7a;
 
-      border-radius: 20px;
+  border-radius: 20px;
 
-      background: #fffdf9;
+  background: #fffdf9;
 
-      box-shadow: 0 5px 18px #7c602018;
+  box-shadow: 0 5px 18px #7c602018;
 
-    }
+}
 
-    h2 {
+h2 {
 
-      color: #9b702d;
+  color: #9b702d;
 
-      font-size: 1.5rem;
+  font-size: 1.5rem;
 
-    }
+}
 
-    label {
+.stats {
 
-      display: block;
+  display: grid;
 
-      margin: 20px 0 8px;
+  grid-template-columns: repeat(2, 1fr);
 
-      font-weight: bold;
+  gap: 12px;
 
-      text-align: left;
+  margin: 25px 0;
 
-    }
+}
 
-    select {
+.stat {
 
-      width: 100%;
+  padding: 18px 10px;
 
-      padding: 14px;
+  border: 1px solid #e5d2a8;
 
-      border: 1px solid #c9a75d;
+  border-radius: 15px;
 
-      border-radius: 12px;
+  background: #fff8e9;
 
-      background: white;
+}
 
-      color: #493719;
+.stat strong {
 
-      font-family: Georgia, serif;
+  display: block;
 
-      font-size: 1rem;
+  color: #9b702d;
 
-    }
+  font-size: 1.8rem;
 
-    button,
+}
 
-    .back a {
+.stat span {
 
-      display: inline-block;
+  font-size: 0.9rem;
 
-      margin-top: 22px;
+}
 
-      padding: 13px 24px;
+label {
 
-      border: 1px solid #a77b32;
+  display: block;
 
-      border-radius: 30px;
+  margin: 20px 0 8px;
 
-      background: #a77b32;
+  font-weight: bold;
 
-      color: white;
+  text-align: left;
 
-      font-family: Georgia, serif;
+}
 
-      font-size: 1rem;
+select {
 
-      font-weight: bold;
+  width: 100%;
 
-      text-decoration: none;
+  padding: 14px;
 
-      cursor: pointer;
+  border: 1px solid #c9a75d;
 
-    }
+  border-radius: 12px;
 
-    button:hover,
+  background: white;
 
-    .back a:hover {
+  color: #493719;
 
-      background: #80591f;
+  font-family: Georgia, serif;
 
-    }
+  font-size: 1rem;
 
-    button:focus-visible,
+}
 
-    a:focus-visible,
+button,
 
-    select:focus-visible {
+.back a {
 
-      outline: 3px solid #493719;
+  display: inline-block;
 
-      outline-offset: 4px;
+  margin-top: 22px;
 
-    }
+  padding: 13px 24px;
 
-    #resultat {
+  border: 1px solid #a77b32;
 
-      display: none;
+  border-radius: 30px;
 
-      margin-top: 25px;
+  background: #a77b32;
 
-      padding: 20px;
+  color: white;
 
-      border: 1px solid #d9bd7a;
+  font-family: Georgia, serif;
 
-      border-radius: 15px;
+  font-size: 1rem;
 
-      background: #fdf5e5;
+  font-weight: bold;
 
-    }
+  text-decoration: none;
 
-    #resultat h3 {
+  cursor: pointer;
 
-      color: #8b6429;
+}
 
-    }
+button:hover,
 
-    .notice {
+.back a:hover {
 
-      margin-top: 20px;
+  background: #80591f;
 
-      padding: 16px;
+}
 
-      border-radius: 12px;
+button:focus-visible,
 
-      background: #f5ead2;
+a:focus-visible,
 
-      font-size: 0.95rem;
+select:focus-visible {
 
-    }
+  outline: 3px solid #493719;
 
-    .back {
+  outline-offset: 4px;
 
-      margin-top: 35px;
+}
 
-    }
+#resultat {
 
-    .back a {
+  display: none;
 
-      background: transparent;
+  margin-top: 25px;
 
-      color: #8b6429;
+  padding: 20px;
 
-    }
+  border: 1px solid #d9bd7a;
 
-    .back a:hover {
+  border-radius: 15px;
 
-      color: white;
+  background: #fdf5e5;
 
-    }
+}
 
-    footer {
+#resultat h3 {
 
-      margin-top: 45px;
+  color: #8b6429;
 
-      color: #806b4b;
+  font-size: 1.4rem;
 
-      font-size: 0.9rem;
+}
 
-    }
+.notice {
 
-  </style>
+  margin-top: 20px;
+
+  padding: 16px;
+
+  border-radius: 12px;
+
+  background: #f5ead2;
+
+  font-size: 0.95rem;
+
+  text-align: left;
+
+}
+
+.back {
+
+  margin-top: 35px;
+
+}
+
+.back a {
+
+  background: transparent;
+
+  color: #8b6429;
+
+}
+
+.back a:hover {
+
+  color: white;
+
+}
+
+footer {
+
+  margin-top: 45px;
+
+  color: #806b4b;
+
+  font-size: 0.9rem;
+
+}
+
+@media (max-width: 400px) {
+
+  .panel {
+
+    padding: 20px 14px;
+
+  }
+
+}
+
+</style>
 
 </head>
 
 <body>
 
-  <header>
+<header>
 
-    <h1>📖 La Bibliothèque biblique</h1>
+  <h1>📖 La Bibliothèque biblique</h1>
 
-    <p class="intro">
+  <p class="intro">
 
-      Bienvenue dans la bibliothèque de La Parole Vivante.
+    Bienvenue dans la bibliothèque de La Parole Vivante.
 
-      Découvre les livres de la Bible, choisis un chapitre
+    Découvre les livres de la Bible, choisis un chapitre
 
-      et prépare-toi à explorer les Écritures.
+    et prépare-toi à explorer les Écritures.
 
-    </p>
+  </p>
 
-  </header>
+  <div class="stats">
 
-  <main>
+    <div class="stat">
 
-    <section class="panel">
+      <strong id="nombre-livres">66</strong>
 
-      <h2>📚 Choisir un livre de la Bible</h2>
+      <span>Livres répertoriés</span>
 
-      <p>
+    </div>
 
-        Commence par choisir un livre, puis sélectionne
+    <div class="stat">
 
-        le chapitre que tu souhaites découvrir.
+      <strong id="nombre-chapitres">1189</strong>
 
-      </p>
+      <span>Chapitres répertoriés</span>
 
-      <label for="livre">Livre biblique</label>
+    </div>
 
-      <select id="livre">
+  </div>
 
-        <option value="">Choisir un livre</option>
+</header>
 
-      </select>
+<main>
 
-      <label for="chapitre">Chapitre</label>
+<section class="panel">
 
-      <select id="chapitre" disabled>
+  <h2>📚 Explorer les Écritures</h2>
 
-        <option value="">Choisir d'abord un livre</option>
+  <p>
 
-      </select>
+    Choisis une partie de la Bible, un livre,
 
-      <button type="button" id="ouvrir">
+    puis le chapitre que tu souhaites découvrir.
 
-        Découvrir ce chapitre
+  </p>
 
-      </button>
+  <label for="livre">Livre biblique</label>
 
-      <div id="resultat" aria-live="polite">
+  <select id="livre">
 
-        <h3 id="titre-resultat"></h3>
+    <option value="">Choisir un livre</option>
 
-        <p>
+  </select>
 
-          Ta sélection a bien été prise en compte.
+  <label for="chapitre">Chapitre</label>
 
-        </p>
+  <select id="chapitre" disabled>
 
-        <p>
+    <option value="">Choisir d'abord un livre</option>
 
-          Le texte biblique de ce chapitre sera intégré
+  </select>
 
-          dans une prochaine étape, avec une traduction
+  <button type="button" id="ouvrir">
 
-          clairement identifiée et vérifiée.
+    Découvrir ce chapitre
 
-        </p>
+  </button>
 
-      </div>
+  <div id="resultat" aria-live="polite">
 
-    </section>
+    <h3 id="titre-resultat"></h3>
 
-    <section class="panel">
+    <p id="description-livre"></p>
 
-      <h2>✨ Deux parties de la Bible</h2>
-
-      <p>
-
-        <strong>L'Ancien Testament</strong><br>
-
-        Il rassemble les livres qui précèdent les récits
-
-        de la vie de Jésus-Christ.
-
-      </p>
-
-      <p>
-
-        <strong>Le Nouveau Testament</strong><br>
-
-        Il présente la vie de Jésus-Christ, les premiers
-
-        disciples et les enseignements des apôtres.
-
-      </p>
-
-    </section>
+    <p id="information-chapitre"></p>
 
     <div class="notice">
 
-      <strong>Notre engagement :</strong>
+      <strong>Lecture biblique en préparation</strong>
 
-      La Parole biblique doit être respectée.
+      <p>
 
-      Les textes, les traductions et les références
+        Le texte de ce chapitre sera intégré après
 
-      seront présentés sans inventer ni modifier les versets.
+        vérification de la traduction et des autorisations
+
+        nécessaires. Aucun verset ne sera inventé
+
+        ou modifié.
+
+      </p>
 
     </div>
 
-    <div class="back">
+  </div>
 
-      <a href="univers.html">← Retour à l'univers biblique</a>
+</section>
 
-    </div>
+<section class="panel">
 
-  </main>
+  <h2>✨ Les deux parties de la Bible</h2>
 
-  <footer>
+  <p>
 
-    <p>La Parole Vivante</p>
+    <strong>L'Ancien Testament</strong><br>
 
-    <p>Une parole, une histoire, une lumière pour tous. ✨</p>
+    Il rassemble les livres qui précèdent les récits
 
-  </footer>
+    de la vie de Jésus-Christ.
 
-  <script>
+  </p>
 
-    const livres = [
+  <p>
 
-      { nom: "Genèse", chapitres: 50, testament: "Ancien Testament" },
+    <strong>Le Nouveau Testament</strong><br>
 
-      { nom: "Exode", chapitres: 40, testament: "Ancien Testament" },
+    Il présente la vie de Jésus-Christ, les premiers
 
-      { nom: "Lévitique", chapitres: 27, testament: "Ancien Testament" },
+    disciples et les enseignements des apôtres.
 
-      { nom: "Nombres", chapitres: 36, testament: "Ancien Testament" },
+  </p>
 
-      { nom: "Deutéronome", chapitres: 34, testament: "Ancien Testament" },
+</section>
 
-      { nom: "Josué", chapitres: 24, testament: "Ancien Testament" },
+<section class="panel">
 
-      { nom: "Juges", chapitres: 21, testament: "Ancien Testament" },
+  <h2>🌍 Une bibliothèque ouverte au monde</h2>
 
-      { nom: "Ruth", chapitres: 4, testament: "Ancien Testament" },
+  <p>
 
-      { nom: "1 Samuel", chapitres: 31, testament: "Ancien Testament" },
+    Notre objectif est de permettre à chacun de découvrir
 
-      { nom: "2 Samuel", chapitres: 24, testament: "Ancien Testament" },
+    les Écritures dans sa langue, avec des traductions
 
-      { nom: "1 Rois", chapitres: 22, testament: "Ancien Testament" },
+    clairement identifiées et des références vérifiables.
 
-      { nom: "2 Rois", chapitres: 25, testament: "Ancien Testament" },
+  </p>
 
-      { nom: "1 Chroniques", chapitres: 29, testament: "Ancien Testament" },
+  <p>
 
-      { nom: "2 Chroniques", chapitres: 36, testament: "Ancien Testament" },
+    D'autres canons bibliques et traditions pourront
 
-      { nom: "Esdras", chapitres: 10, testament: "Ancien Testament" },
+    être présentés séparément afin de respecter
 
-      { nom: "Néhémie", chapitres: 13, testament: "Ancien Testament" },
+    les différentes traditions chrétiennes.
 
-      { nom: "Esther", chapitres: 10, testament: "Ancien Testament" },
+  </p>
 
-      { nom: "Job", chapitres: 42, testament: "Ancien Testament" },
+</section>
 
-      { nom: "Psaumes", chapitres: 150, testament: "Ancien Testament" },
+<div class="notice">
 
-      { nom: "Proverbes", chapitres: 31, testament: "Ancien Testament" },
+  <strong>Notre engagement :</strong>
 
-      { nom: "Ecclésiaste", chapitres: 12, testament: "Ancien Testament" },
+  La Parole biblique doit être respectée.
 
-      { nom: "Cantique des cantiques", chapitres: 8, testament: "Ancien Testament" },
+  Les textes, les traductions et les références
 
-      { nom: "Ésaïe", chapitres: 66, testament: "Ancien Testament" },
+  seront présentés sans inventer ni modifier les versets.
 
-      { nom: "Jérémie", chapitres: 52, testament: "Ancien Testament" },
+</div>
 
-      { nom: "Lamentations", chapitres: 5, testament: "Ancien Testament" },
+<div class="back">
 
-      { nom: "Ézéchiel", chapitres: 48, testament: "Ancien Testament" },
+  <a href="univers.html">← Retour à l'univers biblique</a>
 
-      { nom: "Daniel", chapitres: 12, testament: "Ancien Testament" },
+</div>
 
-      { nom: "Osée", chapitres: 14, testament: "Ancien Testament" },
+</main>
 
-      { nom: "Joël", chapitres: 3, testament: "Ancien Testament" },
+<footer>
 
-      { nom: "Amos", chapitres: 9, testament: "Ancien Testament" },
+  <p>La Parole Vivante</p>
 
-      { nom: "Abdias", chapitres: 1, testament: "Ancien Testament" },
+  <p>Une parole, une histoire, une lumière pour tous. ✨</p>
 
-      { nom: "Jonas", chapitres: 4, testament: "Ancien Testament" },
+</footer>
 
-      { nom: "Michée", chapitres: 7, testament: "Ancien Testament" },
+<script>
 
-      { nom: "Nahum", chapitres: 3, testament: "Ancien Testament" },
+const livres = [
 
-      { nom: "Habacuc", chapitres: 3, testament: "Ancien Testament" },
+{nom:"Genèse",chapitres:50,testament:"Ancien Testament"},
 
-      { nom: "Sophonie", chapitres: 3, testament: "Ancien Testament" },
+{nom:"Exode",chapitres:40,testament:"Ancien Testament"},
 
-      { nom: "Aggée", chapitres: 2, testament: "Ancien Testament" },
+{nom:"Lévitique",chapitres:27,testament:"Ancien Testament"},
 
-      { nom: "Zacharie", chapitres: 14, testament: "Ancien Testament" },
+{nom:"Nombres",chapitres:36,testament:"Ancien Testament"},
 
-      { nom: "Malachie", chapitres: 4, testament: "Ancien Testament" },
+{nom:"Deutéronome",chapitres:34,testament:"Ancien Testament"},
 
-      { nom: "Matthieu", chapitres: 28, testament: "Nouveau Testament" },
+{nom:"Josué",chapitres:24,testament:"Ancien Testament"},
 
-      { nom: "Marc", chapitres: 16, testament: "Nouveau Testament" },
+{nom:"Juges",chapitres:21,testament:"Ancien Testament"},
 
-      { nom: "Luc", chapitres: 24, testament: "Nouveau Testament" },
+{nom:"Ruth",chapitres:4,testament:"Ancien Testament"},
 
-      { nom: "Jean", chapitres: 21, testament: "Nouveau Testament" },
+{nom:"1 Samuel",chapitres:31,testament:"Ancien Testament"},
 
-      { nom: "Actes", chapitres: 28, testament: "Nouveau Testament" },
+{nom:"2 Samuel",chapitres:24,testament:"Ancien Testament"},
 
-      { nom: "Romains", chapitres: 16, testament: "Nouveau Testament" },
+{nom:"1 Rois",chapitres:22,testament:"Ancien Testament"},
 
-      { nom: "1 Corinthiens", chapitres: 16, testament: "Nouveau Testament" },
+{nom:"2 Rois",chapitres:25,testament:"Ancien Testament"},
 
-      { nom: "2 Corinthiens", chapitres: 13, testament: "Nouveau Testament" },
+{nom:"1 Chroniques",chapitres:29,testament:"Ancien Testament"},
 
-      { nom: "Galates", chapitres: 6, testament: "Nouveau Testament" },
+{nom:"2 Chroniques",chapitres:36,testament:"Ancien Testament"},
 
-      { nom: "Éphésiens", chapitres: 6, testament: "Nouveau Testament" },
+{nom:"Esdras",chapitres:10,testament:"Ancien Testament"},
 
-      { nom: "Philippiens", chapitres: 4, testament: "Nouveau Testament" },
+{nom:"Néhémie",chapitres:13,testament:"Ancien Testament"},
 
-      { nom: "Colossiens", chapitres: 4, testament: "Nouveau Testament" },
+{nom:"Esther",chapitres:10,testament:"Ancien Testament"},
 
-      { nom: "1 Thessaloniciens", chapitres: 5, testament: "Nouveau Testament" },
+{nom:"Job",chapitres:42,testament:"Ancien Testament"},
 
-      { nom: "2 Thessaloniciens", chapitres: 3, testament: "Nouveau Testament" },
+{nom:"Psaumes",chapitres:150,testament:"Ancien Testament"},
 
-      { nom: "1 Timothée", chapitres: 6, testament: "Nouveau Testament" },
+{nom:"Proverbes",chapitres:31,testament:"Ancien Testament"},
 
-      { nom: "2 Timothée", chapitres: 4, testament: "Nouveau Testament" },
+{nom:"Ecclésiaste",chapitres:12,testament:"Ancien Testament"},
 
-      { nom: "Tite", chapitres: 3, testament: "Nouveau Testament" },
+{nom:"Cantique des cantiques",chapitres:8,testament:"Ancien Testament"},
 
-      { nom: "Philémon", chapitres: 1, testament: "Nouveau Testament" },
+{nom:"Ésaïe",chapitres:66,testament:"Ancien Testament"},
 
-      { nom: "Hébreux", chapitres: 13, testament: "Nouveau Testament" },
+{nom:"Jérémie",chapitres:52,testament:"Ancien Testament"},
 
-      { nom: "Jacques", chapitres: 5, testament: "Nouveau Testament" },
+{nom:"Lamentations",chapitres:5,testament:"Ancien Testament"},
 
-      { nom: "1 Pierre", chapitres: 5, testament: "Nouveau Testament" },
+{nom:"Ézéchiel",chapitres:48,testament:"Ancien Testament"},
 
-      { nom: "2 Pierre", chapitres: 3, testament: "Nouveau Testament" },
+{nom:"Daniel",chapitres:12,testament:"Ancien Testament"},
 
-      { nom: "1 Jean", chapitres: 5, testament: "Nouveau Testament" },
+{nom:"Osée",chapitres:14,testament:"Ancien Testament"},
 
-      { nom: "2 Jean", chapitres: 1, testament: "Nouveau Testament" },
+{nom:"Joël",chapitres:3,testament:"Ancien Testament"},
 
-      { nom: "3 Jean", chapitres: 1, testament: "Nouveau Testament" },
+{nom:"Amos",chapitres:9,testament:"Ancien Testament"},
 
-      { nom: "Jude", chapitres: 1, testament: "Nouveau Testament" },
+{nom:"Abdias",chapitres:1,testament:"Ancien Testament"},
 
-      { nom: "Apocalypse", chapitres: 22, testament: "Nouveau Testament" }
+{nom:"Jonas",chapitres:4,testament:"Ancien Testament"},
 
-    ];
+{nom:"Michée",chapitres:7,testament:"Ancien Testament"},
 
-    const selectLivre = document.getElementById("livre");
+{nom:"Nahum",chapitres:3,testament:"Ancien Testament"},
 
-    const selectChapitre = document.getElementById("chapitre");
+{nom:"Habacuc",chapitres:3,testament:"Ancien Testament"},
 
-    const resultat = document.getElementById("resultat");
+{nom:"Sophonie",chapitres:3,testament:"Ancien Testament"},
 
-    const titreResultat = document.getElementById("titre-resultat");
+{nom:"Aggée",chapitres:2,testament:"Ancien Testament"},
 
-    let testamentActuel = "";
+{nom:"Zacharie",chapitres:14,testament:"Ancien Testament"},
 
-    function ajouterOption(parent, valeur, texte) {
+{nom:"Malachie",chapitres:4,testament:"Ancien Testament"},
 
-      const option = document.createElement("option");
+{nom:"Matthieu",chapitres:28,testament:"Nouveau Testament"},
 
-      option.value = valeur;
+{nom:"Marc",chapitres:16,testament:"Nouveau Testament"},
 
-      option.textContent = texte;
+{nom:"Luc",chapitres:24,testament:"Nouveau Testament"},
 
-      parent.appendChild(option);
+{nom:"Jean",chapitres:21,testament:"Nouveau Testament"},
 
-    }
+{nom:"Actes",chapitres:28,testament:"Nouveau Testament"},
 
-    function remplirLivres() {
+{nom:"Romains",chapitres:16,testament:"Nouveau Testament"},
 
-      const testaments = [
+{nom:"1 Corinthiens",chapitres:16,testament:"Nouveau Testament"},
 
-        "Ancien Testament",
+{nom:"2 Corinthiens",chapitres:13,testament:"Nouveau Testament"},
 
-        "Nouveau Testament"
+{nom:"Galates",chapitres:6,testament:"Nouveau Testament"},
 
-      ];
+{nom:"Éphésiens",chapitres:6,testament:"Nouveau Testament"},
 
-      testaments.forEach(testament => {
+{nom:"Philippiens",chapitres:4,testament:"Nouveau Testament"},
 
-        const groupe = document.createElement("optgroup");
+{nom:"Colossiens",chapitres:4,testament:"Nouveau Testament"},
 
-        groupe.label = testament;
+{nom:"1 Thessaloniciens",chapitres:5,testament:"Nouveau Testament"},
 
-        livres
+{nom:"2 Thessaloniciens",chapitres:3,testament:"Nouveau Testament"},
 
-          .filter(livre => livre.testament === testament)
+{nom:"1 Timothée",chapitres:6,testament:"Nouveau Testament"},
 
-          .forEach(livre => {
+{nom:"2 Timothée",chapitres:4,testament:"Nouveau Testament"},
 
-            const option = document.createElement("option");
+{nom:"Tite",chapitres:3,testament:"Nouveau Testament"},
 
-            option.value = livre.nom;
+{nom:"Philémon",chapitres:1,testament:"Nouveau Testament"},
 
-            option.textContent = livre.nom;
+{nom:"Hébreux",chapitres:13,testament:"Nouveau Testament"},
 
-            groupe.appendChild(option);
+{nom:"Jacques",chapitres:5,testament:"Nouveau Testament"},
 
-          });
+{nom:"1 Pierre",chapitres:5,testament:"Nouveau Testament"},
 
-        selectLivre.appendChild(groupe);
+{nom:"2 Pierre",chapitres:3,testament:"Nouveau Testament"},
+
+{nom:"1 Jean",chapitres:5,testament:"Nouveau Testament"},
+
+{nom:"2 Jean",chapitres:1,testament:"Nouveau Testament"},
+
+{nom:"3 Jean",chapitres:1,testament:"Nouveau Testament"},
+
+{nom:"Jude",chapitres:1,testament:"Nouveau Testament"},
+
+{nom:"Apocalypse",chapitres:22,testament:"Nouveau Testament"}
+
+];
+
+const selectLivre = document.getElementById("livre");
+
+const selectChapitre = document.getElementById("chapitre");
+
+const resultat = document.getElementById("resultat");
+
+function ajouterOption(parent,valeur,texte) {
+
+  const option = document.createElement("option");
+
+  option.value = valeur;
+
+  option.textContent = texte;
+
+  parent.appendChild(option);
+
+}
+
+function remplirLivres() {
+
+  ["Ancien Testament","Nouveau Testament"].forEach(testament => {
+
+    const groupe = document.createElement("optgroup");
+
+    groupe.label = testament;
+
+    livres.filter(livre => livre.testament === testament)
+
+      .forEach(livre => {
+
+        ajouterOption(groupe,livre.nom,livre.nom);
 
       });
 
-    }
+    selectLivre.appendChild(groupe);
 
-    selectLivre.addEventListener("change", function() {
+  });
 
-      const livreChoisi = livres.find(
+}
 
-        livre => livre.nom === selectLivre.value
+selectLivre.addEventListener("change",function() {
 
-      );
+  const livreChoisi = livres.find(
 
-      selectChapitre.innerHTML = "";
+    livre => livre.nom === selectLivre.value
 
-      resultat.style.display = "none";
+  );
 
-      if (!livreChoisi) {
+  selectChapitre.innerHTML = "";
 
-        ajouterOption(
+  resultat.style.display = "none";
 
-          selectChapitre,
+  if (!livreChoisi) {
 
-          "",
+    ajouterOption(selectChapitre,"","Choisir d'abord un livre");
 
-          "Choisir d'abord un livre"
+    selectChapitre.disabled = true;
 
-        );
+    return;
 
-        selectChapitre.disabled = true;
+  }
 
-        return;
+  selectChapitre.disabled = false;
 
-      }
+  ajouterOption(selectChapitre,"","Choisir un chapitre");
 
-      selectChapitre.disabled = false;
+  for (let i=1;i<=livreChoisi.chapitres;i++) {
 
-      ajouterOption(
+    ajouterOption(selectChapitre,String(i),"Chapitre "+i);
 
-        selectChapitre,
+  }
 
-        "",
+});
 
-        "Choisir un chapitre"
+document.getElementById("ouvrir").addEventListener("click",function() {
 
-      );
+  const livreChoisi = livres.find(
 
-      for (let i = 1; i <= livreChoisi.chapitres; i++) {
+    livre => livre.nom === selectLivre.value
 
-        ajouterOption(
+  );
 
-          selectChapitre,
+  const numeroChapitre = selectChapitre.value;
 
-          String(i),
+  if (!livreChoisi || !numeroChapitre) {
 
-          "Chapitre " + i
+    alert("Choisis un livre et un chapitre avant de continuer.");
 
-        );
+    return;
 
-      }
+  }
 
-      testamentActuel = livreChoisi.testament;
+  document.getElementById("titre-resultat").textContent =
 
-    });
+    livreChoisi.nom + " — Chapitre " + numeroChapitre;
 
-    document.getElementById("ouvrir").addEventListener("click", function() {
+  document.getElementById("description-livre").textContent =
 
-      const nomLivre = selectLivre.value;
+    livreChoisi.testament + " · " + livreChoisi.chapitres +
 
-      const numeroChapitre = selectChapitre.value;
+    " chapitres dans ce livre.";
 
-      if (!nomLivre || !numeroChapitre) {
+  document.getElementById("information-chapitre").textContent =
 
-        alert("Choisis un livre et un chapitre avant de continuer.");
+    "Tu as sélectionné le chapitre " + numeroChapitre +
 
-        return;
+    " de " + livreChoisi.nom + ".";
 
-      }
+  resultat.style.display = "block";
 
-      titreResultat.textContent =
+  resultat.scrollIntoView({
 
-        nomLivre + " — Chapitre " + numeroChapitre;
+    behavior:"smooth",
 
-      resultat.style.display = "block";
+    block:"center"
 
-      resultat.scrollIntoView({
+  });
 
-        behavior: "smooth",
+});
 
-        block: "center"
+remplirLivres();
 
-      });
-
-    });
-
-    remplirLivres();
-
-  </script>
+</script>
 
 </body>
 
