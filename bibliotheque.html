@@ -8,7 +8,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<meta name="description" content="Explore la bibliothèque biblique de La Parole Vivante : livres, chapitres et découvertes bibliques.">
+<meta name="description" content="Explore les livres et les chapitres de la Bible dans la Bibliothèque biblique de La Parole Vivante.">
 
 <title>Bibliothèque biblique - La Parole Vivante</title>
 
@@ -386,9 +386,9 @@ footer {
 
   </section>
 
-  <section class="carte" id="fiche-genese">
+  <section class="fiche-biblique" id="fiche-genese">
 
-    <h2>📖 Découvrir un livre biblique</h2>
+    <h2>📖 Fiche de présentation d'un livre</h2>
 
     <h3>La Genèse</h3>
 
@@ -400,61 +400,95 @@ footer {
 
     <p><strong>Signification du titre :</strong>
 
-      Origine ou commencement.</p>
+      Le titre renvoie à l'origine et au commencement.</p>
 
-    <p><strong>Auteur :</strong>
+    <p><strong>Contexte :</strong>
 
-      La tradition juive et chrétienne attribue le Pentateuque à Moïse.
+      La Genèse ouvre le récit biblique. Elle présente les origines
 
-      La rédaction de la Genèse fait toutefois l'objet de débats historiques
-
-      et bibliques.
+      du monde, de l'humanité et du peuple d'Israël.
 
     </p>
 
-    <p><strong>Thème principal :</strong>
+    <p><strong>Auteur et rédaction :</strong>
 
-      Les commencements, la création, l'humanité, le péché,
+      La tradition juive et chrétienne associe le Pentateuque à Moïse.
 
-      les alliances et les promesses de Dieu.
+      La composition et la rédaction de la Genèse font toutefois
+
+      l'objet de recherches et de débats historiques.
 
     </p>
 
-    <h4>Les grandes étapes</h4>
+    <h4>Organisation du livre</h4>
 
-    <ol>
+    <ul>
 
-      <li>La création du monde.</li>
+      <li><strong>Genèse 1 à 11 :</strong> les origines du monde
 
-      <li>Adam et Ève dans le jardin d'Éden.</li>
+        et de l'humanité.</li>
 
-      <li>Caïn et Abel.</li>
+      <li><strong>Genèse 12 à 50 :</strong> les récits des patriarches
 
-      <li>Noé et le déluge.</li>
+        et les origines du peuple d'Israël.</li>
 
-      <li>La tour de Babel.</li>
+    </ul>
 
-      <li>Abraham et l'alliance.</li>
+    <h4>Grands thèmes</h4>
 
-      <li>Isaac et Jacob.</li>
+    <ul>
 
-      <li>Joseph et son séjour en Égypte.</li>
+      <li>La création et les origines.</li>
 
-    </ol>
+      <li>La relation entre Dieu et l'humanité.</li>
+
+      <li>La responsabilité humaine et le péché.</li>
+
+      <li>Les alliances et les promesses.</li>
+
+      <li>La foi, la fidélité et la transmission.</li>
+
+      <li>Les origines du peuple d'Israël.</li>
+
+    </ul>
+
+    <h4>Repères de lecture</h4>
+
+    <ul>
+
+      <li><strong>Genèse 1–2 :</strong> les récits de la création.</li>
+
+      <li><strong>Genèse 3 :</strong> la désobéissance humaine.</li>
+
+      <li><strong>Genèse 6–9 :</strong> le récit du déluge.</li>
+
+      <li><strong>Genèse 11 :</strong> la tour de Babel.</li>
+
+      <li><strong>Genèse 12 :</strong> l'appel d'Abraham.</li>
+
+      <li><strong>Genèse 15 et 17 :</strong> les alliances et les promesses.</li>
+
+      <li><strong>Genèse 37–50 :</strong> le récit de Joseph.</li>
+
+    </ul>
 
     <p><strong>À retenir :</strong>
 
-      La Genèse présente les origines du monde et du peuple d'Israël,
+      La Genèse pose les premiers grands repères du récit biblique.
 
-      ainsi que les premières alliances et promesses rapportées dans la Bible.
+      Elle introduit des thèmes qui seront développés dans les autres
+
+      livres de la Bible.
 
     </p>
 
     <p class="note-biblique">
 
-      Cette fiche est une présentation pédagogique.
+      Cette fiche est une présentation pédagogique distincte du texte
 
-      Elle ne remplace pas le texte biblique et ne modifie aucun verset.
+      biblique. Les biographies et les aventures détaillées des personnages
+
+      sont développées dans la rubrique « Personnages bibliques ».
 
     </p>
 
@@ -468,11 +502,9 @@ footer {
 
     <p>
 
-      Il rassemble les livres qui racontent notamment la création,
+      Il rassemble des livres historiques, des textes de loi,
 
-      l'histoire du peuple d'Israël, les lois, les poèmes,
-
-      les prophètes et les promesses de Dieu.
+      des écrits poétiques et de sagesse, ainsi que les livres prophétiques.
 
     </p>
 
@@ -480,11 +512,9 @@ footer {
 
     <p>
 
-      Il présente la vie et les enseignements de Jésus-Christ,
+      Il comprend les Évangiles, les Actes des Apôtres,
 
-      les premiers disciples, la naissance de l'Église
-
-      et les écrits apostoliques.
+      les lettres et l'Apocalypse.
 
     </p>
 
@@ -735,6 +765,8 @@ function remplirChapitres() {
   if (index === "") {
 
     selectChapitre.disabled = true;
+
+    resultat.style.display = "none";
 
     return;
 
